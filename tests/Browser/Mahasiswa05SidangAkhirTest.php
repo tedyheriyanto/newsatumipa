@@ -1,0 +1,155 @@
+<?php
+
+namespace Tests\Browser;
+
+use App\Models\SeminarSidang;
+use App\Models\User;
+use Illuminate\Foundation\Testing\DatabaseMigrations;
+use Laravel\Dusk\Browser;
+use Tests\DuskTestCase;
+
+class Mahasiswa05SidangAkhirTest extends DuskTestCase
+{
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_kelola_sidang_akhir(): void
+    {
+
+        $user = User::factory()->create([
+            'name' => 'Tedy Heriyanto',
+            'nim_nip' => 'H1101181022',
+            'prodi_id' => 1,
+        ])->addRole('mahasiswa');
+
+        $this->browse(function (Browser $browser) use ($user) {
+            $browser->loginAs($user)
+                ->visit(route('mahasiswa.sidang.index'));
+        });
+    }
+
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_daftar_sidang_akhir(): void
+    {
+
+        $this->browse(function (Browser $browser) {
+            $browser->click('#daftar-sidang')
+                ->pause(5000)
+                ->select('#judul', '3')
+                ->pause(2000)
+                ->type('#tanggal', '2052024')
+                ->pause(2000)
+                ->attach('#proposal-input', public_path('testing/Test-proposal.pdf'))
+                ->pause(2000)
+                ->scrollTo('#submit-button')
+                ->assertSee('Simpan')
+                ->pause(2000)
+                ->click('#submit-button')
+                ->pause(12000);
+        });
+    }
+
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_ubah_sidang_akhir(): void
+    {
+        $this->browse(function (Browser $browser) {
+            $browser->clickLink('Ubah')
+                ->pause(2000)
+                ->type('#tanggal', '8052024')
+                ->pause(2000)
+                ->scrollTo('#submit-button')
+                ->assertSee('Simpan')
+                ->pause(2000)
+                ->click('#submit-button')
+                ->pause(10000);
+        });
+        SeminarSidang::create([
+            'tugas_akhir_id' => 3,
+            'mahasiswa_id' => 1947,
+            'prodi_id' => 1,
+            'tahapan_ta' => 'Sidang Akhir',
+            'status_pendaftaran' => 'Ditolak',
+            'file_dokumen_ta' => 'proposal.pdf',
+            'alasan_penolakan' => 'Lampiran kurang',
+            'verification_at' => now(),
+        ]);
+    }
+
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_hapus_sidang_akhir(): void
+    {
+
+        $this->browse(function (Browser $browser) {
+            $browser->click('.delete')
+                ->pause(500)
+                ->click('.swal2-confirm')
+                ->pause(2000);
+        });
+    }
+
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_lihat_alasan_penolakan_pendaftaran_sidang_akhir(): void
+    {
+
+        $this->browse(function (Browser $browser) {
+            $browser->pause(3000)
+                ->click('.alasan')
+                ->pause(5000);
+        });
+    }
+
+
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_lihat_sidang_akhir(): void
+    {
+        SeminarSidang::create([
+            'tugas_akhir_id' => 3,
+            'mahasiswa_id' => 1947,
+            'prodi_id' => 1,
+            'tahapan_ta' => 'Sidang Akhir',
+            'status_pendaftaran' => 'Diterima',
+            'file_dokumen_ta' => 'proposal.pdf',
+            'total_nilai_pembimbing_1' => 20,
+            'total_nilai_pembimbing_1' => 80,
+            'total_nilai_penguji_1' => 70,
+            'total_nilai_penguji_1' => 90,
+            'total_nilai_akhir' => 80,
+            'verification_at' => now(),
+        ]);
+        $this->browse(function (Browser $browser) {
+            $browser->clickAtPoint($x = 900, $y = 200)
+                ->pause(2000)
+                ->clickLink('Detail')
+                ->pause(3000);
+        });
+    }
+    /**
+     * @test 
+     * @group mahasiswa-kelola-sidang
+     */
+    public function mahasiswa_lihat_nilai_sidang_akhir(): void
+    {
+        $this->browse(function (Browser $browser) {
+            $browser->visit(route('mahasiswa.sidang.index'))
+                ->pause(3000)
+                ->clickLink('Nilai')
+                ->pause(3000);
+        });
+    }
+}
