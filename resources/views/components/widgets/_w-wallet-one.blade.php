@@ -42,7 +42,7 @@
         <li class="list-group-item ">
             <div class="media">
                 <div class="me-3">
-                    <img alt="avatar" src="{{Vite::asset('resources/images/netflix.svg')}}" class="img-fluid rounded-circle">
+                    <img alt="avatar" src="{{asset('resources/images/netflix.svg')}}" class="img-fluid rounded-circle">
                 </div>
                 <div class="media-body">
                     <h6 class="tx-inverse">Netflix</h6>
@@ -54,7 +54,7 @@
         <li class="list-group-item">
             <div class="media">
                 <div class="me-3">
-                    <img alt="avatar" src="{{Vite::asset('resources/images/apple-app-store.svg')}}" class="img-fluid rounded-circle">
+                    <img alt="avatar" src="{{asset('resources/images/apple-app-store.svg')}}" class="img-fluid rounded-circle">
                 </div>
                 <div class="media-body">
                     <h6 class="tx-inverse">App Design</h6>

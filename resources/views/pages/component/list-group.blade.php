@@ -276,7 +276,7 @@
                         <li class="list-group-item ">
                             <div class="media">
                                 <div class="me-3">
-                                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-1.jpeg')}}" class="img-fluid rounded-circle">
+                                    <img alt="avatar" src="{{asset('resources/images/profile-1.jpeg')}}" class="img-fluid rounded-circle">
                                 </div>
                                 <div class="media-body">
                                     <h6 class="tx-inverse">Luke Ivory</h6>
@@ -287,7 +287,7 @@
                         <li class="list-group-item  active">
                             <div class="media">
                                 <div class="me-3">
-                                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="img-fluid rounded-circle">
+                                    <img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="img-fluid rounded-circle">
                                 </div>
                                 <div class="media-body">
                                     <h6 class="tx-inverse">Sonia Shaw</h6>
@@ -298,7 +298,7 @@
                         <li class="list-group-item  ">
                             <div class="media">
                                 <div class="me-3">
-                                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" class="img-fluid rounded-circle">
+                                    <img alt="avatar" src="{{asset('resources/images/profile-3.jpeg')}}" class="img-fluid rounded-circle">
                                 </div>
                                 <div class="media-body">
                                     <h6 class="tx-inverse">Dale Butler</h6>
@@ -319,7 +319,7 @@
 &lt;li class="list-group-item "&gt;
 &lt;div class="media"&gt;
 &lt;div class="me-3"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-1.jpeg')}}" class="img-fluid rounded-circle"&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-1.jpeg')}}" class="img-fluid rounded-circle"&gt;
 &lt;/div&gt;
 &lt;div class="media-body"&gt;
 &lt;h6 class="tx-inverse"&gt;Luke Ivory&lt;/h6&gt;
@@ -330,7 +330,7 @@
 &lt;li class="list-group-item  active"&gt;
 &lt;div class="media"&gt;
 &lt;div class="me-3"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="img-fluid rounded-circle"&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="img-fluid rounded-circle"&gt;
 &lt;/div&gt;
 &lt;div class="media-body"&gt;
 &lt;h6 class="tx-inverse"&gt;Sonia Shaw&lt;/h6&gt;
@@ -341,7 +341,7 @@
 &lt;li class="list-group-item  "&gt;
 &lt;div class="media"&gt;
 &lt;div class="me-3"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" class="img-fluid rounded-circle"&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-3.jpeg')}}" class="img-fluid rounded-circle"&gt;
 &lt;/div&gt;
 &lt;div class="media-body"&gt;
 &lt;h6 class="tx-inverse"&gt;Dale Butler&lt;/h6&gt;

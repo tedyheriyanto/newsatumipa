@@ -1173,7 +1173,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-7.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Shaun Park</h6>
@@ -1207,7 +1207,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-11.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Alma Clarke</h6>
@@ -1241,7 +1241,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Vincent Carpenter</h6>
@@ -1275,7 +1275,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-34.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-34.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Xavier</h6>
@@ -1514,7 +1514,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-7.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Shaun Park</h6>
@@ -1553,7 +1553,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-11.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Alma Clarke</h6>
@@ -1592,7 +1592,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Vincent Carpenter</h6>
@@ -1631,7 +1631,7 @@
                                     <td>
                                         <div class="media">
                                             <div class="avatar me-2">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-34.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-34.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="media-body align-self-center">
                                                 <h6 class="mb-0">Xavier</h6>

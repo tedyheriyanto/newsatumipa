@@ -41,7 +41,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-12.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-12.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Alma Clarke </p>
                                 </div>
@@ -61,7 +61,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-8.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-8.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Kelly Young </p>
                                 </div>
@@ -82,7 +82,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-7.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-7.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Vincent Carpenter </p>
                                 </div>
@@ -104,7 +104,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-1.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-1.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Andy King </p>
                                 </div>
@@ -125,7 +125,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-15.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-15.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Mary McDonald </p>
                                 </div>
@@ -146,7 +146,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-14.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-14.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Nia Hillyer </p>
                                 </div>
@@ -168,7 +168,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-11.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-11.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Amy Diaz </p>
                                 </div>
@@ -190,7 +190,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-18.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-18.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Donna Rogers </p>
                                 </div>
@@ -212,7 +212,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-24.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-24.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Grace Roberts </p>
                                 </div>
@@ -234,7 +234,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-32.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-32.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> James Taylor </p>
                                 </div>
@@ -256,7 +256,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-30.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-30.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Alexander Gray </p>
                                 </div>
@@ -278,7 +278,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-28.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-28.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Laurie Fox </p>
                                 </div>
@@ -299,7 +299,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-4.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-4.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Felicia Terry </p>
                                 </div>
@@ -319,7 +319,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-9.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-9.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Carol Mack </p>
                                 </div>
@@ -340,7 +340,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-21.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-21.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Ian Munoz </p>
                                 </div>
@@ -362,7 +362,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-34.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-34.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Devin Cole </p>
                                 </div>
@@ -383,7 +383,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-31.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-31.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Nina Flores </p>
                                 </div>
@@ -404,7 +404,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-33.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-33.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Leah Romero </p>
                                 </div>
@@ -426,7 +426,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-22.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-22.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Kelli Myers </p>
                                 </div>
@@ -448,7 +448,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/profile-2.jpeg')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/profile-2.jpeg')}}">
                                     </div>
                                     <p class="align-self-center mb-0 user-name"> Susan Norton </p>
                                 </div>

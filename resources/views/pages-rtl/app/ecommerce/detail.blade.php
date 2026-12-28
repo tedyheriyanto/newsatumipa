@@ -34,28 +34,28 @@
                             <div class="splide__track">
                                 <ul class="splide__list">
                                     <li class="splide__slide">
-                                        <a href="{{Vite::asset('resources/images/ecommerce-1.jpg')}}" class="glightbox">
-                                            <img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-1.jpg')}}">
+                                        <a href="{{asset('resources/images/ecommerce-1.jpg')}}" class="glightbox">
+                                            <img alt="ecommerce" src="{{asset('resources/images/ecommerce-1.jpg')}}">
                                         </a>
                                     </li>
                                     <li class="splide__slide">
-                                        <a href="{{Vite::asset('resources/images/ecommerce-2.jpg')}}" class="glightbox">
-                                            <img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-2.jpg')}}">
+                                        <a href="{{asset('resources/images/ecommerce-2.jpg')}}" class="glightbox">
+                                            <img alt="ecommerce" src="{{asset('resources/images/ecommerce-2.jpg')}}">
                                         </a>
                                     </li>
                                     <li class="splide__slide">
-                                        <a href="{{Vite::asset('resources/images/ecommerce-4.jpg')}}" class="glightbox">
-                                            <img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-4.jpg')}}">
+                                        <a href="{{asset('resources/images/ecommerce-4.jpg')}}" class="glightbox">
+                                            <img alt="ecommerce" src="{{asset('resources/images/ecommerce-4.jpg')}}">
                                         </a>
                                     </li>
                                     <li class="splide__slide">
-                                        <a href="{{Vite::asset('resources/images/ecommerce-5.jpg')}}" class="glightbox">
-                                            <img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-5.jpg')}}">
+                                        <a href="{{asset('resources/images/ecommerce-5.jpg')}}" class="glightbox">
+                                            <img alt="ecommerce" src="{{asset('resources/images/ecommerce-5.jpg')}}">
                                         </a>
                                     </li>
                                     <li class="splide__slide">
-                                        <a href="{{Vite::asset('resources/images/ecommerce-6.jpg')}}" class="glightbox">
-                                            <img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-6.jpg')}}">
+                                        <a href="{{asset('resources/images/ecommerce-6.jpg')}}" class="glightbox">
+                                            <img alt="ecommerce" src="{{asset('resources/images/ecommerce-6.jpg')}}">
                                         </a>
                                     </li>
                                 </ul>
@@ -65,11 +65,11 @@
                         <div id="thumbnail-slider" class="splide">
                             <div class="splide__track">
                                 <ul class="splide__list">
-                                    <li class="splide__slide"><img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-1.jpg')}}"></li>
-                                    <li class="splide__slide"><img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-2.jpg')}}"></li>
-                                    <li class="splide__slide"><img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-4.jpg')}}"></li>
-                                    <li class="splide__slide"><img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-5.jpg')}}"></li>
-                                    <li class="splide__slide"><img alt="ecommerce" src="{{Vite::asset('resources/images/ecommerce-6.jpg')}}"></li>
+                                    <li class="splide__slide"><img alt="ecommerce" src="{{asset('resources/images/ecommerce-1.jpg')}}"></li>
+                                    <li class="splide__slide"><img alt="ecommerce" src="{{asset('resources/images/ecommerce-2.jpg')}}"></li>
+                                    <li class="splide__slide"><img alt="ecommerce" src="{{asset('resources/images/ecommerce-4.jpg')}}"></li>
+                                    <li class="splide__slide"><img alt="ecommerce" src="{{asset('resources/images/ecommerce-5.jpg')}}"></li>
+                                    <li class="splide__slide"><img alt="ecommerce" src="{{asset('resources/images/ecommerce-6.jpg')}}"></li>
                                 </ul>
                             </div>
                         </div>
@@ -308,7 +308,7 @@
 
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Kelly Young</h4>
@@ -326,7 +326,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-4.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Mary McDonald</h4>
@@ -344,7 +344,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-21.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-21.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Oscar Garner</h4>
@@ -362,7 +362,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-24.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-24.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Daisy Anderson</h4>
@@ -380,7 +380,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Andy King</h4>
@@ -398,7 +398,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-30.png')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-30.png')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Andy King</h4>
@@ -416,7 +416,7 @@
     
                                                 <div class="media mb-4">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-34.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-34.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Shaun Park</h4>
@@ -434,7 +434,7 @@
     
                                                 <div class="media">
                                                     <div class="avatar me-sm-4 mb-sm-0 me-0 mb-3">
-                                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-32.jpeg')}}" class="rounded-circle">
+                                                        <img alt="avatar" src="{{asset('resources/images/profile-32.jpeg')}}" class="rounded-circle">
                                                     </div>
                                                     <div class="media-body">
                                                         <h4 class="media-heading mb-1">Xavier</h4>

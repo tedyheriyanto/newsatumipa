@@ -57,13 +57,13 @@
                                 <div class="splide__track">
                                       <ul class="splide__list">
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
                                             </li>
                                       </ul>
                                 </div>
@@ -106,43 +106,43 @@ splide.mount();</pre>
                                 <div class="splide__track">
                                       <ul class="splide__list">
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
-                                            </li>
-
-                                            <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
-                                            </li>
-                                            <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
-                                            </li>
-                                            <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
                                             </li>
 
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
                                             </li>
 
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
                                             </li>
                                             <li class="splide__slide">
-                                                <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
+                                            </li>
+
+                                            <li class="splide__slide">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
+                                            </li>
+                                            <li class="splide__slide">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
+                                            </li>
+                                            <li class="splide__slide">
+                                                <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
                                             </li>
                                       </ul>
                                 </div>
@@ -184,13 +184,13 @@ splideMultiple.mount();</pre>
                                 <div class="splide__track">
                                     <ul class="splide__list">
                                         <li class="splide__slide">
-                                            <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-1.jpg')}}">
+                                            <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-1.jpg')}}">
                                         </li>
                                         <li class="splide__slide">
-                                            <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-2.jpg')}}">
+                                            <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-2.jpg')}}">
                                         </li>
                                         <li class="splide__slide">
-                                            <img alt="slider-image" class="img-fluid" src="{{Vite::asset('resources/images/product-3.jpg')}}">
+                                            <img alt="slider-image" class="img-fluid" src="{{asset('resources/images/product-3.jpg')}}">
                                         </li>
                                     </ul>
                                 </div>
@@ -242,22 +242,22 @@ splidePagiantion.mount();</pre>
                                 <div class="splide__track">
                                       <ul class="splide__list">
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-1.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-1.jpg')}}"></a>
+                                                <a href="./assets/img/product-1.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-1.jpg')}}"></a>
                                             </li>
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-2.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-2.jpg')}}"></a>
+                                                <a href="./assets/img/product-2.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-2.jpg')}}"></a>
                                             </li>
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-3.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-3.jpg')}}"></a>
+                                                <a href="./assets/img/product-3.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-3.jpg')}}"></a>
                                             </li>
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-1.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-1.jpg')}}"></a>
+                                                <a href="./assets/img/product-1.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-1.jpg')}}"></a>
                                             </li>
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-2.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-2.jpg')}}"></a>
+                                                <a href="./assets/img/product-2.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-2.jpg')}}"></a>
                                             </li>
                                           <li class="splide__slide">
-                                                <a href="./assets/img/product-3.jpg" class="glightbox"><img alt="slider-image" src="{{Vite::asset('resources/images/product-3.jpg')}}"></a>
+                                                <a href="./assets/img/product-3.jpg" class="glightbox"><img alt="slider-image" src="{{asset('resources/images/product-3.jpg')}}"></a>
                                             </li>
                                       </ul>
                                 </div>
@@ -266,12 +266,12 @@ splidePagiantion.mount();</pre>
                             <div id="thumbnail-slider" class="splide">
                                 <div class="splide__track">
                                     <ul class="splide__list">
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-1.jpg')}}"></li>
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-2.jpg')}}"></li>
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-3.jpg')}}"></li>
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-1.jpg')}}"></li>
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-2.jpg')}}"></li>
-                                        <li class="splide__slide"><img alt="slider-image" src="{{Vite::asset('resources/images/product-3.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-1.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-2.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-3.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-1.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-2.jpg')}}"></li>
+                                        <li class="splide__slide"><img alt="slider-image" src="{{asset('resources/images/product-3.jpg')}}"></li>
                                     </ul>
                                 </div>
                             </div>

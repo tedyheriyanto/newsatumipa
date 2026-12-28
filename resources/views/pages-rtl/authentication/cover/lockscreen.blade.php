@@ -27,7 +27,7 @@
     
                         <div class="position-relative">
     
-                            <img src="{{Vite::asset('resources/images/auth-cover.svg')}}" alt="auth-img">
+                            <img src="{{asset('resources/images/auth-cover.svg')}}" alt="auth-img">
     
                             <h2 class="mt-5 text-white font-weight-bolder px-2">Join the community of expert developers</h2>
                             <p class="text-white px-2">It is easy to setup with great customer experience. Start your 7-day free trial</p>
@@ -47,7 +47,7 @@
                                     <div class="media mb-4">
                                         
                                         <div class="avatar avatar-lg me-3">
-                                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class="rounded-circle">
+                                            <img alt="avatar" src="{{asset('resources/images/profile-7.jpeg')}}" class="rounded-circle">
                                         </div>
 
                                         <div class="media-body align-self-center">

@@ -158,7 +158,7 @@
                                 <div class="card-body">
 
                                     <div class="task-content">
-                                        <img src="{{Vite::asset('resources/images/taskboard.jpg')}}" class="img-fluid" alt="scrumboard">
+                                        <img src="{{asset('resources/images/taskboard.jpg')}}" class="img-fluid" alt="scrumboard">
                                     </div>
 
                                     <div class="task-header">

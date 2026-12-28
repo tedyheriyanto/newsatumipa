@@ -140,7 +140,7 @@
         @vite(['resources/rtl/assets/js/apps/blog-create.js'])
         
         <script type="module">
-            ecommerce.addFiles("{{Vite::asset('resources/images/product-1.jpg')}}");
+            ecommerce.addFiles("{{asset('resources/images/product-1.jpg')}}");
         </script>
     </x-slot>
     <!--  END CUSTOM SCRIPTS FILE  -->

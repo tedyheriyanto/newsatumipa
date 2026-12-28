@@ -36,7 +36,7 @@
 
                                                     <div class="col-sm-6 col-12 mr-auto">
                                                         <div class="d-flex">
-                                                            <img class="company-logo" src="{{Vite::asset('resources/images/cork-logo.png')}}" alt="company">
+                                                            <img class="company-logo" src="{{asset('resources/images/cork-logo.png')}}" alt="company">
                                                             <h3 class="in-heading align-self-center">Cork Inc.</h3>
                                                         </div>
                                                         <p class="inv-street-addr mt-3">XYZ Delta Street</p>

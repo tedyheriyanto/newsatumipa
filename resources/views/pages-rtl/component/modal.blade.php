@@ -520,21 +520,21 @@
                                     </ol>
                                     <div class="carousel-inner">
                                         <div class="carousel-item active">
-                                            <img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide">
+                                            <img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="First slide">
                                             <div class="carousel-caption d-none d-sm-block">
                                                 <h3>First slide</h3>
                                                 <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
                                             </div>
                                         </div>
                                         <div class="carousel-item">
-                                            <img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Second slide">
+                                            <img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Second slide">
                                             <div class="carousel-caption d-none d-sm-block">
                                                 <h3>Second slide</h3>
                                                 <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
                                             </div>
                                         </div>
                                         <div class="carousel-item">
-                                            <img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Third slide">
+                                            <img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Third slide">
                                             <div class="carousel-caption d-none d-sm-block">
                                                 <h3>Third slide</h3>
                                                 <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
@@ -948,7 +948,7 @@ Vimeo
     
             const myModalEl = document.getElementById('profileModal')
             myModalEl.addEventListener('shown.bs.modal', event => {
-                modalImage.addFiles("{{Vite::asset('resources/images/drag-1.jpeg')}}");
+                modalImage.addFiles("{{asset('resources/images/drag-1.jpeg')}}");
             })
     
         </script>    

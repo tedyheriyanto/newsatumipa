@@ -145,7 +145,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-5.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Alan Green">Alan Green</p>
                                     <p class="user-work" data-occupation="Web Developer">Web Developer</p>
@@ -179,7 +179,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Linda Nelson">Linda Nelson</p>
                                     <p class="user-work" data-occupation="Web Designer">Web Designer</p>
@@ -213,7 +213,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Lila Perry">Lila Perry</p>
                                     <p class="user-work" data-occupation="UX/UI Designer">UX/UI Designer</p>
@@ -247,7 +247,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-3.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Andy King">Andy King</p>
                                     <p class="user-work" data-occupation="Web Developer">Project Lead</p>
@@ -281,7 +281,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-15.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Jesse Cory">Jesse Cory</p>
                                     <p class="user-work" data-occupation="Web Developer">Web Developer</p>
@@ -315,7 +315,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-7.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Xavier">Xavier</p>
                                     <p class="user-work" data-occupation="UX/UI Designer">UX/UI Designer</p>
@@ -349,7 +349,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-18.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-18.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Susan">Susan</p>
                                     <p class="user-work" data-occupation="Project Manager">Project Manager</p>
@@ -383,7 +383,7 @@
                                         <input class="form-check-input inbox-chkbox contact-chkbox" type="checkbox">
                                     </div>
                                 </div>
-                                <img src="{{Vite::asset('resources/images/profile-29.jpeg')}}" alt="avatar">
+                                <img src="{{asset('resources/images/profile-29.jpeg')}}" alt="avatar">
                                 <div class="user-meta-info">
                                     <p class="user-name" data-name="Traci Lopez">Traci Lopez</p>
                                     <p class="user-work" data-occupation="Web Developer">Web Developer</p>

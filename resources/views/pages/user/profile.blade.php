@@ -37,7 +37,7 @@
                         <a href="{{getRouterValue();}}/user/settings" class="mt-2 edit-profile"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-edit-3"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg></a>
                     </div>
                     <div class="text-center user-info">
-                        <img src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="avatar">
+                        <img src="{{asset('resources/images/profile-3.jpeg')}}" alt="avatar">
                         <p class="">Jimmy Turner</p>
                     </div>
                     <div class="user-info-list">
@@ -390,7 +390,7 @@
 
                     <div class="list-group">
                         <div class="list-group-item d-flex justify-content-between align-items-start">
-                            <img src="{{Vite::asset('resources/images/card-americanexpress.svg')}}" class="align-self-center me-3" alt="americanexpress">
+                            <img src="{{asset('resources/images/card-americanexpress.svg')}}" class="align-self-center me-3" alt="americanexpress">
                             <div class="me-auto">
                                 <div class="fw-bold title">American Express</div>
                                 <p class="sub-title mb-0">Expires on 12/2025</p>
@@ -399,7 +399,7 @@
                         </div>
 
                         <div class="list-group-item d-flex justify-content-between align-items-start">
-                            <img src="{{Vite::asset('resources/images/card-mastercard.svg')}}" class="align-self-center me-3" alt="mastercard">
+                            <img src="{{asset('resources/images/card-mastercard.svg')}}" class="align-self-center me-3" alt="mastercard">
                             <div class="me-auto">
                                 <div class="fw-bold title">Mastercard</div>
                                 <p class="sub-title mb-0">Expires on 03/2025</p>
@@ -407,7 +407,7 @@
                         </div>
 
                         <div class="list-group-item d-flex justify-content-between align-items-start">
-                            <img src="{{Vite::asset('resources/images/card-visa.svg')}}" class="align-self-center me-3" alt="visa">
+                            <img src="{{asset('resources/images/card-visa.svg')}}" class="align-self-center me-3" alt="visa">
                             <div class="me-auto">
                                 <div class="fw-bold title">Visa</div>
                                 <p class="sub-title mb-0">Expires on 10/2025</p>

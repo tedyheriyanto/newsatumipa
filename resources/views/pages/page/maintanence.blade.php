@@ -33,8 +33,8 @@
         <div class="">
             <div class="maintanence-hero-img">
                 <a href="/dashboard/analytics">
-                    <img alt="logo" src="{{Vite::asset('resources/images/logo.svg')}}" class="dark-element theme-logo">
-                    <img alt="logo" src="{{Vite::asset('resources/images/logo2.svg')}}" class="light-element theme-logo">
+                    <img alt="logo" src="{{asset('resources/images/logo.svg')}}" class="dark-element theme-logo">
+                    <img alt="logo" src="{{asset('resources/images/logo2.svg')}}" class="light-element theme-logo">
                 </a>
             </div>
             <h1 class="error-title">Under Maintenance</h1>

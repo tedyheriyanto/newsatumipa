@@ -1,12 +1,12 @@
 setInterval(function () {
     $.ajax({
         url: "{{ route('notifications') }}",
-        type: 'GET',
-        dataType: 'json',
+        type: "GET",
+        dataType: "json",
         success: function (response) {
             // Clear the existing content of the notification container
-            $('#notification-container').empty();
-            $('#notification-badge').text(response.length);
+            $("#notification-container").empty();
+            $("#notification-badge").text(response.length);
             // Loop through each notification and add it to the container
             $.each(response, function (index, notification) {
                 // Create an HTML element for the notification
@@ -18,7 +18,10 @@ setInterval(function () {
 
                 // Create an img element for the user image
                 let userImageElement = $('<img class="user-image">');
-                userImageElement.attr('src', "{{ Vite::asset('resources/images/profile-25.jpeg') }}");
+                userImageElement.attr(
+                    "src",
+                    "{{ asset('resources/images/profile-25.jpeg') }}",
+                );
 
                 // Create a span element for the user name
                 let userNameElement = $('<span class="user-name"></span>');
@@ -29,14 +32,12 @@ setInterval(function () {
                 notificationElement.append(userNameElement);
 
                 // Add the notification element to the container
-                $('#notification-container').append(notificationElement);
+                $("#notification-container").append(notificationElement);
             });
-
         },
-
 
         error: function (xhr, status, error) {
             console.log(xhr.responseText);
-        }
+        },
     });
 }, 1000);

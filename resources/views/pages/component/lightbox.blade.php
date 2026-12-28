@@ -39,24 +39,24 @@
 
                     <div class="row">
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-1.jpg')}}" class="defaultGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-1.jpg')}}" class="defaultGlightbox glightbox-content">
+                                <img src="{{asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                         
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-2.jpeg')}}" class="defaultGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-2.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-2.jpeg')}}" class="defaultGlightbox glightbox-content">
+                                <img src="{{asset('resources/images/lightbox-2.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" class="defaultGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-3.jpeg')}}" class="defaultGlightbox glightbox-content">
+                                <img src="{{asset('resources/images/lightbox-3.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-4.jpeg')}}" class="defaultGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-4.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-4.jpeg')}}" class="defaultGlightbox glightbox-content">
+                                <img src="{{asset('resources/images/lightbox-4.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                     </div>
@@ -78,26 +78,26 @@
 
                     <div class="row">
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description;">
-                                <img src="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-3.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description;">
+                                <img src="{{asset('resources/images/lightbox-3.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
 
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-6.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: left;">
-                                <img src="{{Vite::asset('resources/images/lightbox-6.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-6.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: left;">
+                                <img src="{{asset('resources/images/lightbox-6.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
 
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-1.jpg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: right;">
-                                <img src="{{Vite::asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-1.jpg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: right;">
+                                <img src="{{asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
 
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4">
-                            <a href="{{Vite::asset('resources/images/lightbox-2.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: top;">
-                                <img src="{{Vite::asset('resources/images/lightbox-2.jpeg')}}" alt="image" class="img-fluid" />
+                            <a href="{{asset('resources/images/lightbox-2.jpeg')}}" class="withDescriptionGlightbox glightbox-content" data-glightbox="title: My title; description: this is the slide description; descPosition: top;">
+                                <img src="{{asset('resources/images/lightbox-2.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                         
@@ -123,14 +123,14 @@
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4 ms-auto">
                             <p><span class="text-info">Vimeo</span> Integration</p>
                             <a href="https://player.vimeo.com/video/1084537" class="iframeGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
+                                <img src="{{asset('resources/images/lightbox-1.jpg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>                                        
                         <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6 mb-4 me-auto">
                             <p> <span class="text-danger">YouTube</span> Integration</p>
                             
                             <a href="https://www.youtube.com/embed/YE7VzlLtp-4" class="iframeGlightbox glightbox-content">
-                                <img src="{{Vite::asset('resources/images/lightbox-5.jpeg')}}" alt="image" class="img-fluid" />
+                                <img src="{{asset('resources/images/lightbox-5.jpeg')}}" alt="image" class="img-fluid" />
                             </a>
                         </div>
                     </div>

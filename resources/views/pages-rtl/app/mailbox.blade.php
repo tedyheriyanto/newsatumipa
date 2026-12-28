@@ -210,7 +210,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default3">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-16.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -282,7 +282,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default5">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -354,7 +354,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default7">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-34.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-34.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -392,7 +392,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default8">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-31.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-31.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -459,7 +459,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default10">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-17.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-17.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -494,7 +494,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default11">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -529,7 +529,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default12">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -564,7 +564,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default13">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-13.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-13.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -636,7 +636,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default15">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-15.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -711,7 +711,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default17">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -746,7 +746,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default18">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -781,7 +781,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default19">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-32.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-32.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -816,7 +816,7 @@
                                                                 <input class="form-check-input inbox-chkbox" type="checkbox" id="form-check-default20">
                                                             </div>
                                                             <div class="f-head">
-                                                                <img src="{{Vite::asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
+                                                                <img src="{{asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
                                                             </div>
                                                             <div class="f-body">
                                                                 <div class="meta-mail-time">
@@ -924,7 +924,7 @@
 
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-16.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -951,9 +951,9 @@
                                         <p class="mail-content" data-mailTitle="Promotion Page" data-maildescription='{"ops":[{"insert":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi pulvinar feugiat consequat. Duis lacus nibh, sagittis id varius vel, aliquet non augue. Vivamus sem ante, ultrices at ex a, rhoncus ullamcorper tellus. Nunc iaculis eu ligula ac consequat. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum mattis urna neque, eget posuere lorem tempus non. Suspendisse ac turpis dictum, convallis est ut, posuere sem. Etiam imperdiet aliquam risus, eu commodo urna vestibulum at. Suspendisse malesuada lorem eu sodales aliquam.\n"}]}'> Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et. Nihil anim keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea proident. Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS. </p>
 
                                         <div class="gallery text-center">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
                                         </div>
 
                                         <p>Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS.</p>
@@ -995,7 +995,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1075,7 +1075,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-34.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-34.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1128,7 +1128,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-31.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-31.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1208,7 +1208,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-15.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1302,7 +1302,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1340,7 +1340,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-19.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1378,7 +1378,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-32.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-32.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1416,7 +1416,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-28.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-28.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1526,7 +1526,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-17.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-17.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1552,9 +1552,9 @@
                                         <p class="mail-content" data-mailTitle="Motion UI Kit" data-maildescription='{"ops":[{"insert":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi pulvinar feugiat consequat. Duis lacus nibh, sagittis id varius vel, aliquet non augue. Vivamus sem ante, ultrices at ex a, rhoncus ullamcorper tellus. Nunc iaculis eu ligula ac consequat. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum mattis urna neque, eget posuere lorem tempus non. Suspendisse ac turpis dictum, convallis est ut, posuere sem. Etiam imperdiet aliquam risus, eu commodo urna vestibulum at. Suspendisse malesuada lorem eu sodales aliquam.\n"}]}'> Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et.</p>
 
                                         <div class="gallery text-center">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
                                         </div>
 
                                         <p>Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS.</p>
@@ -1571,7 +1571,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-23.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1610,7 +1610,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-18.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1681,7 +1681,7 @@
                                         <div class="d-flex justify-content-between mb-5">
                                             <div class="d-flex user-info">
                                                 <div class="f-head">
-                                                    <img src="{{Vite::asset('resources/images/profile-13.jpeg')}}" class="user-profile" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-13.jpeg')}}" class="user-profile" alt="avatar">
                                                 </div>
                                                 <div class="f-body">
                                                     <div class="meta-title-tag">
@@ -1706,9 +1706,9 @@
                                         <p class="mail-content" data-mailTitle="Make it Simple" data-maildescription='{"ops":[{"insert":"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi pulvinar feugiat consequat. Duis lacus nibh, sagittis id varius vel, aliquet non augue. Vivamus sem ante, ultrices at ex a, rhoncus ullamcorper tellus. Nunc iaculis eu ligula ac consequat. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vestibulum mattis urna neque, eget posuere lorem tempus non. Suspendisse ac turpis dictum, convallis est ut, posuere sem. Etiam imperdiet aliquam risus, eu commodo urna vestibulum at. Suspendisse malesuada lorem eu sodales aliquam.\n"}]}'> Food truck quinoa nesciunt laborum eiusmod. Brunch 3 wolf moon tempor, sunt aliqua put a bird on it squid single-origin coffee nulla assumenda shoreditch et. Nihil anim keffiyeh helvetica, craft beer labore wes anderson cred nesciunt sapiente ea proident. Anim pariatur cliche reprehenderit, enim eiusmod high life accusamus terry richardson ad squid. 3 wolf moon officia aute, non cupidatat skateboard dolor brunch. Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS. </p>
 
                                         <div class="gallery text-center">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
-                                            <img alt="image-gallery" src="{{Vite::asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-6.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-7.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
+                                            <img alt="image-gallery" src="{{asset('resources/images/scroll-8.jpeg')}}" class="img-fluid mb-4 mt-4" style="width: 250px; height: 180px;">
                                         </div>
 
                                         <p>Ad vegan excepteur butcher vice lomo. Leggings occaecat craft beer farm-to-table, raw denim aesthetic synth nesciunt you probably haven't heard of them accusamus labore sustainable VHS.</p>

@@ -34,7 +34,7 @@
 
             <div class="single-post-content">
 
-                <div class="featured-image" style='background-image: url("{{Vite::asset('resources/images/lightbox-2.jpeg')}}");'>
+                <div class="featured-image" style='background-image: url("{{asset('resources/images/lightbox-2.jpeg')}}");'>
 
                     <div class="featured-image-overlay"></div>
 
@@ -47,7 +47,7 @@
                         <div class="post-meta-info d-flex justify-content-between">
 
                             <div class="media">
-                                <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="profile">
+                                <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="profile">
                                 <div class="media-body">
                                     <h5>Kelly Young</h5>
                                     <p>15 May 2022</p>
@@ -123,7 +123,7 @@ Click me to display Date and Time.
 
                     <p class="mb-5">Sit et angues referente proxima Emathiique nemo: herbae servant eo  corpus cornua tenuata recuso; natis parentem. Nisi nec aquarum, nymphae.</p>
                     
-                    <img src="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" alt="image-1" class="full-width img-fluid mt-4 mb-5">
+                    <img src="{{asset('resources/images/lightbox-3.jpeg')}}" alt="image-1" class="full-width img-fluid mt-4 mb-5">
 
                     <h4>Novato extrema monimenta clivo ille</h4>
 
@@ -142,7 +142,7 @@ Click me to display Date and Time.
                     <hr class="my-5">
 
                     <div class="text-center mb-5">
-                        <img src="{{Vite::asset('resources/images/slider-3.jpeg')}}" alt="image-1" class="img-fluid">
+                        <img src="{{asset('resources/images/slider-3.jpeg')}}" alt="image-1" class="img-fluid">
                     </div>
 
                     <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).</p>
@@ -173,13 +173,13 @@ Click me to display Date and Time.
                         
                         <div class="avatar--group mb-2">
                             <div class="avatar avatar-sm m-0">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle">
+                                <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle">
                             </div>
                             <div class="avatar avatar-sm">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle">
+                                <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle">
                             </div>
                             <div class="avatar avatar-sm">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
+                                <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
                             </div>
                             <div class="avatar avatar-sm">
                                 <span class="avatar-title rounded-circle">AG</span>
@@ -195,7 +195,7 @@ Click me to display Date and Time.
 
                         <div class="media mb-5 pb-5 primary-comment">
                             <div class="avatar me-4">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="rounded-circle" />
+                                <img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="rounded-circle" />
                             </div>
                             <div class="media-body">
                                 <h5 class="media-heading mb-1">Daisy Andrason</h5>
@@ -208,7 +208,7 @@ Click me to display Date and Time.
                                 
                                 <div class="media mb-4 mt-4">
                                     <div class="avatar me-4">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" class="rounded-circle" />
+                                        <img alt="avatar" src="{{asset('resources/images/profile-3.jpeg')}}" class="rounded-circle" />
                                     </div>
                                     <div class="media-body">
                                         <h5 class="media-heading mb-1">Xavier</h5>
@@ -219,7 +219,7 @@ Click me to display Date and Time.
 
                                 <div class="media mt-4">
                                     <div class="avatar me-4">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-25.jpeg')}}" class="rounded-circle" />
+                                        <img alt="avatar" src="{{asset('resources/images/profile-25.jpeg')}}" class="rounded-circle" />
                                     </div>
                                     <div class="media-body">
                                         <h5 class="media-heading mb-1">Mary McDonald</h5>
@@ -232,7 +232,7 @@ Click me to display Date and Time.
 
                         <div class="media mb-5 pb-5 primary-comment">
                             <div class="avatar me-4">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                                <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                             </div>
                             <div class="media-body">
                                 <h5 class="media-heading mb-1">Kelly Young</h5>
@@ -245,7 +245,7 @@ Click me to display Date and Time.
 
                                 <div class="media mt-4">
                                     <div class="avatar me-4">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-21.jpeg')}}" class="rounded-circle" />
+                                        <img alt="avatar" src="{{asset('resources/images/profile-21.jpeg')}}" class="rounded-circle" />
                                     </div>
                                     <div class="media-body">
                                         <h5 class="media-heading mb-1">Andy King</h5>
@@ -259,7 +259,7 @@ Click me to display Date and Time.
 
                         <div class="media mb-5 pb-5 primary-comment">
                             <div class="avatar me-4">
-                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-9.jpeg')}}" class="rounded-circle" />
+                                <img alt="avatar" src="{{asset('resources/images/profile-9.jpeg')}}" class="rounded-circle" />
                             </div>
                             <div class="media-body">
                                 <h5 class="media-heading mb-1">Alma Clarke</h5>

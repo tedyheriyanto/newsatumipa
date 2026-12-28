@@ -295,7 +295,7 @@
                                                             </div>
                                                         </div>
                                                         <div class="payment-card">
-                                                            <img src="{{ Vite::asset('resources/images/card-mastercard.svg') }}"
+                                                            <img src="{{ asset('resources/images/card-mastercard.svg') }}"
                                                                 class="align-self-center me-3" alt="americanexpress">
                                                         </div>
                                                         <div class="billing-content">
@@ -316,7 +316,7 @@
                                                             </div>
                                                         </div>
                                                         <div class="payment-card">
-                                                            <img src="{{ Vite::asset('resources/images/card-americanexpress.svg') }}"
+                                                            <img src="{{ asset('resources/images/card-americanexpress.svg') }}"
                                                                 class="align-self-center me-3" alt="americanexpress">
                                                         </div>
                                                         <div class="billing-content">
@@ -337,7 +337,7 @@
                                                             </div>
                                                         </div>
                                                         <div class="payment-card">
-                                                            <img src="{{ Vite::asset('resources/images/card-visa.svg') }}"
+                                                            <img src="{{ asset('resources/images/card-visa.svg') }}"
                                                                 class="align-self-center me-3" alt="americanexpress">
                                                         </div>
                                                         <div class="billing-content">
@@ -434,7 +434,7 @@
                                                                 <a id="cardBrandDropdown" href="javascript:void(0);"
                                                                     class="dropdown-toggle" data-bs-toggle="dropdown"
                                                                     aria-haspopup="true" aria-expanded="false"><img
-                                                                        src="{{ Vite::asset('resources/images/card-mastercard.svg') }}"
+                                                                        src="{{ asset('resources/images/card-mastercard.svg') }}"
                                                                         class="flag-width" alt="flag"> <span
                                                                         class="selectable-text">Mastercard</span> <span
                                                                         class="selectable-arrow"><svg
@@ -451,31 +451,31 @@
                                                                 <div class="dropdown-menu"
                                                                     aria-labelledby="cardBrandDropdown">
                                                                     <a class="dropdown-item"
-                                                                        data-img-value="{{ Vite::asset('resources/images/card-mastercard.svg') }}"
+                                                                        data-img-value="{{ asset('resources/images/card-mastercard.svg') }}"
                                                                         data-value="GBP - British Pound"
                                                                         href="javascript:void(0);"><img
-                                                                            src="{{ Vite::asset('resources/images/card-mastercard.svg') }}"
+                                                                            src="{{ asset('resources/images/card-mastercard.svg') }}"
                                                                             class="flag-width" alt="flag">
                                                                         Mastercard</a>
                                                                     <a class="dropdown-item"
-                                                                        data-img-value="{{ Vite::asset('resources/images/card-americanexpress.svg') }}"
+                                                                        data-img-value="{{ asset('resources/images/card-americanexpress.svg') }}"
                                                                         data-value="IDR - Indonesian Rupiah"
                                                                         href="javascript:void(0);"><img
-                                                                            src="{{ Vite::asset('resources/images/card-americanexpress.svg') }}"
+                                                                            src="{{ asset('resources/images/card-americanexpress.svg') }}"
                                                                             class="flag-width" alt="flag">
                                                                         American Express</a>
                                                                     <a class="dropdown-item"
-                                                                        data-img-value="{{ Vite::asset('resources/images/card-visa.svg') }}"
+                                                                        data-img-value="{{ asset('resources/images/card-visa.svg') }}"
                                                                         data-value="USD - US Dollar"
                                                                         href="javascript:void(0);"><img
-                                                                            src="{{ Vite::asset('resources/images/card-visa.svg') }}"
+                                                                            src="{{ asset('resources/images/card-visa.svg') }}"
                                                                             class="flag-width" alt="flag">
                                                                         Visa</a>
                                                                     <a class="dropdown-item"
-                                                                        data-img-value="{{ Vite::asset('resources/images/card-discover.svg') }}"
+                                                                        data-img-value="{{ asset('resources/images/card-discover.svg') }}"
                                                                         data-value="INR - Indian Rupee"
                                                                         href="javascript:void(0);"><img
-                                                                            src="{{ Vite::asset('resources/images/card-discover.svg') }}"
+                                                                            src="{{ asset('resources/images/card-discover.svg') }}"
                                                                             class="flag-width" alt="flag">
                                                                         Discover</a>
                                                                 </div>
@@ -533,7 +533,7 @@
                                                     <label class="form-check-label" for="flexRadioDefault1">
                                                         <img class="ms-3" width="100" height="68"
                                                             alt="settings-dark"
-                                                            src="{{ Vite::asset('resources/images/settings-light.svg') }}">
+                                                            src="{{ asset('resources/images/settings-light.svg') }}">
                                                     </label>
                                                 </div>
 
@@ -543,7 +543,7 @@
                                                     <label class="form-check-label" for="flexRadioDefault2">
                                                         <img class="ms-3" width="100" height="68"
                                                             alt="settings-light"
-                                                            src="{{ Vite::asset('resources/images/settings-dark.svg') }}">
+                                                            src="{{ asset('resources/images/settings-dark.svg') }}">
                                                     </label>
                                                 </div>
                                             </div>
@@ -751,7 +751,7 @@
                 @vite(['resources/assets/js/users/account-settings.js'])
 
                 <script type="module">
-            userProfile.addFiles("{{Vite::asset('resources/images/user-profile.jpeg')}}");
+            userProfile.addFiles("{{asset('resources/images/user-profile.jpeg')}}");
         </script>
 
                 </x-slot>

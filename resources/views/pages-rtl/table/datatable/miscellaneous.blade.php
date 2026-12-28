@@ -1595,7 +1595,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1626,7 +1626,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1657,7 +1657,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1688,7 +1688,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1719,7 +1719,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1750,7 +1750,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1781,7 +1781,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1812,7 +1812,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-3.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-3.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1843,7 +1843,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1874,7 +1874,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1905,7 +1905,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-3.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-3.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1936,7 +1936,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -1967,7 +1967,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -1998,7 +1998,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2029,7 +2029,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2060,7 +2060,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -2091,7 +2091,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2122,7 +2122,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2153,7 +2153,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -2184,7 +2184,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}"/>
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}"/>
                                         </div>
                                     </div>
                                 </td>
@@ -2215,7 +2215,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2246,7 +2246,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2277,7 +2277,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2308,7 +2308,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2339,7 +2339,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2370,7 +2370,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2401,7 +2401,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-2.png')}}">
                                         </div>
                                     </div>
                                 </td>
@@ -2432,7 +2432,7 @@
                                 <td>
                                     <div class="d-flex">
                                         <div class="usr-img-frame mr-2 rounded-circle">
-                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                            <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                         </div>
                                     </div>
                                 </td>

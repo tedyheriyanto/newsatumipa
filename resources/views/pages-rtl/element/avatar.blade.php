@@ -56,16 +56,16 @@
                     <p class="mb-5">Use <code>.badge-collapsed-img</code> class on <code>ul</code> tag.</p>
 
                     <div class="avatar avatar-xl">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar avatar-lg">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar avatar-sm">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
 
                     <div class="code-section-container show-code">
@@ -75,16 +75,16 @@
                         <div class="code-section text-left">
                             <pre>
 &lt;div class="avatar avatar-xl"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-lg"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 </pre>
                         </div>
@@ -108,16 +108,16 @@
                     <p class="mb-5">Use <code>.avatar-indicators</code> class on <code> div.avatar</code> element</p>
 
                     <div class="avatar avatar-xl avatar-indicators avatar-offline">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar avatar-lg avatar-indicators avatar-online">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar avatar-indicators avatar-offline">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
                     <div class="avatar avatar-sm avatar-indicators avatar-online">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
 
                     <div class="code-section-container">
@@ -127,16 +127,16 @@
                         <div class="code-section text-left">
                             <pre>
 &lt;div class="avatar avatar-xl avatar-indicators avatar-offline"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-lg avatar-indicators avatar-online"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-indicators avatar-offline"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm avatar-indicators avatar-online"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 </pre>
                         </div>
@@ -160,17 +160,17 @@
                     <p class="mb-5">Use <code>.rounded</code> and <code>.rounded-circle</code> class to make avatar rounded and circlular respectively.</p>
 
                     <div class="avatar avatar-xl">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded" />
                     </div>
                     <div class="avatar avatar-xl">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
 
                     <div class="avatar avatar-lg">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded" />
                     </div>
                     <div class="avatar avatar-lg">
-                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                        <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                     </div>
 
                     <div class="code-section-container">
@@ -180,17 +180,17 @@
                         <div class="code-section text-left">
                             <pre>
 &lt;div class="avatar avatar-xl"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-xl"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 
 &lt;div class="avatar avatar-lg"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-lg"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 </pre>
                         </div>
@@ -315,13 +315,13 @@
 
                     <div class="avatar--group">
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
                             <span class="avatar-title rounded-circle">AG</span>
@@ -336,13 +336,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
 &lt;span class="avatar-title rounded-circle"&gt;AG&lt;/span&gt;
@@ -373,13 +373,13 @@
                     <div class="avatar--group avatar-group-badge">
                         <span class="badge badge-success counter"></span>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
                             <span class="avatar-title rounded-circle">AG</span>
@@ -393,13 +393,13 @@
                     <div class="avatar--group avatar-group-badge">
                         <span class="badge badge-success counter">7</span>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm">
                             <span class="avatar-title rounded-circle">AG</span>
@@ -469,13 +469,13 @@
 
                     <div class="avatar--group">
                         <div class="avatar avatar-sm translateY-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateY-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateY-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateY-axis">
                             <span class="avatar-title rounded-circle">AG</span>
@@ -490,13 +490,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar avatar-sm translateY-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateY-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateY-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateY-axis"&gt;
 &lt;span class="avatar-title rounded-circle"&gt;AG&lt;/span&gt;
@@ -526,13 +526,13 @@
 
                     <div class="avatar--group">
                         <div class="avatar avatar-sm translateX-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateX-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateX-axis">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                         </div>
                         <div class="avatar avatar-sm translateX-axis">
                             <span class="avatar-title rounded-circle">AG</span>
@@ -547,13 +547,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar avatar-sm translateX-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateX-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateX-axis"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm translateX-axis"&gt;
 &lt;span class="avatar-title rounded-circle"&gt;AG&lt;/span&gt;
@@ -584,13 +584,13 @@
 
                     <div class="avatar--group">
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Lisa" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Lisa" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Mary" />
+                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Mary" />
                         </div>
                         <div class="avatar avatar-sm">
-                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Andy" />
+                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Andy" />
                         </div>
                         <div class="avatar avatar-sm">
                             <span class="avatar-title rounded-circle  bs-tooltip" data-bs-original-title="Alan Green">AG</span>
@@ -605,13 +605,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle  bs-tooltip" data-bs-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar avatar-sm"&gt;
 &lt;span class="avatar-title rounded-circle  bs-tooltip" data-bs-original-title="Alan Green"&gt;AG&lt;/span&gt;
@@ -638,37 +638,37 @@
                 <div class="widget-content widget-content-area image-style-content text-center">
 
                     <span class="avatar-chip bg-primary mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-2.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Kelly</span>
                     </span>
 
                     <span class="avatar-chip bg-success mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/delete-user-4.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Mary</span>
                     </span>
 
                     <span class="avatar-chip bg-info mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-16.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Lisa</span>
                     </span>
 
                     <span class="avatar-chip bg-danger mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-5.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Andy</span>
                     </span>
 
                     <span class="avatar-chip bg-warning mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Daisy</span>
                     </span>
                     
                     <span class="avatar-chip bg-secondary mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/delete-user-17.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/delete-user-17.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">James</span>
                     </span>
 
                     <span class="avatar-chip bg-dark mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/profile-1.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-1.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Oscar</span>
                     </span>
 
@@ -680,13 +680,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
 &lt;span class="avatar-title rounded-circle  bs-tooltip" data-original-title="Alan Green"&gt;AG&lt;/span&gt;
@@ -712,43 +712,43 @@
                 <div class="widget-content widget-content-area image-style-content text-center">
 
                     <span class="avatar-chip avatar-dismiss bg-primary mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-2.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Kelly</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
 
                     <span class="avatar-chip avatar-dismiss bg-success mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/delete-user-4.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Mary</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
 
                     <span class="avatar-chip avatar-dismiss bg-info mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-16.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Lisa</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
 
                     <span class="avatar-chip avatar-dismiss bg-danger mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-5.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Andy</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
 
                     <span class="avatar-chip avatar-dismiss bg-warning mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Daisy</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
                     
                     <span class="avatar-chip avatar-dismiss bg-secondary mb-2 me-4 position-relative">
-                        <img src="{{Vite::asset('resources/images/delete-user-17.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/delete-user-17.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">James</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
 
                     <span class="avatar-chip avatar-dismiss bg-dark mb-2 me-4">
-                        <img src="{{Vite::asset('resources/images/profile-1.jpeg')}}" alt="Person" width="96" height="96">
+                        <img src="{{asset('resources/images/profile-1.jpeg')}}" alt="Person" width="96" height="96">
                         <span class="text">Oscar</span>
                         <span class="closebtn ms-2" onclick="this.parentElement.style.display='none'">&times;</span>
                     </span>
@@ -761,13 +761,13 @@
                             <pre>
 &lt;div class="avatar--group"&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
-&lt;img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
+&lt;img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle  bs-tooltip" data-original-title="Judy Holmes" /&gt;
 &lt;/div&gt;
 &lt;div class="avatar"&gt;
 &lt;span class="avatar-title rounded-circle  bs-tooltip" data-original-title="Alan Green"&gt;AG&lt;/span&gt;

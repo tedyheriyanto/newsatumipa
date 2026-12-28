@@ -94,7 +94,7 @@
                     <td>  {{$y->jumlah_aset}}</td>
                     <td>{{$y->status}}</td>
                     <td>
-                        <img src="{{Vite::asset('resources/images/card-visa.svg')}}" class="align-self-center me-3" alt="visa">
+                        <img src="{{asset('resources/images/card-visa.svg')}}" class="align-self-center me-3" alt="visa">
                     </td>
                     <td><form method="POST" action="{{ route('delete.hapusAset', $y->id) }}">
                         @method('delete')

@@ -193,11 +193,11 @@
                 <div class="row">
                     <div class="col-lg-3 col-md-6 mb-lg-0 mb-4">
                         <div class="card style-2 mb-md-0 mb-4">
-                            <img src="{{Vite::asset('resources/images/masonry-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
+                            <img src="{{asset('resources/images/masonry-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
                             <div class="card-body px-0 pb-0">
                                 <h5 class="card-title mb-3">Excessive sugar is harmful</h5>
                                 <div class="media mt-4 mb-0 pt-1">
-                                    <img src="{{Vite::asset('resources/images/profile-14.jpeg')}}" class="card-media-image me-3" alt="">
+                                    <img src="{{asset('resources/images/profile-14.jpeg')}}" class="card-media-image me-3" alt="">
                                     <div class="media-body">
                                         <h4 class="media-heading mb-1">Alma Clark</h4>
                                         <p class="media-text">06 May</p>
@@ -208,11 +208,11 @@
                     </div>
                     <div class="col-lg-3 col-md-6 mb-lg-0 mb-4">
                         <div class="card style-2 mb-md-0 mb-4">
-                            <img src="{{Vite::asset('resources/images/grid-blog-style-2.jpeg')}}" class="card-img-top" alt="...">
+                            <img src="{{asset('resources/images/grid-blog-style-2.jpeg')}}" class="card-img-top" alt="...">
                             <div class="card-body px-0 pb-0">
                                 <h5 class="card-title mb-3">Creative Photography</h5>
                                 <div class="media mt-4 mb-0 pt-1">
-                                    <img src="{{Vite::asset('resources/images/profile-21.jpeg')}}" class="card-media-image me-3" alt="">
+                                    <img src="{{asset('resources/images/profile-21.jpeg')}}" class="card-media-image me-3" alt="">
                                     <div class="media-body">
                                         <h4 class="media-heading mb-1">Vincent</h4>
                                         <p class="media-text">09 June</p>
@@ -223,11 +223,11 @@
                     </div>
                     <div class="col-lg-3 col-md-6 mb-md-0 mb-4">
                         <div class="card style-2 mb-md-0 mb-4">
-                            <img src="{{Vite::asset('resources/images/list-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
+                            <img src="{{asset('resources/images/list-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
                             <div class="card-body px-0 pb-0">
                                 <h5 class="card-title mb-3">Plan your next trip</h5>
                                 <div class="media mt-4 mb-0 pt-1">
-                                    <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
+                                    <img src="{{asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
                                     <div class="media-body">
                                         <h4 class="media-heading mb-1">Vanessa Kirby</h4>
                                         <p class="media-text">06 July</p>
@@ -238,11 +238,11 @@
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <div class="card style-2 mb-md-0 mb-4">
-                            <img src="{{Vite::asset('resources/images/masonry-blog-style-4.jpeg')}}" class="card-img-top" alt="...">
+                            <img src="{{asset('resources/images/masonry-blog-style-4.jpeg')}}" class="card-img-top" alt="...">
                             <div class="card-body px-0 pb-0">
                                 <h5 class="card-title mb-3">My latest Vlog</h5>
                                 <div class="media mt-4 mb-0 pt-1">
-                                    <img src="{{Vite::asset('resources/images/profile-13.jpeg')}}" class="card-media-image me-3" alt="">
+                                    <img src="{{asset('resources/images/profile-13.jpeg')}}" class="card-media-image me-3" alt="">
                                     <div class="media-body">
                                         <h4 class="media-heading mb-1">David Andrason</h4>
                                         <p class="media-text">07 July</p>

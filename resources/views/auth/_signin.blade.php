@@ -28,7 +28,7 @@
 
                                 <div class="position-relative">
 
-                                    <img src="{{ Vite::asset('resources/images/auth-cover.svg') }}" alt="auth-img">
+                                    <img src="{{ asset('resources/images/auth-cover.svg') }}" alt="auth-img">
 
                                     <h2 class="mt-5 text-white font-weight-bolder px-2">SATU MIPA</h2>
                                     <p class="text-white px-2">Sistem Manajemen Terpadu MIPA</p>

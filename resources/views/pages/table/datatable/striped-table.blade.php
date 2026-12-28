@@ -46,7 +46,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Tiger </p>
                                 </div>
@@ -61,7 +61,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Garrett </p>
                                 </div>
@@ -76,7 +76,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Ashton </p>
                                 </div>
@@ -91,7 +91,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-3.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-3.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Cedric </p>
                                 </div>
@@ -106,7 +106,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Airi </p>
                                 </div>
@@ -121,7 +121,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Brielle </p>
                                 </div>
@@ -136,7 +136,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Herrod </p>
                                 </div>
@@ -151,7 +151,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-2.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Rhona </p>
                                 </div>
@@ -166,7 +166,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Colleen </p>
                                 </div>
@@ -181,7 +181,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Sonya </p>
                                 </div>
@@ -196,7 +196,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Jena </p>
                                 </div>
@@ -211,7 +211,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Quinn </p>
                                 </div>
@@ -226,7 +226,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Charde </p>                                                        
                                 </div>
@@ -241,7 +241,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-3.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-3.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Haley </p>
                                 </div>
@@ -256,7 +256,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                     </div>
                                     <p class="align-self-center mb-0 admin-name"> Tatyana </p>
                                 </div>
@@ -271,7 +271,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Michael </p>
                                 </div>
@@ -286,7 +286,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Paul </p>
                                 </div>
@@ -301,7 +301,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-2.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Gloria </p>
                                 </div>
@@ -316,7 +316,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Bradley </p>
                                 </div>
@@ -331,7 +331,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Dai </p>
                                 </div>
@@ -346,7 +346,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-1.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-1.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Jenette </p>                                                        
                                 </div>
@@ -361,7 +361,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Yuri </p>
                                 </div>
@@ -376,7 +376,7 @@
                             <td>
                                 <div class="d-flex">
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy-2.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy-2.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Caesar </p>
                                 </div>
@@ -391,7 +391,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/boy.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/boy.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Doris </p>
                                 </div>
@@ -406,7 +406,7 @@
                             <td>
                                 <div class="d-flex">                                                        
                                     <div class="usr-img-frame me-2 rounded-circle">
-                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{Vite::asset('resources/images/girl-4.png')}}">
+                                        <img alt="avatar" class="img-fluid rounded-circle" src="{{asset('resources/images/girl-4.png')}}">
                                     </div>                                                        
                                     <p class="align-self-center mb-0 admin-name"> Angelica </p>                                                        
                                 </div>

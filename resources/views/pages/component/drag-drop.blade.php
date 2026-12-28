@@ -48,7 +48,7 @@
                                 <div id='left-defaults' class='dragula'>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -63,7 +63,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-3.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -78,7 +78,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-4.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -93,7 +93,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -108,7 +108,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-6.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-6.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -128,7 +128,7 @@
                             <div class="col-sm-6">
                                 <div id='right-defaults' class='dragula'>
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-7.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -143,7 +143,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-8.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-8.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -158,7 +158,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-9.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-9.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -173,7 +173,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-10.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-10.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -188,7 +188,7 @@
                                     </div>
 
                                     <div class="media  d-md-flex d-block">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-11.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-xl-flex d-block justify-content-between">
                                                 <div class="">
@@ -249,7 +249,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                             <div class="col-md-6">
                                 <div id='left-events' class='dragula'>
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -266,7 +266,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/drag-4.jpg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/drag-4.jpg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -283,7 +283,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-26.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-26.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -300,7 +300,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/g-7.png')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/g-7.png')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -317,7 +317,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/drag-2.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/drag-2.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -338,7 +338,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                             <div class="col-md-6">
                                 <div id='right-events' class='dragula'>
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/p7.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/p7.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -355,7 +355,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/drag-1.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/drag-1.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -372,7 +372,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/g-8.png')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/g-8.png')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -389,7 +389,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/p9.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/p9.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -406,7 +406,7 @@ el.className = el.className.replace('el-drag-ex-1', '');
                                     </div>
 
                                     <div class="media   d-block d-sm-flex">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/p6.jpeg')}}" class="img-fluid ">
+                                        <img alt="avatar" src="{{asset('resources/images/p6.jpeg')}}" class="img-fluid ">
                                         <div class="media-body">
                                             <div class="d-flex justify-content-between">
                                                 <div class="">
@@ -480,7 +480,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                             <div class="col-md-6">
                                 <div id='left-rm-spill' class='dragula'>
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-15.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-15.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Alma Clarke</span> commented on Irene Collins's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>
@@ -488,7 +488,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                                     </div>
 
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-4.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Susan Phillips</span> commented on Vincent Carpenter's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>
@@ -496,7 +496,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                                     </div>
 
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-11.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-11.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Linda Nelson</span> commented on James Taylor's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>
@@ -509,7 +509,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                             <div class="col-md-6">
                                 <div id='right-rm-spill' class='dragula'>
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-12.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-12.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Grace Roberts</span> commented on Amy Diaz's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>
@@ -517,7 +517,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                                     </div>
 
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-16.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-16.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Mary Mcdonald</span> commented on Judy Holmes's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>
@@ -525,7 +525,7 @@ el.className = el.className.replace('el-drag-ex-2', '');
                                     </div>
 
                                     <div class="media d-block d-sm-flex">
-                                        <img class="" src="{{Vite::asset('resources/images/delete-user-17.jpeg')}}" alt="avatar">
+                                        <img class="" src="{{asset('resources/images/delete-user-17.jpeg')}}" alt="avatar">
                                         <div class="media-body">
                                             <h5 class=""><span class="usr-commented">Oscar Garner</span> commented on Justin Cross's <span class="comment-topic">Status</span></h5>
                                             <p class="meta-time">18 min ago</p>

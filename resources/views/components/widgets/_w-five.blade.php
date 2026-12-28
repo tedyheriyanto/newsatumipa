@@ -75,13 +75,13 @@
                     <span class="avatar-title">+6</span>
                 </div>
                 <div class="avatar translateY-axis">
-                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-8.jpeg')}}"/>
+                    <img alt="avatar" src="{{asset('resources/images/profile-8.jpeg')}}"/>
                 </div>
                 <div class="avatar translateY-axis">
-                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}"/>
+                    <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}"/>
                 </div>
                 <div class="avatar translateY-axis">
-                    <img alt="avatar" src="{{Vite::asset('resources/images/profile-19.jpeg')}}"/>
+                    <img alt="avatar" src="{{asset('resources/images/profile-19.jpeg')}}"/>
                 </div>
                 
             </div>

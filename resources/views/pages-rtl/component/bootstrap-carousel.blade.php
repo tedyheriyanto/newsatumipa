@@ -59,12 +59,12 @@
                                     </ol>
                                     <div class="carousel-inner">
                                         <div class="carousel-item active">
-                                            <img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide">
+                                            <img class="d-block w-100 slide-image" src="{{asset('resources/images/1.jpeg')}}" alt="First slide">
                                             <div class="carousel-caption">
                                                 <span class="badge">Lifestyle</span>
                                                 <h3>How To Make More Blog By Doing Less</h3>
                                                 <div class="media">
-                                                    <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
                                                     <div class="media-body">
                                                         <h6 class="user-name">User name</h6>
                                                         <p class="meta-time"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> May 14, 2022</p>
@@ -73,12 +73,12 @@
                                             </div>
                                         </div>
                                         <div class="carousel-item">
-                                            <img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Second slide">
+                                            <img class="d-block w-100 slide-image" src="{{asset('resources/images/3.jpeg')}}" alt="Second slide">
                                             <div class="carousel-caption">
                                                 <span class="badge">Lifestyle</span>
                                                 <h3>How To Make Blog</h3>
                                                 <div class="media">
-                                                    <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
                                                     <div class="media-body">
                                                         <h6 class="user-name">User name</h6>
                                                         <p class="meta-time"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> April 30, 2022</p>
@@ -87,12 +87,12 @@
                                             </div>
                                         </div>
                                         <div class="carousel-item">
-                                            <img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Third slide">
+                                            <img class="d-block w-100 slide-image" src="{{asset('resources/images/2.jpg')}}" alt="Third slide">
                                             <div class="carousel-caption">
                                                 <span class="badge">Lifestyle</span>
                                                 <h3>Best Blog Android Apps</h3>
                                                 <div class="media">
-                                                    <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-6.jpeg')}}" class="" alt="avatar">
                                                     <div class="media-body">
                                                         <h6 class="user-name">User name</h6>
                                                         <p class="meta-time"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> April 25, 2022</p>
@@ -131,19 +131,19 @@
 &lt;/ol&gt;
 &lt;div class="carousel-inner"&gt;
     &lt;div class="carousel-item active"&gt;
-        &lt;img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
+        &lt;img class="d-block w-100 slide-image" src="{{asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
         &lt;div class="carousel-caption"&gt;
             .................
         &lt;/div&gt;
     &lt;/div&gt;
     &lt;div class="carousel-item"&gt;
-        &lt;img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Second slide"&gt;
+        &lt;img class="d-block w-100 slide-image" src="{{asset('resources/images/3.jpeg')}}" alt="Second slide"&gt;
         &lt;div class="carousel-caption"&gt;
             .................
         &lt;/div&gt;
     &lt;/div&gt;
     &lt;div class="carousel-item"&gt;
-        &lt;img class="d-block w-100 slide-image" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Third slide"&gt;
+        &lt;img class="d-block w-100 slide-image" src="{{asset('resources/images/2.jpg')}}" alt="Third slide"&gt;
         &lt;div class="carousel-caption"&gt;
             .................
         &lt;/div&gt;
@@ -187,13 +187,13 @@
                             <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="First slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Second slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Second slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Third slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Third slide">
                                     </div>
                                 </div>
                             </div>
@@ -209,13 +209,13 @@
 &lt;div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel"&gt;
 &lt;div class="carousel-inner"&gt;
 &lt;div class="carousel-item active"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Second slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Second slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Third slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Third slide"&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -241,13 +241,13 @@
                             <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="First slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="First slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Second slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Second slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="Third slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="Third slide">
                                     </div>
                                 </div>
                                 <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-bs-slide="prev">
@@ -271,13 +271,13 @@
 &lt;div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel"&gt;
 &lt;div class="carousel-inner"&gt;
 &lt;div class="carousel-item active"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="First slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="First slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Second slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Second slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="Third slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="Third slide"&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-bs-slide="prev"&gt;
@@ -319,13 +319,13 @@
                                 </ol>
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="First slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="First slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="Second slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="Second slide">
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Third slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Third slide">
                                     </div>
                                 </div>
                                 <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev">
@@ -354,13 +354,13 @@
 &lt;/ol&gt;
 &lt;div class="carousel-inner"&gt;
 &lt;div class="carousel-item active"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="First slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="First slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="Second slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="Second slide"&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Third slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Third slide"&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev"&gt;
@@ -400,21 +400,21 @@
                                 </ol>
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="First slide">
                                         <div class="carousel-caption d-none d-sm-block">
                                             <h3>First slide</h3>
                                             <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
                                         </div>
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Second slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Second slide">
                                         <div class="carousel-caption d-none d-sm-block">
                                             <h3>Second slide</h3>
                                             <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
                                         </div>
                                     </div>
                                     <div class="carousel-item">
-                                        <img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Third slide">
+                                        <img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Third slide">
                                         <div class="carousel-caption d-none d-sm-block">
                                             <h3>Third slide</h3>
                                             <h5>Lorem ipsum dolor sit amet, dolore magna aliqua.</h5>
@@ -447,21 +447,21 @@
 &lt;/ol&gt;
 &lt;div class="carousel-inner"&gt;
 &lt;div class="carousel-item active"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/1.jpeg')}}" alt="First slide"&gt;
 &lt;div class="carousel-caption d-none d-sm-block"&gt;
 &lt;h3&gt;First slide&lt;/h3&gt;
 &lt;h5&gt;Lorem ipsum dolor sit amet, dolore magna aliqua.&lt;/h5&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/3.jpeg')}}" alt="Second slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/3.jpeg')}}" alt="Second slide"&gt;
 &lt;div class="carousel-caption d-none d-sm-block"&gt;
 &lt;h3&gt;Second slide&lt;/h3&gt;
 &lt;h5&gt;Lorem ipsum dolor sit amet, dolore magna aliqua.&lt;/h5&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;div class="carousel-item"&gt;
-&lt;img class="d-block w-100" src="{{Vite::asset('resources/images/2.jpg')}}" alt="Third slide"&gt;
+&lt;img class="d-block w-100" src="{{asset('resources/images/2.jpg')}}" alt="Third slide"&gt;
 &lt;div class="carousel-caption d-none d-sm-block"&gt;
 &lt;h3&gt;Third slide&lt;/h3&gt;
 &lt;h5&gt;Lorem ipsum dolor sit amet, dolore magna aliqua.&lt;/h5&gt;

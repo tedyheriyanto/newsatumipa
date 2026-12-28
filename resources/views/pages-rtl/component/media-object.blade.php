@@ -58,7 +58,7 @@
                 <div class="widget-content widget-content-area">
 
                     <div class="media">
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.</p>
@@ -73,7 +73,7 @@
                                 <pre>
 &lt;!-- Simple --&gt;
 &lt;div class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.&lt;/p&gt;
@@ -104,7 +104,7 @@
                                 Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.
                             </p>
                         </div>
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                     </div>
 
                     <div class="code-section-container">
@@ -121,7 +121,7 @@
 Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.
 &lt;/p&gt;
 &lt;/div&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;/div&gt;</pre>
                         </div>
                     </div>
@@ -143,7 +143,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 </div>
                 <div class="widget-content widget-content-area">
                     <div class="media">
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text"> Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula.</p>
@@ -158,7 +158,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Top Aligned Media --&gt;
 &lt;div class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt; Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula.&lt;/p&gt;
@@ -182,7 +182,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 </div>
                 <div class="widget-content widget-content-area">
                     <div class="media">
-                        <img class="align-self-center rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="align-self-center rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula. Integer eget lorem sodales, sodales dui vel, mattis erat. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra.</p>
@@ -197,7 +197,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Center Aligned Media --&gt;
 &lt;div class="media"&gt;
-&lt;img class="align-self-center rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="align-self-center rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula. Integer eget lorem sodales, sodales dui vel, mattis erat. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra.&lt;/p&gt;
@@ -224,7 +224,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area">
 
                     <div class="media">
-                        <img class="align-self-end rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="align-self-end rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula. Integer eget lorem sodales, sodales dui vel, mattis erat. Fusce condimentum cursus mauris et ornare.</p>
@@ -239,7 +239,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Bottom Aligned Media --&gt;
 &lt;div class="media"&gt;
-&lt;img class="align-self-end rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="align-self-end rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Pellentesque pellentesque sed magna vitae porttitor. Integer quis urna eget ligula commodo venenatis in et ligula. Integer eget lorem sodales, sodales dui vel, mattis erat. Fusce condimentum cursus mauris et ornare.&lt;/p&gt;
@@ -268,7 +268,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.</p>
                         </div>
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                     </div>
 
                     <div class="code-section-container">
@@ -283,7 +283,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.&lt;/p&gt;
 &lt;/div&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;/div&gt;
 </pre>
                         </div>
@@ -307,21 +307,21 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area">
                     <ul class="list-unstyled">
                         <li class="media">
-                            <img class="rounded" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="pic1">
+                            <img class="rounded" src="{{asset('resources/images/profile-3.jpeg')}}" alt="pic1">
                             <div class="media-body">
                                 <h4 class="media-heading">Heading</h4>
                                 <p class="media-text">Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.</p>
                             </div>
                         </li>
                         <li class="media">
-                            <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                            <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                             <div class="media-body">
                                 <h4 class="media-heading">Heading</h4>
                                 <p class="media-text">Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.</p>
                             </div>
                         </li>
                         <li class="media">
-                            <img class="rounded" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="pic1">
+                            <img class="rounded" src="{{asset('resources/images/profile-5.jpeg')}}" alt="pic1">
                             <div class="media-body">
                                 <h4 class="media-heading">Heading</h4>
                                 <p class="media-text">Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra.</p>
@@ -338,21 +338,21 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
 &lt;!-- Media List --&gt;
 &lt;ul class="list-unstyled"&gt;
 &lt;li class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-3.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.&lt;/p&gt;
 &lt;/div&gt;
 &lt;/li&gt;
 &lt;li class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.&lt;/p&gt;
 &lt;/div&gt;
 &lt;/li&gt;
 &lt;li class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-5.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra.&lt;/p&gt;
@@ -380,14 +380,14 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area nesting">
 
                     <div class="media">
-                        <img class="meta-usr-img rounded" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="pic1">
+                        <img class="meta-usr-img rounded" src="{{asset('resources/images/profile-3.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.</p>
 
                             <div class="media">
                                 <a class="meta-usr-img" href="javascript:void(0);">
-                                    <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic2">
+                                    <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic2">
                                 </a>
                                 <div class="media-body">
                                     <h4 class="media-heading">Heading</h4>
@@ -405,14 +405,14 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Nesting --&gt;
 &lt;div class="media"&gt;
-&lt;img class="meta-usr-img rounded" src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="pic1"&gt;
+&lt;img class="meta-usr-img rounded" src="{{asset('resources/images/profile-3.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.&lt;/p&gt;
 
 &lt;div class="media"&gt;
 &lt;a class="meta-usr-img" href="javascript:void(0);"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic2"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic2"&gt;
 &lt;/a&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
@@ -443,7 +443,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area notation-text">
 
                     <div class="media">
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading">Heading</h4>
                             <p class="media-text">Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.</p>
@@ -463,7 +463,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Notation Text --&gt;
 &lt;div class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;Heading&lt;/h4&gt;
 &lt;p class="media-text"&gt;Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus. Sed dapibus nulla elementum, rutrum neque eu, gravida neque.&lt;/p&gt;
@@ -495,7 +495,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area m-o-label">
 
                     <div class="media">
-                        <img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <h4 class="media-heading"><span class="media-title"> Heading</span><span class="badge badge-primary">Web Designer</span></h4>
                             <p class="media-text">Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.</p>
@@ -510,7 +510,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Badge --&gt;
 &lt;div class="media"&gt;
-&lt;img class="rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class="rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;&lt;span class="media-title"&gt; Heading&lt;/span&gt;&lt;span class="badge badge-primary"&gt;Web Designer&lt;/span&gt;&lt;/h4&gt;
 &lt;p class="media-text"&gt;Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum cursus mauris et ornare. Mauris fermentum mi id sollicitudin viverra. Aenean dignissim sed ante eget dapibus.&lt;/p&gt;
@@ -537,7 +537,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                 <div class="widget-content widget-content-area m-o-dropdown-list">
 
                     <div class="media">
-                        <img class=" rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1">
+                        <img class=" rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1">
                         <div class="media-body">
                             <div class="media-heading">
                                 <span class="media-title"> Heading</span>
@@ -565,7 +565,7 @@ Sed dapibus nulla elementum, rutrum neque eu, gravida neque. Fusce condimentum c
                                 <pre>
 &lt;!-- Dropdown List --&gt;
 &lt;div class="media"&gt;
-&lt;img class=" rounded" src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
+&lt;img class=" rounded" src="{{asset('resources/images/profile-4.jpeg')}}" alt="pic1"&gt;
 &lt;div class="media-body"&gt;
 &lt;h4 class="media-heading"&gt;&lt;span class="media-title"&gt; Heading&lt;/span&gt;
 &lt;span class="dropdown-list dropdown"&gt;

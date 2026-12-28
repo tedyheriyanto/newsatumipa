@@ -43,7 +43,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-primary">NEW</span>
-                <img src="{{Vite::asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -69,7 +69,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-8.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-8.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -93,7 +93,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-13.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-13.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -117,7 +117,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6  mb-md-0 mb-4" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger">SALE</span>
-                <img src="{{Vite::asset('resources/images/product-4.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-4.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -144,7 +144,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-primary">NEW</span>
-                <img src="{{Vite::asset('resources/images/product-5.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-5.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -170,7 +170,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6  mb-md-0 mb-4" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger">SALE</span>
-                <img src="{{Vite::asset('resources/images/product-6.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-6.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -197,7 +197,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-7.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-7.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -223,7 +223,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-1.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-1.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -249,7 +249,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6  mb-md-0 mb-4" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger">SALE</span>
-                <img src="{{Vite::asset('resources/images/product-9.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-9.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -276,7 +276,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-10.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-10.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -300,7 +300,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-primary">NEW</span>
-                <img src="{{Vite::asset('resources/images/product-11.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-11.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -326,7 +326,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-12.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-12.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -352,7 +352,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-14.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-14.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -378,7 +378,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-15.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-15.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -404,7 +404,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-16.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-16.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -430,7 +430,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-17.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-17.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -457,7 +457,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-18.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-18.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">
@@ -484,7 +484,7 @@
         <div class="col-xxl-2 col-xl-3 col-lg-3 col-md-4 col-sm-6 mb-4">
             <a class="card style-6" href="{{getRouterValue();}}/app/ecommerce/detail">
                 <span class="badge badge-danger"></span>
-                <img src="{{Vite::asset('resources/images/product-19.jpg')}}" class="card-img-top" alt="...">
+                <img src="{{asset('resources/images/product-19.jpg')}}" class="card-img-top" alt="...">
                 <div class="card-footer">
                     <div class="row">
                         <div class="col-12 mb-4">

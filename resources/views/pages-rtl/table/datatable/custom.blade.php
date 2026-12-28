@@ -56,7 +56,7 @@
                                 <td>johndoe@yahoo.com</td>
                                 <td>555-555-5555</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-9.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-9.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-primary">Approved</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -68,7 +68,7 @@
                                 <td>linda@gmail.com</td>
                                 <td>555-555-6666</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-11.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-warning">Suspended</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -80,7 +80,7 @@
                                 <td>kelly@live.com</td>
                                 <td>777-555-5555</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-danger">Closed</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -92,7 +92,7 @@
                                 <td>vinnyc@outlook.com</td>
                                 <td>555-666-5555</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-13.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-13.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-primary">Approved</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -104,7 +104,7 @@
                                 <td>lila@adobe.com</td>
                                 <td>444-444-4444</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-14.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-14.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-warning">Suspended</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -116,7 +116,7 @@
                                 <td>traci@gmail.com</td>
                                 <td>111-111-1111</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-15.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-danger">Closed</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -128,7 +128,7 @@
                                 <td>niaHill@yahoo.com</td>
                                 <td>111-666-1111</td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle profile-img" alt="avatar"></span>
                                 </td>
                                 <td class="text-center"><span class="shadow-none badge badge-primary">Approved</span></td>
                                 <td class="text-center"><a href="javascript:void(0);" class="bs-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Delete" data-original-title="Delete"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x-circle table-cancel"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></a></td>
@@ -166,7 +166,7 @@
                                 <td class="user-name">Sean Freeman</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-3.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>seanfreeman@admin.com</td>
@@ -197,7 +197,7 @@
                                 <td class="user-name">Donna Rogers</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-2.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>donnarogers@user.com</td>
@@ -227,7 +227,7 @@
                                 <td class="user-name">Irene Collins</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-4.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>irene@superadmin.com</td>
@@ -258,7 +258,7 @@
                                 <td class="user-name">Vincent Carpenter</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-5.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>vincentC@admin.com</td>
@@ -289,7 +289,7 @@
                                 <td class="user-name">Susan Phillips</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-6.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>susan@yahoo.com</td>
@@ -320,7 +320,7 @@
                                 <td class="user-name">Alexander Gray</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-7.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>alexander@gmail.com</td>
@@ -351,7 +351,7 @@
                                 <td class="user-name">Judy Holmes</td>
                                 <td class="">
                                     <a class="profile-img" href="javascript: void(0);">
-                                        <img src="{{Vite::asset('resources/images/profile-8.jpeg')}}" alt="product">
+                                        <img src="{{asset('resources/images/profile-8.jpeg')}}" alt="product">
                                     </a>
                                 </td>
                                 <td>judy@customer.com</td>
@@ -409,7 +409,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 1 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-17.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-17.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Donna</td>
                                 <td>Rogers</td>
@@ -426,7 +426,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 2 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-19.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Andy</td>
                                 <td>King</td>
@@ -443,7 +443,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 3 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-20.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-20.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Alma</td>
                                 <td>Clarke</td>
@@ -460,7 +460,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 4 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-21.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-21.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Vincent</td>
                                 <td>Carpenter</td>
@@ -477,7 +477,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 5 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-22.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-22.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Kristen</td>
                                 <td>Beck</td>
@@ -494,7 +494,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 6 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-23.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-23.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Oscar</td>
                                 <td>Garner</td>
@@ -511,7 +511,7 @@
                             <tr>
                                 <td class="checkbox-column text-center"> 7 </td>
                                 <td class="text-center">
-                                    <span><img src="{{Vite::asset('resources/images/profile-24.jpeg')}}" class="profile-img" alt="avatar"></span>
+                                    <span><img src="{{asset('resources/images/profile-24.jpeg')}}" class="profile-img" alt="avatar"></span>
                                 </td>
                                 <td>Nia</td>
                                 <td>Hillyer</td>

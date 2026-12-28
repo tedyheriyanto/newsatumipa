@@ -192,7 +192,7 @@
                             <div class="card style-5 bg-primary">
                                 <div class="card-top-content">
                                     <div class="avatar avatar-md">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-32.jpeg')}}" class="rounded-circle">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-32.jpeg')}}" class="rounded-circle">
                                     </div>
                                 </div>
                                 <div class="card-content">
@@ -252,7 +252,7 @@
                         <div class="col-xxl-7 col-xl-12 col-lg-12 col-md-12 col-sm-7 mx-auto">
 
                             <a class="card style-7" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" target="_blank">
-                                <img src="{{Vite::asset('resources/images/grid-blog-style-4.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/grid-blog-style-4.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <h5 class="card-title mb-0">Andy King</h5>
                                     <p class="card-text">Project manager</p>
@@ -299,7 +299,7 @@
                         <div class="col-xxl-7 col-xl-12 col-lg-12 col-md-12 col-sm-7 mx-auto">
 
                             <a class="card style-7" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" target="_blank">
-                                <img src="{{Vite::asset('resources/images/tl-2.jpeg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/tl-2.jpeg')}}" class="card-img-top" alt="...">
                                 <div class="card-header">
                                     <h5 class="card-title mb-0">Kelly Young</h5>
                                     <p class="card-text">Project manager</p>
@@ -346,7 +346,7 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card style-6" href="javascript:void(0);">
                                 <span class="badge badge-danger"></span>
-                                <img src="{{Vite::asset('resources/images/product-4.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-4.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-12 mb-4">
@@ -419,7 +419,7 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card style-6" href="javascript:void(0);">
                                 <span class="badge badge-danger"></span>
-                                <img src="{{Vite::asset('resources/images/product-5.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-5.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-12 mb-4">
@@ -496,7 +496,7 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card style-6  mb-md-0 mb-4" href="javascript:void(0);">
                                 <span class="badge badge-danger">SALE</span>
-                                <img src="{{Vite::asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-12 mb-4">
@@ -577,7 +577,7 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card style-6" href="javascript:void(0);">
                                 <span class="badge badge-primary">NEW</span>
-                                <img src="{{Vite::asset('resources/images/product-1.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-1.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-12 mb-4">
@@ -656,11 +656,11 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
 
                             <div class="card style-2 mb-md-0 mb-4">
-                                <img src="{{Vite::asset('resources/images/grid-blog-style-2.jpeg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/grid-blog-style-2.jpeg')}}" class="card-img-top" alt="...">
                                 <div class="card-body px-0 pb-0">
                                     <h5 class="card-title mb-3">Elegant and useful Admin Templates on Themeforest</h5>
                                     <div class="media mt-4 mb-0 pt-1">
-                                        <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
+                                        <img src="{{asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
                                         <div class="media-body">
                                             <h4 class="media-heading mb-1">Vanessa Kirby</h4>
                                             <p class="media-text">14 Mar</p>
@@ -715,7 +715,7 @@
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
 
                             <div class="card">
-                                <img src="{{Vite::asset('resources/images/lightbox-3.jpeg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/lightbox-3.jpeg')}}" class="card-img-top" alt="...">
                                 <div class="card-body">
                                     <h5 class="card-title mb-3">Card title</h5>
                                     <p class="card-text">Some quick example text to build on the card title and card's content.</p>
@@ -764,12 +764,12 @@
                         <div class="col-xxl-10 col-xl-12 col-lg-10 col-md-10 col-sm-10 mx-auto">
 
                             <div class="card style-3">
-                                <img src="{{Vite::asset('resources/images/list-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/list-blog-style-3.jpeg')}}" class="card-img-top" alt="...">
                                 <div class="card-body px-0 py-0 align-self-center">
                                     <p class="card-category mb-2">Photography</p>
                                     <h5 class="card-title mb-3">Elegant and useful Admin Templates on Themeforest</h5>
                                     <div class="media mt-4 mb-0 pt-1">
-                                        <img src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
+                                        <img src="{{asset('resources/images/profile-2.jpeg')}}" class="card-media-image me-3" alt="">
                                         <div class="media-body">
                                             <h4 class="media-heading mb-1">Vanessa Kirby</h4>
                                             <p class="media-text">14 Mar</p>
@@ -893,7 +893,7 @@ Card Title
 
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card mb-md-0 mb-4" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" target="_blank">
-                                <img src="{{Vite::asset('resources/images/product-2.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-2.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-6">
@@ -950,7 +950,7 @@ Card Title
                         
                         <div class="col-xxl-6 col-xl-12 col-lg-12 col-md-12 col-sm-6 mx-auto">
                             <a class="card" href="https://themeforest.net/item/cork-responsive-admin-dashboard-template/25582188" target="_blank">
-                                <img src="{{Vite::asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
+                                <img src="{{asset('resources/images/product-3.jpg')}}" class="card-img-top" alt="...">
                                 <div class="card-footer">
                                     <div class="row">
                                         <div class="col-6">
@@ -1013,7 +1013,7 @@ Card Title
                                     <div class="media mt-0 mb-3">
                                         <div class="">
                                             <div class="avatar avatar-md avatar-indicators avatar-online me-3">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-2.jpeg')}}" class="rounded-circle avatar-img">
+                                                <img alt="avatar" src="{{asset('resources/images/profile-2.jpeg')}}" class="rounded-circle avatar-img">
                                             </div>
                                         </div>
                                         <div class="media-body">
@@ -1118,16 +1118,16 @@ Card Title
                                         
                                         <div class="avatar--group">
                                             <div class="avatar avatar-sm ms-0">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="avatar avatar-sm">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="avatar avatar-sm">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle" />
                                             </div>
                                             <div class="avatar avatar-sm">
-                                                <img alt="avatar" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
+                                                <img alt="avatar" src="{{asset('resources/images/profile-12.jpeg')}}" class="rounded-circle" />
                                             </div>
                                         </div>
 

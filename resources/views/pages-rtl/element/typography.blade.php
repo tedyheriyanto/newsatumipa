@@ -291,7 +291,7 @@
                             <blockquote class="blockquote media-object">
                                 <div class="media">
                                     <div class="usr-img me-2">
-                                        <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="br-30">
+                                        <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="br-30">
                                     </div>
                                     <div class="media-body align-self-center">
                                        <p class="d-inline">Morbi luctus elit eu sem euismod, at elementum odio tincidunt.</p>

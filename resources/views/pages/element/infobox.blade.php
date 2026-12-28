@@ -97,7 +97,7 @@
                 </div>
                 <div class="widget-content widget-content-area text-center">
                     <div class="info-box-2">
-                        <div class="info-box-2-bg" style="background-image: url({{Vite::asset('resources/images/infobox-1.jpg')}});"></div>
+                        <div class="info-box-2-bg" style="background-image: url({{asset('resources/images/infobox-1.jpg')}});"></div>
                         <div class="info-box-2-bg-blur"></div>
                         <div class="info-box-2-content-wrapper">
                             <h3 class="info-box-2-title">Kick Start you new project with <br/> ease!</h3>
@@ -182,7 +182,7 @@
                 <div class="widget-content widget-content-area text-center">
 
                     <div class="info-box-4">
-                        <div class="info-box-4-bg"  style="background-image: url({{Vite::asset('resources/images/infobox-2.jpg')}});"></div>
+                        <div class="info-box-4-bg"  style="background-image: url({{asset('resources/images/infobox-2.jpg')}});"></div>
                         <div class="info-box-4-bg-blur"></div>
                         <div class="info-box-4-content-wrapper">
                             <h3 class="info-box-4-title">Kick Start you new project with ease!</h3>

@@ -81,7 +81,7 @@
                                         <div class="col-sm-4 col-12">
                                             <div class="mb-4">
                                                 <button class="btn  btn-social-login w-100 ">
-                                                    <img src="{{ Vite::asset('resources/images/google-gmail.svg') }}"
+                                                    <img src="{{ asset('resources/images/google-gmail.svg') }}"
                                                         alt="" class="img-fluid">
                                                     <span class="btn-text-inner">Google</span>
                                                 </button>
@@ -91,7 +91,7 @@
                                         <div class="col-sm-4 col-12">
                                             <div class="mb-4">
                                                 <button class="btn  btn-social-login w-100">
-                                                    <img src="{{ Vite::asset('resources/images/github-icon.svg') }}"
+                                                    <img src="{{ asset('resources/images/github-icon.svg') }}"
                                                         alt="" class="img-fluid">
                                                     <span class="btn-text-inner">Github</span>
                                                 </button>
@@ -101,7 +101,7 @@
                                         <div class="col-sm-4 col-12">
                                             <div class="mb-4">
                                                 <button class="btn  btn-social-login w-100">
-                                                    <img src="{{ Vite::asset('resources/images/twitter.svg') }}"
+                                                    <img src="{{ asset('resources/images/twitter.svg') }}"
                                                         alt="" class="img-fluid">
                                                     <span class="btn-text-inner">Twitter</span>
                                                 </button>

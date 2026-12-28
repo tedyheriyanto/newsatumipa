@@ -29,7 +29,7 @@
                                     <div class="media mb-4">
                                         
                                         <div class="avatar avatar-lg me-3">
-                                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class="rounded-circle">
+                                            <img alt="avatar" src="{{asset('resources/images/profile-7.jpeg')}}" class="rounded-circle">
                                         </div>
 
                                         <div class="media-body align-self-center">

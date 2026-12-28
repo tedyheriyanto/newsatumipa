@@ -14,7 +14,7 @@
 
         <div class="media">
             <div class="w-img">
-                <img src="{{Vite::asset('resources/images/profile-19.jpeg')}}" alt="avatar">
+                <img src="{{asset('resources/images/profile-19.jpeg')}}" alt="avatar">
             </div>
             <div class="media-body">
                 <h6>Jimmy Turner</h6>

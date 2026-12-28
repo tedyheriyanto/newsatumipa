@@ -65,7 +65,7 @@
                                         <div class="searchable-items">
                                             <div class="items">
                                                 <div class="user-profile">
-                                                    <img src="{{Vite::asset('resources/images/profile-5.jpeg')}}" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-5.jpeg')}}" alt="avatar">
                                                 </div>
                                                 <div class="user-name">
                                                     <p class="">Alan Green</p>
@@ -83,7 +83,7 @@
 
                                             <div class="items">
                                                 <div class="user-profile">
-                                                    <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="avatar">
                                                 </div>
                                                 <div class="user-name">
                                                     <p class="">Linda Nelson</p>
@@ -101,7 +101,7 @@
 
                                             <div class="items">
                                                 <div class="user-profile">
-                                                    <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="avatar">
                                                 </div>
                                                 <div class="user-name">
                                                     <p class="">Lila Perry</p>
@@ -120,7 +120,7 @@
 
                                             <div class="items">
                                                 <div class="user-profile">
-                                                    <img src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-3.jpeg')}}" alt="avatar">
                                                 </div>
                                                 <div class="user-name">
                                                     <p class="">Andy King</p>
@@ -138,7 +138,7 @@
 
                                             <div class="items">
                                                 <div class="user-profile">
-                                                    <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" alt="avatar">
+                                                    <img src="{{asset('resources/images/profile-15.jpeg')}}" alt="avatar">
                                                 </div>
                                                 <div class="user-name">
                                                     <p class="">Jesse Cory</p>

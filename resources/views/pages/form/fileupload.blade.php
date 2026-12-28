@@ -241,8 +241,8 @@ document.querySelector('.file-upload-multiple')
         <script src="{{asset('plugins/filepond/filepondPluginFileValidateSize.min.js')}}"></script>
         <script src="{{asset('plugins/filepond/custom-filepond.js')}}"></script>
         <script>
-            singleFile.addFiles("{{Vite::asset('resources/images/drag-1.jpeg')}}");
-            multifiles.addFiles("{{Vite::asset('resources/images/list-blog-style-2.jpeg')}}");
+            singleFile.addFiles("{{asset('resources/images/drag-1.jpeg')}}");
+            multifiles.addFiles("{{asset('resources/images/list-blog-style-2.jpeg')}}");
         </script>
     </x-slot>
     <!--  END CUSTOM SCRIPTS FILE  -->

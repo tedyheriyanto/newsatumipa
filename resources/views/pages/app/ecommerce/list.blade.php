@@ -41,7 +41,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-3.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-3.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Nike Green Shoes</span>
@@ -70,7 +70,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-8.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-8.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Drone</span>
@@ -99,7 +99,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-13.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-13.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Smart Cleaner</span>
@@ -130,7 +130,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-4.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-4.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Camera</span>
@@ -161,7 +161,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-5.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-5.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Nike Shoes</span>
@@ -192,7 +192,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-6.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-6.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">MicroPhone</span>
@@ -223,7 +223,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-7.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-7.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Monitor</span>
@@ -254,7 +254,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-1.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-1.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Shoes</span>
@@ -285,7 +285,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-9.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-9.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Speakers</span>
@@ -316,7 +316,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-10.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-10.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">XBox</span>
@@ -347,7 +347,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-11.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-11.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Phone</span>
@@ -378,7 +378,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-12.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-12.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Selfi Stick</span>
@@ -409,7 +409,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-14.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-14.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Sunglasses</span>
@@ -440,7 +440,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-15.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-15.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Flashlight</span>
@@ -471,7 +471,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-16.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-16.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Smart Watch</span>
@@ -502,7 +502,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-17.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-17.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Lamp</span>
@@ -533,7 +533,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-18.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-18.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Tablet</span>
@@ -564,7 +564,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-19.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-19.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Chair</span>
@@ -595,7 +595,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/product-14.jpg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/product-14.jpg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Sunglasses</span>

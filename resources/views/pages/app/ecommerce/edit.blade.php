@@ -167,7 +167,7 @@
         <script src="{{asset('plugins/tagify/tagify.min.js')}}"></script>
         @vite(['resources/assets/js/apps/ecommerce-create.js'])
         <script type="module">
-            ecommerce.addFiles("{{Vite::asset('resources/images/product-1.jpg')}}", "{{Vite::asset('resources/images/product-3.jpg')}}", "{{Vite::asset('resources/images/product-5.jpg')}}");
+            ecommerce.addFiles("{{asset('resources/images/product-1.jpg')}}", "{{asset('resources/images/product-3.jpg')}}", "{{asset('resources/images/product-5.jpg')}}");
         </script>
     </x-slot>
     <!--  END CUSTOM SCRIPTS FILE  -->

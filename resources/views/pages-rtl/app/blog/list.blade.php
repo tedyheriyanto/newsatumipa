@@ -46,7 +46,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Digital Marketing Guide</span>
@@ -74,7 +74,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">How to make money blogging</span>
@@ -102,7 +102,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">33 On-Page SEO Tips</span>
@@ -132,7 +132,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">How to start an Ad agency</span>
@@ -162,7 +162,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Elegant Admin Templates on Themeforeset</span>
@@ -192,7 +192,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">List of Best Wordpress Themes</span>
@@ -222,7 +222,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">MailChimp VS Aweber</span>
@@ -252,7 +252,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Tesla Modal 3 Review</span>
@@ -282,7 +282,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">The Best Web3 Resources</span>
@@ -312,7 +312,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">List of Best Javascript Frameworks</span>
@@ -342,7 +342,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">14 Tips to improve your photography</span>
@@ -372,7 +372,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">The ideal work from home office setup</span>
@@ -402,7 +402,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">Top haunted houses in Great Britain</span>
@@ -432,7 +432,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">29 Most Beautiful Places in the World</span>
@@ -462,7 +462,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">21 Habits of highly productive people</span>
@@ -492,7 +492,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">9 Reasons why sugar is bad for your health</span>
@@ -522,7 +522,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-2.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">7 Effective ways to instantly look more faishonable</span>
@@ -552,7 +552,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-3.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">How to plan a trip in 7 easy steps</span>
@@ -582,7 +582,7 @@
                             <td>
                                 <div class="d-flex justify-content-left align-items-center">
                                     <div class="avatar  me-3">
-                                        <img src="{{Vite::asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
+                                        <img src="{{asset('resources/images/avatars-1.svg')}}" alt="Avatar" width="64" height="64">
                                     </div>
                                     <div class="d-flex flex-column">
                                         <span class="text-truncate fw-bold">14 Tips to improve your photography</span>

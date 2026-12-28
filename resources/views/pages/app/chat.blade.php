@@ -30,7 +30,7 @@
                             <div class="person" data-chat="person6">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-4.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-4.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -45,7 +45,7 @@
                             <div class="person" data-chat="person1">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-3.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-3.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -60,7 +60,7 @@
                             <div class="person" data-chat="person2">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -75,7 +75,7 @@
                             <div class="person" data-chat="person3">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-23.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-23.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -90,7 +90,7 @@
                             <div class="person" data-chat="person4">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-7.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -105,7 +105,7 @@
                             <div class="person" data-chat="person5">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-15.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -120,7 +120,7 @@
                             <div class="person" data-chat="person7">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-32.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-32.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -135,7 +135,7 @@
                             <div class="person" data-chat="person8">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-33.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-33.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -150,7 +150,7 @@
                             <div class="person" data-chat="person9">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-21.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-21.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -165,7 +165,7 @@
                             <div class="person" data-chat="person10">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -180,7 +180,7 @@
                             <div class="person" data-chat="person11">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-26.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-26.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -195,7 +195,7 @@
                             <div class="person border-none" data-chat="person12">
                                 <div class="user-info">
                                     <div class="f-head">
-                                        <img src="{{Vite::asset('resources/images/profile-20.jpeg')}}" alt="avatar">
+                                        <img src="{{asset('resources/images/profile-20.jpeg')}}" alt="avatar">
                                     </div>
                                     <div class="f-body">
                                         <div class="meta-info">
@@ -208,7 +208,7 @@
                             </div>                                        
                         </div>
                     </div>
-                    <div class="chat-box" style="background-image: url({{Vite::asset('resources/images/bg.png')}});">
+                    <div class="chat-box" style="background-image: url({{asset('resources/images/bg.png')}});">
 
                         <div class="chat-not-selected">
                             <p> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-message-square"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg> Click User To Chat</p>
@@ -216,7 +216,7 @@
 
                         <div class="chat-box-inner">
                             <div class="chat-meta-user">
-                                <div class="current-chat-user-name"><span><img src="{{Vite::asset('resources/images/90x90.jpg')}}" alt="dynamic-image"><span class="name"></span></span></div>
+                                <div class="current-chat-user-name"><span><img src="{{asset('resources/images/90x90.jpg')}}" alt="dynamic-image"><span class="name"></span></span></div>
 
                                 <div class="chat-action-btn align-self-center">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone  phone-call-screen"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>

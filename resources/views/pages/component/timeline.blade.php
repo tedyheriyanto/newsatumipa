@@ -58,7 +58,7 @@
                         <li class="timeline-item">
                             <span class="timeline-item-icon avatar-icon">
                                 <i class="avatar">
-                                    <img alt="profile" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" />
+                                    <img alt="profile" src="{{asset('resources/images/profile-5.jpeg')}}" />
                                 </i>
                             </span>
                             <div class="new-comment">
@@ -71,7 +71,7 @@
                             </span>
                             <div class="timeline-item-description">
                                 <i>
-                                    <img alt="profile" src="{{Vite::asset('resources/images/profile-20.jpeg')}}" />
+                                    <img alt="profile" src="{{asset('resources/images/profile-20.jpeg')}}" />
                                 </i>
                                 <span class="align-self-center"><a href="#">Mary McDonald</a> has changed <a href="#">2 attributes</a> on <span>May 21, 2022</span></span>
                             </div>
@@ -82,7 +82,7 @@
                             </span>
                             <div class="timeline-item-description">
                                 <i>
-                                    <img alt="profile" src="{{Vite::asset('resources/images/profile-12.jpeg')}}" />
+                                    <img alt="profile" src="{{asset('resources/images/profile-12.jpeg')}}" />
                                 </i>
                                 <span class="align-self-center"><a href="#">Linda Park</a> moved <a href="#">Eric Lubin</a> to <a href="#"> Technical Test</a> on <span>May 20, 2022</span></span>
                             </div>
@@ -94,7 +94,7 @@
                             <div class="timeline-item-wrapper">
                                 <div class="timeline-item-description">
                                     <i>
-                                        <img alt="profile" src="{{Vite::asset('resources/images/profile-24.jpeg')}}" />
+                                        <img alt="profile" src="{{asset('resources/images/profile-24.jpeg')}}" />
                                     </i>
                                     <span class="align-self-center"><a href="#">Daisy Anderson</a> commented on <span>May 20, 2022</span></span>
                                 </div>
@@ -113,13 +113,13 @@
                                     Show 3 replies
                                     <div class="avatar--group ms-3">
                                         <div class="avatar avatar-sm">
-                                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class="rounded-circle">
+                                            <img alt="avatar" src="{{asset('resources/images/profile-16.jpeg')}}" class="rounded-circle">
                                         </div>
                                         <div class="avatar avatar-sm">
-                                            <img alt="avatar" src="{{Vite::asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle">
+                                            <img alt="avatar" src="{{asset('resources/images/delete-user-4.jpeg')}}" class="rounded-circle">
                                         </div>
                                         <div class="avatar avatar-sm">
-                                            <img alt="avatar" src="{{Vite::asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
+                                            <img alt="avatar" src="{{asset('resources/images/profile-5.jpeg')}}" class="rounded-circle">
                                         </div>
                                         <div class="avatar avatar-sm">
                                             <span class="avatar-title rounded-circle">AG</span>
@@ -380,7 +380,7 @@
                                     <p class="">09:00</p>
                                 </div>
                                 <div class="t-img">
-                                    <img src="{{Vite::asset('resources/images/profile-20.jpeg')}}" alt="avatar">
+                                    <img src="{{asset('resources/images/profile-20.jpeg')}}" alt="avatar">
                                 </div>
                                 <div class="t-meta-time">
                                     <p class="">25 mins ago</p>
@@ -412,7 +412,7 @@
                                     <p class="">11:00</p>
                                 </div>
                                 <div class="t-img">
-                                    <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" alt="avatar">
+                                    <img src="{{asset('resources/images/profile-6.jpeg')}}" alt="avatar">
                                 </div>
                                 <div class="t-meta-time">
                                     <p class="">4 hrs ago</p>
@@ -428,7 +428,7 @@
                                     <p class="">12:00</p>
                                 </div>
                                 <div class="t-img">
-                                    <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="avatar">
+                                    <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="avatar">
                                 </div>
                                 <div class="t-meta-time">
                                     <p class="">6 hrs ago</p>
@@ -472,7 +472,7 @@
 &lt;p class=""&gt;09:00&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class="t-img"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-20.jpeg')}}"&gt;
+&lt;img src="{{asset('resources/images/profile-20.jpeg')}}"&gt;
 &lt;/div&gt;
 &lt;div class="t-meta-time"&gt;
 &lt;p class=""&gt;25 mins ago&lt;/p&gt;
@@ -504,7 +504,7 @@
 &lt;p class=""&gt;11:00&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class="t-img"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-6.jpeg')}}"&gt;
+&lt;img src="{{asset('resources/images/profile-6.jpeg')}}"&gt;
 &lt;/div&gt;
 &lt;div class="t-meta-time"&gt;
 &lt;p class=""&gt;4 hrs ago&lt;/p&gt;
@@ -520,7 +520,7 @@
 &lt;p class=""&gt;12:00&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class="t-img"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-11.jpeg')}}"&gt;
+&lt;img src="{{asset('resources/images/profile-11.jpeg')}}"&gt;
 &lt;/div&gt;
 &lt;div class="t-meta-time"&gt;
 &lt;p class=""&gt;6 hrs ago&lt;/p&gt;
@@ -575,7 +575,7 @@
                                     <li>
                                         <div class="modern-timeline-badge"></div>
                                         <div class="modern-timeline-panel">
-                                            <div class="modern-timeline-preview"><img src="{{Vite::asset('resources/images/tl-2.jpeg')}}" alt="timeline"></div>
+                                            <div class="modern-timeline-preview"><img src="{{asset('resources/images/tl-2.jpeg')}}" alt="timeline"></div>
                                             <div class="modern-timeline-body">
                                                 <h4 class="mb-4">Front-End Framework</h4>
                                                 <p class="mb-4">Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.</p>
@@ -586,7 +586,7 @@
                                     <li>
                                         <div class="modern-timeline-badge"></div>
                                         <div class="modern-timeline-panel">
-                                            <div class="modern-timeline-preview"><img src="{{Vite::asset('resources/images/tl-4.jpeg')}}" alt="timeline"></div>
+                                            <div class="modern-timeline-preview"><img src="{{asset('resources/images/tl-4.jpeg')}}" alt="timeline"></div>
                                             <div class="modern-timeline-body">
                                                 <h4 class="mb-4">Web Development</h4>
                                                 <p class="mb-4">Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.</p>
@@ -597,7 +597,7 @@
                                     <li>
                                         <div class="modern-timeline-badge"></div>
                                         <div class="modern-timeline-panel">
-                                            <div class="modern-timeline-preview"><img src="{{Vite::asset('resources/images/tl-3.jpeg')}}" alt="timeline"></div>
+                                            <div class="modern-timeline-preview"><img src="{{asset('resources/images/tl-3.jpeg')}}" alt="timeline"></div>
                                             <div class="modern-timeline-body">
                                                 <h4 class="mb-4">Theme Development</h4>
                                                 <p class="mb-4">Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.</p>
@@ -608,7 +608,7 @@
                                     <li>
                                         <div class="modern-timeline-badge"></div>
                                         <div class="modern-timeline-panel">
-                                            <div class="modern-timeline-preview"><img src="{{Vite::asset('resources/images/tl-5.jpeg')}}" alt="timeline"></div>
+                                            <div class="modern-timeline-preview"><img src="{{asset('resources/images/tl-5.jpeg')}}" alt="timeline"></div>
                                             <div class="modern-timeline-body">
                                                 <h4 class="mb-4">Plugin Development</h4>
                                                 <p class="mb-4">Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.</p>
@@ -638,7 +638,7 @@
 &lt;li&gt;
 &lt;div class="modern-timeline-badge"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-panel"&gt;
-&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{Vite::asset('resources/images/tl-5.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
+&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{asset('resources/images/tl-5.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-body"&gt;
     &lt;h4 class="mb-4"&gt;Front-End Framework&lt;/h4&gt;
     &lt;p class="mb-4"&gt;Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.&lt;/p&gt;
@@ -649,7 +649,7 @@
 &lt;li&gt;
 &lt;div class="modern-timeline-badge"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-panel"&gt;
-&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{Vite::asset('resources/images/tl-2.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
+&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{asset('resources/images/tl-2.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-body"&gt;
     &lt;h4 class="mb-4"&gt;Web Development&lt;/h4&gt;
     &lt;p class="mb-4"&gt;Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.&lt;/p&gt;
@@ -660,7 +660,7 @@
 &lt;li&gt;
 &lt;div class="modern-timeline-badge"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-panel"&gt;
-&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{Vite::asset('resources/images/tl-3.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
+&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{asset('resources/images/tl-3.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-body"&gt;
     &lt;h4 class="mb-4"&gt;Theme Development&lt;/h4&gt;
     &lt;p class="mb-4"&gt;Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.&lt;/p&gt;
@@ -671,7 +671,7 @@
 &lt;li&gt;
 &lt;div class="modern-timeline-badge"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-panel"&gt;
-&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{Vite::asset('resources/images/tl-4.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
+&lt;div class="modern-timeline-preview"&gt;&lt;img src="{{asset('resources/images/tl-4.jpeg')}}" alt="timeline"&gt;&lt;/div&gt;
 &lt;div class="modern-timeline-body"&gt;
     &lt;h4 class="mb-4"&gt;Plugin Development&lt;/h4&gt;
     &lt;p class="mb-4"&gt;Map where your photos were taken and discover local points of interest. Map where your photos. Map where your photos were taken and discover.&lt;/p&gt;
@@ -714,7 +714,7 @@
                             
                             <div class="timeline-post-content">
                                 <div class="user-profile">
-                                    <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="">
+                                    <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="">
                                 </div>
                                 <div class="">
                                     <h4>Laurie Fox</h4>
@@ -727,11 +727,11 @@
                                         quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
                                         consequat.</p>
                                         <div class="post-contributers">
-                                            <img src="{{Vite::asset('resources/images/profile-25.jpeg')}}" alt="">
-                                            <img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" alt="">
-                                            <img src="{{Vite::asset('resources/images/profile-8.jpeg')}}" alt="">
-                                            <img src="{{Vite::asset('resources/images/profile-10.jpeg')}}" alt="">
-                                            <img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" alt="">
+                                            <img src="{{asset('resources/images/profile-25.jpeg')}}" alt="">
+                                            <img src="{{asset('resources/images/profile-15.jpeg')}}" alt="">
+                                            <img src="{{asset('resources/images/profile-8.jpeg')}}" alt="">
+                                            <img src="{{asset('resources/images/profile-10.jpeg')}}" alt="">
+                                            <img src="{{asset('resources/images/profile-12.jpeg')}}" alt="">
                                         </div>
                                     </div>
                                 </div>
@@ -739,7 +739,7 @@
 
                             <div class="timeline-post-content post-gallery">
                                 <div class="user-profile">
-                                    <img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" alt="avatar">
+                                    <img src="{{asset('resources/images/profile-7.jpeg')}}" alt="avatar">
                                 </div>
                                 <div class="">
                                     <h4>Justin Cross</h4>
@@ -752,9 +752,9 @@
                                         quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
                                         consequat.</p>
                                         <div class="post-gallery-img">
-                                            <img src="{{Vite::asset('resources/images/grid-blog-style-2.jpeg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/grid-blog-style-1.jpg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/list-blog-style-2.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/grid-blog-style-2.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/grid-blog-style-1.jpg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/list-blog-style-2.jpeg')}}" alt="timeline">
                                         </div>
                                     </div>
                                 </div>
@@ -762,7 +762,7 @@
 
                             <div class="timeline-post-content">
                                 <div class="user-profile">
-                                    <img src="{{Vite::asset('resources/images/profile-25.jpeg')}}" alt="avatar">
+                                    <img src="{{asset('resources/images/profile-25.jpeg')}}" alt="avatar">
                                 </div>
                                 <div class="">
                                     <h4>Sonia Shaw</h4>
@@ -775,11 +775,11 @@
                                         quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
                                         consequat.</p>
                                         <div class="post-contributers">
-                                            <img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" alt="timeline">
-                                            <img src="{{Vite::asset('resources/images/profile-10.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/profile-6.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/profile-16.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/profile-11.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/profile-7.jpeg')}}" alt="timeline">
+                                            <img src="{{asset('resources/images/profile-10.jpeg')}}" alt="timeline">
                                         </div>
                                     </div>
                                 </div>
@@ -801,7 +801,7 @@
 
 &lt;div class="timeline-post-content"&gt;
 &lt;div class="user-profile"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class=""&gt;
+&lt;img src="{{asset('resources/images/profile-11.jpeg')}}" class=""&gt;
 &lt;/div&gt;
 &lt;div class=""&gt;
 &lt;h4&gt;Laurie Fox&lt;/h4&gt;
@@ -814,11 +814,11 @@
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
     consequat.&lt;/p&gt;
     &lt;div class="post-contributers"&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-25.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-15.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-8.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-10.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-12.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-25.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-15.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-8.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-10.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-12.jpeg')}}" class=""&gt;
     &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -826,7 +826,7 @@
 
 &lt;div class="timeline-post-content post-gallery"&gt;
 &lt;div class="user-profile"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class=""&gt;
+&lt;img src="{{asset('resources/images/profile-7.jpeg')}}" class=""&gt;
 &lt;/div&gt;
 &lt;div class=""&gt;
 &lt;h4&gt;Justin Cross&lt;/h4&gt;
@@ -839,9 +839,9 @@
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
     consequat.&lt;/p&gt;
     &lt;div class="post-gallery-img"&gt;
-        &lt;img src="{{Vite::asset('resources/images/grid-blog-style-2.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/grid-blog-style-1.jpg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/list-blog-style-2.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/grid-blog-style-2.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/grid-blog-style-1.jpg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/list-blog-style-2.jpeg')}}" class=""&gt;
     &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -849,7 +849,7 @@
 
 &lt;div class="timeline-post-content"&gt;
 &lt;div class="user-profile"&gt;
-&lt;img src="{{Vite::asset('resources/images/profile-25.jpeg')}}" class=""&gt;
+&lt;img src="{{asset('resources/images/profile-25.jpeg')}}" class=""&gt;
 &lt;/div&gt;
 &lt;div class=""&gt;
 &lt;h4&gt;Sonia Shaw&lt;/h4&gt;
@@ -862,11 +862,11 @@
     quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
     consequat.&lt;/p&gt;
     &lt;div class="post-contributers"&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-6.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-16.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-11.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-7.jpeg')}}" class=""&gt;
-        &lt;img src="{{Vite::asset('resources/images/profile-10.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-6.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-16.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-11.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-7.jpeg')}}" class=""&gt;
+        &lt;img src="{{asset('resources/images/profile-10.jpeg')}}" class=""&gt;
     &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;

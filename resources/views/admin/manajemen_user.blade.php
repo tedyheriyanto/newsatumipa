@@ -83,7 +83,7 @@
                                                 <div class="d-flex">
                                                     <div class="usr-img-frame me-2 rounded-circle">
                                                         <img alt="avatar" class="img-fluid rounded-circle"
-                                                            src="{{ Vite::asset('resources/images/profile-12.jpeg') }}">
+                                                            src="{{ asset('resources/images/profile-12.jpeg') }}">
                                                     </div>
                                                     <p class="align-self-center mb-0 user-name"> {{ $item->name }}
                                                     </p>

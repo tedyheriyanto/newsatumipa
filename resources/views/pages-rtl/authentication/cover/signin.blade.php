@@ -27,7 +27,7 @@
     
                         <div class="position-relative">
     
-                            <img src="{{Vite::asset('resources/images/auth-cover.svg')}}" alt="auth-img">
+                            <img src="{{asset('resources/images/auth-cover.svg')}}" alt="auth-img">
     
                             <h2 class="mt-5 text-white font-weight-bolder px-2">Join the community of expert developers</h2>
                             <p class="text-white px-2">It is easy to setup with great customer experience. Start your 7-day free trial</p>
@@ -89,7 +89,7 @@
                                 <div class="col-sm-4 col-12">
                                     <div class="mb-4">
                                         <button class="btn  btn-social-login w-100 ">
-                                            <img src="{{Vite::asset('resources/images/google-gmail.svg')}}" alt="" class="img-fluid">
+                                            <img src="{{asset('resources/images/google-gmail.svg')}}" alt="" class="img-fluid">
                                             <span class="btn-text-inner">Google</span>
                                         </button>
                                     </div>
@@ -98,7 +98,7 @@
                                 <div class="col-sm-4 col-12">
                                     <div class="mb-4">
                                         <button class="btn  btn-social-login w-100">
-                                            <img src="{{Vite::asset('resources/images/github-icon.svg')}}" alt="" class="img-fluid">
+                                            <img src="{{asset('resources/images/github-icon.svg')}}" alt="" class="img-fluid">
                                             <span class="btn-text-inner">Github</span>
                                         </button>
                                     </div>
@@ -107,7 +107,7 @@
                                 <div class="col-sm-4 col-12">
                                     <div class="mb-4">
                                         <button class="btn  btn-social-login w-100">
-                                            <img src="{{Vite::asset('resources/images/twitter.svg')}}" alt="" class="img-fluid">
+                                            <img src="{{asset('resources/images/twitter.svg')}}" alt="" class="img-fluid">
                                             <span class="btn-text-inner">Twitter</span>
                                         </button>
                                     </div>

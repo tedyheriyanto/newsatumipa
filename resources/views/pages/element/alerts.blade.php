@@ -302,7 +302,7 @@ role="alert"&gt;
                         </div>
                     </div>
 
-                    <div class="alert alert-background alert-dismissible fade show mb-4" role="alert" style="background-image: url('{{Vite::asset('resources/images/ab-1.jpeg')}}')"> <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  data-bs-dismiss="alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x close"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button> <strong>New!</strong> Alert with background image. </div>
+                    <div class="alert alert-background alert-dismissible fade show mb-4" role="alert" style="background-image: url('{{asset('resources/images/ab-1.jpeg')}}')"> <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"  data-bs-dismiss="alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x close"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button> <strong>New!</strong> Alert with background image. </div>
 
                     <div class="code-section-container">
                                 
