@@ -40,7 +40,7 @@
                 background-size: cover; ">
                 <div class="d-flex justify-content-start align-items-center gap-2 p-4">
                     <img src="{{ asset('Icons/logo.png') }}" alt="">
-                    <p class="h1 mb-0 text-black fw-bolder">SATU<span class="text-info">MIPA</span> </p>
+                    <p class="h1 mb-0 text-black fw-bolder">SIM<span class="text-info">TA</span> </p>
                 </div>
                 <div class="auth-container d-flex">
 
@@ -55,18 +55,16 @@
                                             <div class="row m-lg-4">
                                                 <h2 class="fw-bolder text-center" style="color: rgb(0, 80, 155)">Login
                                                 </h2>
-                                                <p style="background-color: khaki; border-radius: 0.5em;">
-                                                    Anda dapat login dengan menggunakan akun SIAKAD Untan atau Email yang didaftarkan oleh Jurusan
-                                                </p>
+                                               
                                                 <div class="col-md-12">
                                                     <div class="mb-3">
-                                                        <label class="form-label">NIM/NIP (SIAKAD) atau Email(Operator)</label>
+                                                        <label class="form-label">Email</label>
                                                         <div class="input-group">
                                                             <span class="input-group-text bg-transparent" id="basic-addon1">
                                                                 <i class="fa fa-envelope"></i>
 
                                                             </span>
-                                                            <input type="loginname" id="loginname" name="loginname" class="form-control dark:border-transparent bg-white" placeholder="123456" aria-label="Email" aria-describedby="basic-addon1" required>
+                                                            <input type="loginname" id="loginname" name="loginname" class="form-control dark:border-transparent bg-white" placeholder="Masukkan Email" aria-label="Email" aria-describedby="basic-addon1" required>
                                                         </div>
                                                     </div>
                                                     <x-input-error :messages="$errors->get('email')" class="mt-2" />
@@ -74,7 +72,7 @@
                                                 </div>
                                                 <div class="col-12">
                                                     <div class="mb-4">
-                                                        <label class="form-label">Password (SIAKAD)</label>
+                                                        <label class="form-label">Password</label>
                                                         <div class="input-group">
                                                             <span class="input-group-text bg-transparent" id="basic-addon1">
                                                                 <i class="fa fa-lock"></i>
@@ -144,10 +142,7 @@
 
 
                             <div class="col-lg-6 d-none d-lg-block">
-                                <div class="position-absolute">
-                                    <p class="fw-bold" style="font-size: 10em; margin-top: -100px; color: rgba(0, 0, 0, 0.158)">SATU
-                                    </p>
-                                </div>
+                                
                                 <div class="position-absolute">
                                     <img src="{{ asset('Icons/chart.png') }}" alt="" style="margin-top: 330px; margin-left: 500px">
                                 </div>
@@ -157,10 +152,7 @@
                                 <div class="position-absolute">
                                     <img src="{{ asset('Icons/heart.png') }}" alt="" style="margin-top: 10px; margin-left: 500px">
                                 </div>
-                                <div class="position-absolute">
-                                    <p class="fw-bold" style="font-size: 10em; margin-top: 400px; margin-left: 400px; color: rgba(0, 0, 0, 0.158)">
-                                        MIPA</p>
-                                </div>
+                                
                                 <img src="{{ asset('Icons/woman.png') }}" alt="">
                             </div>
 

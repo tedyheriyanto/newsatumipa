@@ -1,7 +1,7 @@
 <x-base-layout :scrollspy="false">
 
     <x-slot:pageTitle>
-        Sidang Akhir
+        Pendaftaran Sidang
         </x-slot>
 
         <!-- BEGIN GLOBAL MANDATORY STYLES -->
@@ -32,7 +32,7 @@
                 }
             </style>
             </x-slot>
-            <x-widgets.breadcumb :titles="$titles = ['Sidang Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = ['Mahasiswa/Judul']" />
             <div class="row layout-top-spacing">
                 @if ($message = Session::get('success'))
                 <x-widgets.alert>
@@ -42,10 +42,10 @@
                 </x-widgets.alert>
                 @endif
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Pendaftaran">
+                    <x-widgets.card-primary title="Sidang Akhir">
                         <x-slot:before>
                             <div class="float-end">
-                                <a id="daftar-sidang" type="button" class="btn btn-success" href="{{route('mahasiswa.sidang.create')}}">
+                                <a type="button" class="btn btn-success" href="{{route('mahasiswa.sidang.create')}}">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                         <circle cx="12" cy="12" r="10" />
                                         <line x1="12" x2="12" y1="8" y2="16" />
@@ -88,7 +88,7 @@
                                         <tr>
                                             <th style="text-align:center;"><b>No</b></th>
                                             <th style="text-align:center;"><b>Judul</b></th>
-                                            <th style="text-align:center;"><b>Jadwal Pelaksanaan</b></th>
+                                            <th style="text-align:center;"><b>Detail Pelaksanaan</b></th>
                                             <th style="text-align:center;"><b>Status Pendaftaran</b></th>
                                             <th style="text-align:center;"><b>Aksi</b></th>
                                         </tr>

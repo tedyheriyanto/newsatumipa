@@ -156,37 +156,39 @@
                         <line x1="5" y1="12" x2="19" y2="12"></line>
                     </svg><span>Tugas Akhir</span></div>
             </li>
-            <li class="menu {{ Request::routeIs('mahasiswa.index.tugas.akhir','mahasiswa.create.tugas.akhir','mahasiswa.edit.tugas.akhir','mahasiswa.show.tugas.akhir') ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('mahasiswa.index.tugas.akhir','mahasiswa.create.tugas.akhir','mahasiswa.edit.tugas.akhir') ? 'active' : '' }}">
                 <a href="{{route(('mahasiswa.index.tugas.akhir'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <polyline points="21 8 21 21 3 21 3 8" />
-                            <rect height="5" width="22" x="1" y="3" />
-                            <line x1="10" x2="14" y1="12" y2="12" />
+                            <rect height="18" rx="2" ry="2" width="18" x="3" y="3" />
+                            <line x1="12" x2="12" y1="8" y2="16" />
+                            <line x1="8" x2="16" y1="12" y2="12" />
                         </svg>
                         <span>Judul Tugas Akhir</span>
                     </div>
                 </a>
             </li>
-            <li class="menu {{ Request::routeIs('mahasiswa.index.sempro','mahasiswa.create.sempro','mahasiswa.edit.sempro','mahasiswa.show.sempro') ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('mahasiswa.index.sempro','mahasiswa.create.sempro') ? 'active' : '' }}">
                 <a href="{{route(('mahasiswa.index.sempro'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <polyline points="21 8 21 21 3 21 3 8" />
-                            <rect height="5" width="22" x="1" y="3" />
-                            <line x1="10" x2="14" y1="12" y2="12" />
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
                         </svg>
                         <span>Seminar Proposal</span>
                     </div>
                 </a>
             </li>
-            <li class="menu {{ Request::routeIs('mahasiswa.index.semhas','mahasiswa.create.semhas','mahasiswa.show.semhas','mahasiswa.edit.semhas') ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('mahasiswa.index.semhas') ? 'active' : '' }}">
                 <a href="{{route(('mahasiswa.index.semhas'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <polyline points="21 8 21 21 3 21 3 8" />
-                            <rect height="5" width="22" x="1" y="3" />
-                            <line x1="10" x2="14" y1="12" y2="12" />
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
                         </svg>
                         <span>Seminar Hasil</span>
                     </div>
@@ -195,10 +197,11 @@
             <li class="menu {{ Request::routeIs('mahasiswa.sidang.index','mahasiswa.sidang.create') ? 'active' : '' }}">
                 <a href="{{route(('mahasiswa.sidang.index'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <polyline points="21 8 21 21 3 21 3 8" />
-                            <rect height="5" width="22" x="1" y="3" />
-                            <line x1="10" x2="14" y1="12" y2="12" />
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
                         </svg>
                         <span>Sidang Akhir</span>
                     </div>

@@ -97,6 +97,7 @@
                         new DataTable('.data-table', {
                             processing: true,
                             serverSide: true,
+                            searching: false,
                             pagingType: 'first_last_numbers',
                             fixedHeader: {
                                 header: true,
@@ -104,11 +105,7 @@
                             },
                             ajax: "{{ route('minat.index') }}",
                             order: false,
-                            preDrawCallback: function(settings) {
-                                var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
-                                var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
-                                searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                            drawCallback: function(settings) {
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },

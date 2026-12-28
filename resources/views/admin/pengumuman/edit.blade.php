@@ -57,11 +57,6 @@
                                 <a class="btn btn-dark" href="{{ route('admin.pengumuman.show',$pgm->id) }}"> &lt;&lt; Kembali</a>
                             </div>
                         </x-slot:before>
-                        <style>
-                            .ck-editor__editable {
-                                min-height: 150px;
-                            }
-                        </style>
                         <div class="row" id="cancel-row">
 
 

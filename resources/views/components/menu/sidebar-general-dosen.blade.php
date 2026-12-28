@@ -46,8 +46,8 @@
                     </div>
                 </a>
             </li>
-            <li class="menu {{ Request::routeIs('dosen.pengumuman') ? 'active' : '' }}">
-                <a href="{{route(('dosen.pengumuman'))}}" aria-expanded="false" class="dropdown-toggle">
+            <li class="menu {{ Request::routeIs('admin.pengumuman') ? 'active' : '' }}">
+                <a href="{{route(('admin.pengumuman'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-0.5 -0.5 14 14">
                             <g id="annoncement-megaphone">
@@ -114,7 +114,7 @@
                     </svg><span>Tugas Akhir</span>
                 </div>
             </li>
-            <li class="menu {{ Request::routeIs('dosen.index.sempro','dosen.show.sempro','dosen.grade.create.sempro','dosen.index.riwayat.sempro','dosen.show.riwayat.sempro','dosen.show.grade.riwayat.sempro','dosen.edit.grade.riwayat.sempro')  ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('dosen.index.sempro','dosen.index.riwayat.sempro')  ? 'active' : '' }}">
                 <a data-target="#submenu0" data-toggle="collapse" aria-expanded=" false" class="dropdown-toggle">
                     <div class="">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
@@ -124,29 +124,28 @@
                     </div>
                 </a>
                 <ul class="collapse nav flex-column ms-1" id="submenu0" data-bs-parent="#menu">
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.sempro','dosen.show.sempro','dosen.grade.create.sempro') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.sempro') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.sempro'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <line x1="12" x2="12" y1="2" y2="6" />
-                                    <line x1="12" x2="12" y1="18" y2="22" />
-                                    <line x1="4.93" x2="7.76" y1="4.93" y2="7.76" />
-                                    <line x1="16.24" x2="19.07" y1="16.24" y2="19.07" />
-                                    <line x1="2" x2="6" y1="12" y2="12" />
-                                    <line x1="18" x2="22" y1="12" y2="12" />
-                                    <line x1="4.93" x2="7.76" y1="19.07" y2="16.24" />
-                                    <line x1="16.24" x2="19.07" y1="7.76" y2="4.93" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-0.5 -0.5 14 14">
+                                    <g id="add-bell-notification--notification-alarm-alert-bell-add">
+                                        <path id="Vector" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.642857142857143 12.535714285714286h1.8571428571428572" stroke-width="1"></path>
+                                        <path id="Vector_2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.726428571428571 1.950092857142857c-0.8169664285714285 0.19085857142857143 -1.545254285714286 0.6526928571428572 -2.0662664285714287 1.31027C2.139159285714286 3.917949285714286 1.8561214285714285 4.732547857142857 1.8571428571428572 5.571521428571429v3.25c0 0.36940428571428574 -0.1467514285714286 0.7237285714285714 -0.40795857142857145 0.9849357142857142S0.8336946428571429 10.214378571428572 0.4642857142857143 10.214378571428572h10.214285714285715c-0.36938571428571426 0 -0.7237285714285714 -0.1467142857142857 -0.9849357142857142 -0.4079214285714286S9.285714285714286 9.190925714285713 9.285714285714286 8.821521428571428v-0.4642857142857143" stroke-width="1"></path>
+                                        <path id="Vector_3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M9.75 0.4642857142857143v5.571428571428571" stroke-width="1"></path>
+                                        <path id="Vector_4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M6.964285714285714 3.25h5.571428571428571" stroke-width="1"></path>
+                                    </g>
                                 </svg>
                                 <span style="font-size: 13px;">Penilaian</span>
+
                             </div>
                         </a>
                     </li>
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.sempro','dosen.show.riwayat.sempro','dosen.show.grade.riwayat.sempro','dosen.edit.grade.riwayat.sempro') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.sempro') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.riwayat.sempro'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
                                 </svg>
                                 <span style="font-size: 13px;">Riwayat</span>
 
@@ -156,7 +155,7 @@
                 </ul>
 
             </li>
-            <li class="menu {{ Request::routeIs('dosen.index.semhas','dosen.show.semhas','dosen.grade.create.semhas','dosen.index.riwayat.semhas','dosen.show.riwayat.semhas','dosen.show.grade.riwayat.semhas','dosen.edit.grade.riwayat.semhas')  ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('dosen.index.semhas','dosen.index.riwayat.semhas')  ? 'active' : '' }}">
                 <a data-target="#submenu1" data-toggle="collapse" aria-expanded=" false" class="dropdown-toggle">
                     <div class="">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
@@ -166,30 +165,28 @@
                     </div>
                 </a>
                 <ul class="collapse nav flex-column ms-1" id="submenu1" data-bs-parent="#menu">
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.semhas','dosen.show.semhas','dosen.grade.create.semhas') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.semhas') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.semhas'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <line x1="12" x2="12" y1="2" y2="6" />
-                                    <line x1="12" x2="12" y1="18" y2="22" />
-                                    <line x1="4.93" x2="7.76" y1="4.93" y2="7.76" />
-                                    <line x1="16.24" x2="19.07" y1="16.24" y2="19.07" />
-                                    <line x1="2" x2="6" y1="12" y2="12" />
-                                    <line x1="18" x2="22" y1="12" y2="12" />
-                                    <line x1="4.93" x2="7.76" y1="19.07" y2="16.24" />
-                                    <line x1="16.24" x2="19.07" y1="7.76" y2="4.93" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-0.5 -0.5 14 14">
+                                    <g id="add-bell-notification--notification-alarm-alert-bell-add">
+                                        <path id="Vector" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.642857142857143 12.535714285714286h1.8571428571428572" stroke-width="1"></path>
+                                        <path id="Vector_2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.726428571428571 1.950092857142857c-0.8169664285714285 0.19085857142857143 -1.545254285714286 0.6526928571428572 -2.0662664285714287 1.31027C2.139159285714286 3.917949285714286 1.8561214285714285 4.732547857142857 1.8571428571428572 5.571521428571429v3.25c0 0.36940428571428574 -0.1467514285714286 0.7237285714285714 -0.40795857142857145 0.9849357142857142S0.8336946428571429 10.214378571428572 0.4642857142857143 10.214378571428572h10.214285714285715c-0.36938571428571426 0 -0.7237285714285714 -0.1467142857142857 -0.9849357142857142 -0.4079214285714286S9.285714285714286 9.190925714285713 9.285714285714286 8.821521428571428v-0.4642857142857143" stroke-width="1"></path>
+                                        <path id="Vector_3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M9.75 0.4642857142857143v5.571428571428571" stroke-width="1"></path>
+                                        <path id="Vector_4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M6.964285714285714 3.25h5.571428571428571" stroke-width="1"></path>
+                                    </g>
                                 </svg>
                                 <span style="font-size: 13px;">Penilaian</span>
 
                             </div>
                         </a>
                     </li>
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.semhas','dosen.show.riwayat.semhas','dosen.show.grade.riwayat.semhas','dosen.edit.grade.riwayat.semhas') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.semhas') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.riwayat.semhas'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
                                 </svg>
                                 <span style="font-size: 13px;">Riwayat</span>
 
@@ -199,7 +196,7 @@
                 </ul>
 
             </li>
-            <li class="menu {{ Request::routeIs('dosen.index.sidang','dosen.show.sidang','dosen.grade.create.sidang','dosen.index.riwayat.sidang','dosen.show.riwayat.sidang','dosen.show.grade.riwayat.sidang','dosen.edit.grade.riwayat.sidang')  ? 'active' : '' }}">
+            <li class="menu {{ Request::routeIs('dosen.index.sidang','dosen.index.riwayat.sidang')  ? 'active' : '' }}">
                 <a data-target="#submenu2" data-toggle="collapse" aria-expanded=" false" class="dropdown-toggle">
                     <div class="">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
@@ -209,30 +206,28 @@
                     </div>
                 </a>
                 <ul class="collapse nav flex-column ms-1" id="submenu2" data-bs-parent="#menu">
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.sidang','dosen.show.sidang','dosen.grade.create.sidang') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.sidang') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.sidang'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <line x1="12" x2="12" y1="2" y2="6" />
-                                    <line x1="12" x2="12" y1="18" y2="22" />
-                                    <line x1="4.93" x2="7.76" y1="4.93" y2="7.76" />
-                                    <line x1="16.24" x2="19.07" y1="16.24" y2="19.07" />
-                                    <line x1="2" x2="6" y1="12" y2="12" />
-                                    <line x1="18" x2="22" y1="12" y2="12" />
-                                    <line x1="4.93" x2="7.76" y1="19.07" y2="16.24" />
-                                    <line x1="16.24" x2="19.07" y1="7.76" y2="4.93" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-0.5 -0.5 14 14">
+                                    <g id="add-bell-notification--notification-alarm-alert-bell-add">
+                                        <path id="Vector" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.642857142857143 12.535714285714286h1.8571428571428572" stroke-width="1"></path>
+                                        <path id="Vector_2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M4.726428571428571 1.950092857142857c-0.8169664285714285 0.19085857142857143 -1.545254285714286 0.6526928571428572 -2.0662664285714287 1.31027C2.139159285714286 3.917949285714286 1.8561214285714285 4.732547857142857 1.8571428571428572 5.571521428571429v3.25c0 0.36940428571428574 -0.1467514285714286 0.7237285714285714 -0.40795857142857145 0.9849357142857142S0.8336946428571429 10.214378571428572 0.4642857142857143 10.214378571428572h10.214285714285715c-0.36938571428571426 0 -0.7237285714285714 -0.1467142857142857 -0.9849357142857142 -0.4079214285714286S9.285714285714286 9.190925714285713 9.285714285714286 8.821521428571428v-0.4642857142857143" stroke-width="1"></path>
+                                        <path id="Vector_3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M9.75 0.4642857142857143v5.571428571428571" stroke-width="1"></path>
+                                        <path id="Vector_4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M6.964285714285714 3.25h5.571428571428571" stroke-width="1"></path>
+                                    </g>
                                 </svg>
                                 <span style="font-size: 13px;">Penilaian</span>
 
                             </div>
                         </a>
                     </li>
-                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.sidang','dosen.show.riwayat.sidang','dosen.show.grade.riwayat.sidang','dosen.edit.grade.riwayat.sidang') ? 'active'  : '' }}">
+                    <li style="padding-left: 15px" class=" menu {{ Request::routeIs('dosen.index.riwayat.sidang') ? 'active'  : '' }}">
                         <a href="{{route(('dosen.index.riwayat.sidang'))}}" aria-expanded="false" class="dropdown-toggle">
                             <div class="">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-                                    <polyline points="22 4 12 14.01 9 11.01" />
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
                                 </svg>
                                 <span style="font-size: 13px;">Riwayat</span>
 

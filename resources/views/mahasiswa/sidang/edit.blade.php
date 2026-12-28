@@ -117,9 +117,6 @@
                 <div class="col-md-12">
                     <x-widgets.card-primary title="Ubah">
                         <x-slot:before>
-                            <div class="float-end">
-                                <a class="btn btn-dark batal"> &lt;&lt; Kembali</a>
-                            </div>
                         </x-slot:before>
                         @foreach ($sempro as $smp)
                         <div class="row" id="cancel-row">
@@ -133,7 +130,7 @@
                                             <select id="judul" name="judul" class="form-select" required>
                                                 @foreach ($judul as $jdl)
                                                 <option @selected($jdl->id == $smp->tugas_akhir_id)
-                                                    value="{{$jdl->id}}">{{$jdl->judul}}</option>
+                                                    value="{{$jdl->judul}}">{{$jdl->judul}}</option>
                                                 @endforeach
                                             </select>
                                         </div>
@@ -154,14 +151,16 @@
                                                 <br>
                                                 <br>
 
-                                                <input class="form-control" name="proposal" type="file" id="proposal-input">
+                                                <input class="form-control" name="proposal[]" type="file" id="proposal-input" multiple required>
                                                 <label id="coba" for="proposal-input" class="btn btn-upload">
                                                     <i class="fa-solid fa-arrow-up-from-bracket"></i>
                                                     &nbsp; Pilih File Proposal
                                                 </label>
                                                 <div id="num-of-proposal">Tidak ada file terpilih</div>
                                                 <ul id="proposal-list">
-                                                    <li style="color:#515365">{{$smp->file_dokumen_ta}}</li>
+                                                    @foreach (json_decode($smp->file_proposal) as $lampiran)
+                                                    <li style="color:#515365">{{$lampiran}}</li>
+                                                    @endforeach
                                                 </ul>
                                             </div>
                                         </div>
@@ -194,14 +193,14 @@
                                 </div>
                                 @endforeach
                                 <div class="float-end">
-                                    <button id="submit-button" type="submit" class="btn btn-warning">
+                                    <button type="submit" class="btn btn-success">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                             <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
                                             <polyline points="17 21 17 13 7 13 7 21" />
                                             <polyline points="7 3 7 8 15 8" />
                                         </svg>
-                                        Simpan</button>
-
+                                        Daftar</button>
+                                    <a class="btn btn-dark batal"> &lt;&lt; Kembali</a>
                                 </div>
                             </form>
                         </div>
@@ -370,52 +369,20 @@
                         true
                     );
 
-                    $(document).on('click', '#submit-button', function() {
-                        var form = $(this).closest('form');
-                        var isValid = true;
+                    $(document).on('click', '.batal', function() {
+                        swal({
+                            title: 'Apakah anda yakin?',
+                            text: "Segala perubahan tidak akan disimpan",
+                            icon: "warning",
+                            buttons: true,
+                            dangerMode: true,
 
-                        // Check if any input fields are empty
-                        form.find(':input').each(function() {
-                            if ($(this).prop('required') && $(this).val() === '') {
-                                isValid = false;
-                                return false; // Break out of the each loop
+                        }).then((batal) => {
+                            if (batal) {
+
+                                window.location.href = "{{ route('mahasiswa.sempro') }}";
                             }
                         });
-                        // If the form data is valid, submit the form
-                        if (isValid) {
-                            var btn = $(this);
-                            btn.html('<span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span role="status">&ensp;Tunggu...</span>');
-                            btn.prop('disabled', true);
-                            form.submit();
-                        } else {
-                            // Show an error message to the user, e.g., "Please fill out all required fields"
-                        }
-                    });
-
-                    $(document).on('click', '.batal', function() {
-                        var judul = $("#judul").val();
-                        var dbJudul = "{{$smp->tugas_akhir_id}}"
-                        var tanggal = $("#tanggal").val();
-                        var dbTanggal = "{{$smp->tanggal_pelaksanaan}}"
-                        if (judul !== dbJudul || tanggal !== dbTanggal) {
-                            Swal.fire({
-                                title: 'Apakah anda yakin?',
-                                text: "Segala perubahan tidak akan disimpan",
-                                icon: "warning",
-                                confirmButtonText: "Ya",
-                                cancelButtonText: "Tidak",
-                                showCancelButton: true,
-                                confirmButtonColor: "#28A745",
-                                cancelButtonColor: "#d33",
-                            }).then((result) => {
-                                if (result.isConfirmed) {
-                                    window.location.href = "{{ route('mahasiswa.sidang.index') }}";
-                                }
-                            });
-                        } else {
-                            window.location.href = "{{ route('mahasiswa.sidang.index') }}";
-                        }
-
                     });
                 </script>
 

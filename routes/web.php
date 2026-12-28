@@ -162,13 +162,13 @@ Route::group(['prefix' => 'administrator', 'middleware' => ['role:administrator'
     //Parameter Sempro
     Route::get('/parameter-sempro', [ParameterPenilaianController::class, 'indexSempro'])
         ->name('admin.index.parameter.sempro');
-    Route::get('/parameter-sempro/tambah', [ParameterPenilaianController::class, 'createSempro'])
+    Route::get('/parameter-sempro/create', [ParameterPenilaianController::class, 'createSempro'])
         ->name('admin.create.parameter.sempro');
-    Route::post('/parameter-sempro/tambah/store', [ParameterPenilaianController::class, 'storeSempro'])
+    Route::post('/parameter-sempro/create/store', [ParameterPenilaianController::class, 'storeSempro'])
         ->name('admin.store.parameter.sempro');
-    Route::get('/parameter-sempro/ubah/{id}', [ParameterPenilaianController::class, 'editSempro'])
+    Route::get('/parameter-sempro/edit/{id}', [ParameterPenilaianController::class, 'editSempro'])
         ->name('admin.edit.parameter.sempro');
-    Route::post('/parameter-sempro/ubah/update/{id}', [ParameterPenilaianController::class, 'updateSempro'])
+    Route::post('/parameter-sempro/edit/update/{id}', [ParameterPenilaianController::class, 'updateSempro'])
         ->name('admin.update.parameter.sempro');
     Route::post('/standar-sempro/store}', [ParameterPenilaianController::class, 'storeStandarSempro'])
         ->name('admin.store.nilai.parameter.sempro');
@@ -180,13 +180,13 @@ Route::group(['prefix' => 'administrator', 'middleware' => ['role:administrator'
     //Parameter Semhas
     Route::get('/parameter-semhas', [ParameterPenilaianController::class, 'indexSemhas'])
         ->name('admin.index.parameter.semhas');
-    Route::get('/parameter-semhas/tambah', [ParameterPenilaianController::class, 'createSemhas'])
+    Route::get('/parameter-semhas/create', [ParameterPenilaianController::class, 'createSemhas'])
         ->name('admin.create.parameter.semhas');
-    Route::post('/parameter-semhas/tambah/store', [ParameterPenilaianController::class, 'storeSemhas'])
+    Route::post('/parameter-semhas/create/store', [ParameterPenilaianController::class, 'storeSemhas'])
         ->name('admin.store.parameter.semhas');
-    Route::get('/parameter-semhas/ubah/{id}', [ParameterPenilaianController::class, 'editSemhas'])
+    Route::get('/parameter-semhas/edit/{id}', [ParameterPenilaianController::class, 'editSemhas'])
         ->name('admin.edit.parameter.semhas');
-    Route::post('/parameter-semhas/ubah/update/{id}', [ParameterPenilaianController::class, 'updateSemhas'])
+    Route::post('/parameter-semhas/edit/update/{id}', [ParameterPenilaianController::class, 'updateSemhas'])
         ->name('admin.update.parameter.semhas');
     Route::post('/parameter-semhas/store}', [ParameterPenilaianController::class, 'storeStandarSemhas'])
         ->name('admin.store.standar.parameter.semhas');
@@ -198,13 +198,13 @@ Route::group(['prefix' => 'administrator', 'middleware' => ['role:administrator'
     //Parameter Sidang
     Route::get('/parameter-sidang', [ParameterPenilaianController::class, 'indexSidang'])
         ->name('admin.index.parameter.sidang');
-    Route::get('/parameter-sidang/tambah', [ParameterPenilaianController::class, 'createSidang'])
+    Route::get('/parameter-sidang/create', [ParameterPenilaianController::class, 'createSidang'])
         ->name('admin.create.parameter.sidang');
-    Route::post('/parameter-sidang/tambah/store', [ParameterPenilaianController::class, 'storeSidang'])
+    Route::post('/parameter-sidang/create/store', [ParameterPenilaianController::class, 'storeSidang'])
         ->name('admin.store.parameter.sidang');
-    Route::get('/parameter-sidang/ubah/{id}', [ParameterPenilaianController::class, 'editSidang'])
+    Route::get('/parameter-sidang/edit/{id}', [ParameterPenilaianController::class, 'editSidang'])
         ->name('admin.edit.parameter.sidang');
-    Route::post('/parameter-sidang/ubah/update/{id}', [ParameterPenilaianController::class, 'updateSidang'])
+    Route::post('/parameter-sidang/edit/update/{id}', [ParameterPenilaianController::class, 'updateSidang'])
         ->name('admin.update.parameter.sidang');
     Route::post('/parameter-sidang/store}', [ParameterPenilaianController::class, 'storeStandarSidang'])
         ->name('admin.store.standar.parameter.sidang');
@@ -422,10 +422,6 @@ Route::group(['prefix' => 'dosen', 'middleware' => ['role:dosen']], function () 
         ->name('dosen.edit.grade.riwayat.sidang');
     Route::post('/riwayat-penilaian-sidang/nilai/edit/update/{id}', [SidangController::class, 'dosenGradeUpdate'])
         ->name('dosen.update.grade.riwayat.sidang');
-
-
-    Route::get('/pengumuman', [PengumumanController::class, 'dosenShow'])
-        ->name('dosen.pengumuman');
 });
 
 //Dosen & Kaprodi
@@ -583,7 +579,7 @@ Route::group(['prefix' => 'mahasiswa', 'middleware' => ['role:mahasiswa']], func
         ->name('mahasiswa.sidang.update');
     Route::get('/sidang-akhir/detail/{id}', [SidangController::class, 'mahasiswaShow'])
         ->name('mahasiswa.sidang.show');
-    Route::get('/sidang-akhir/nilai/{id}', [SidangController::class, 'mahasiswaGrade'])
+    Route::get('/sidang-akhir/nilai/{id}', [SemhasController::class, 'mahasiswaGrade'])
         ->name('mahasiswa.sidang.grade');
 
 

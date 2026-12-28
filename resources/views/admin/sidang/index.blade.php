@@ -44,10 +44,10 @@
                     border-radius: 25px;
                 }
             </style>
-            <x-widgets.breadcumb :titles="$titles = [ 'Sidang Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = [ 'Administrator/Semhas']" />
             <div class="row layout-top-spacing">
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Pendaftaran">
+                    <x-widgets.card-primary title="Pendaftaran Sidang Akhir">
                         <x-slot:before>
                         </x-slot:before>
 
@@ -105,12 +105,12 @@
                                 var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
                                 var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
                                 searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                                length.toggle(this.api().page.info().recordsTotal > 0);
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },
                             language: {
-                                "zeroRecords": "Belum terdapat pendaftaran sidang akhir",
+                                "zeroRecords": "Belum terdapat pendaftaran sidang akhir yang perlu ditindaklanjuti",
                                 "lengthMenu": "Tampilkan _MENU_ data",
                                 "search": "Cari",
                                 "info": "Menampilkan _START_-_END_ dari _TOTAL_ data",
@@ -226,10 +226,10 @@
                     border-radius: 25px;
                 }
             </style>
-            <x-widgets.breadcumb :titles="$titles = ['Sidang Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = ['Administrator/Sidang Akhir']" />
             <div class="row layout-top-spacing">
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Penerimaan">
+                    <x-widgets.card-primary title="Data Penerimaan Sidang Akhir">
                         <x-slot:before>
                             <div class="float-end">
                                 <button type="button" id="bulk_delete" name="bulk_delete" class="btn btn-danger btn-xs">
@@ -311,7 +311,7 @@
                                 var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
                                 var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
                                 searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                                length.toggle(this.api().page.info().recordsTotal > 0);
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },

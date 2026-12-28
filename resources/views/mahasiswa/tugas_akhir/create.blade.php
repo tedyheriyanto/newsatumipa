@@ -157,25 +157,6 @@
             </div>
             <x-slot:footerFiles>
                 <script>
-                    const pembimbing1Select = document.getElementById('pembimbing1');
-                    const pembimbing2Select = document.getElementById('pembimbing2');
-
-                    const updateOptions = (select1, select2) => {
-                        const selectedValue = select1.value;
-                        Array.from(select2.options).forEach(option => {
-                            option.disabled = option.value === selectedValue;
-                            option.style.backgroundColor = option.disabled ? 'darkgray' : '';
-                            option.style.color = option.disabled ? 'white' : '';
-                        });
-                    };
-
-                    pembimbing1Select.addEventListener('change', () => updateOptions(pembimbing1Select, pembimbing2Select));
-                    pembimbing2Select.addEventListener('change', () => updateOptions(pembimbing2Select, pembimbing1Select));
-
-                    // Initial setup
-                    updateOptions(pembimbing1Select, pembimbing2Select);
-                    updateOptions(pembimbing2Select, pembimbing1Select);
-
                     $(document).ready(function() {
                         $("#submit-button").click(function() {
                             var form = $(this).closest('form');

@@ -57,7 +57,7 @@
                 @endif
 
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Penilaian">
+                    <x-widgets.card-primary title="Index Pendaftaran Sidang">
                         <x-slot:before>
                         </x-slot:before>
 
@@ -79,7 +79,7 @@
                                             <th style="text-align:center;"><b>Nama</b></th>
                                             <th style="text-align:center;"><b>NIM</b></th>
                                             <th style="text-align:center;"><b>Judul</b></th>
-                                            <th style="text-align:center;"><b>Jadwal Pelaksanaan</b></th>
+                                            <th style="text-align:center;"><b>Detail Pelaksanaan</b></th>
                                             <th style="text-align:center;"><b>Aksi</b></th>
                                         </tr>
                                     </thead>
@@ -113,12 +113,12 @@
                                 var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
                                 var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
                                 searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                                length.toggle(this.api().page.info().recordsTotal > 0);
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },
                             language: {
-                                "zeroRecords": "Tidak ada sidang akhir yang perlu dinilai",
+                                "zeroRecords": "Tidak ada mahasiswa yang perlu dinilai",
                                 "lengthMenu": "Tampilkan _MENU_ data",
                                 "search": "Cari",
                                 "info": "Menampilkan _END_ dari _TOTAL_ data",
@@ -231,7 +231,7 @@
                     border-radius: 25px;
                 }
             </style>
-            <x-widgets.breadcumb :titles="$titles = ['Sidang Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = ['Sidang']" />
             <div class="row layout-top-spacing">
                 @if ($message = Session::get('success'))
                 <x-widgets.alert>
@@ -242,7 +242,7 @@
                 @endif
 
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Riwayat Penilaian">
+                    <x-widgets.card-primary title="Riwayat Penilaian Sidang">
                         <x-slot:before>
 
 
@@ -300,12 +300,12 @@
                                 var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
                                 var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
                                 searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                                length.toggle(this.api().page.info().recordsTotal > 0);
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },
                             language: {
-                                "zeroRecords": "Tidak ada riwayat penilaian sidang akhir",
+                                "zeroRecords": "Tidak ada riwayat penilaian mahasiswa",
                                 "lengthMenu": "Tampilkan _MENU_ data",
                                 "search": "Cari",
                                 "info": "Menampilkan _START_-_END_ dari _TOTAL_ data",

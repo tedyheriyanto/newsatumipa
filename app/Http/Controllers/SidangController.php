@@ -261,7 +261,7 @@ class SidangController extends Controller
                        </svg>
                   Alasan</a>
                          ';
-                    } else if ($daftar->status_pendaftaran == 'Diterima' & $daftar->total_nilai_akhir != null) {
+                    } else if ($daftar->status_pendaftaran == 'Diterima' & $daftar->total_nilai_pembimbing_1 != null & $daftar->total_nilai_pembimbing_2 != null & $daftar->total_nilai_penguji_1 != null & $daftar->total_nilai_penguji_2 != null) {
                         return '<a  href="' . route('mahasiswa.sidang.show', $daftar->id) . '" class="btn btn-xs btn-info" >
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                      <circle cx="12" cy="12" r="10" />
@@ -324,10 +324,12 @@ class SidangController extends Controller
             ]);
         } else {
             $mhs_id = Mahasiswa::where('nim', Auth::user()->nim_nip)->first()->id;
-            $file = $request->file('proposal');
-            $proposal = $file->getClientOriginalName();
-            $file->move(public_path('uploads/Proposal'), $proposal);
-
+            $tgs_id = TugasAkhir::where('judul', $request->judul)->first()->id;
+            foreach ($request->file('proposal') as $file) {
+                $name = $file->getClientOriginalName();
+                $file->move(public_path('uploads/Proposal'), $name);
+                $proposal[] = $name;
+            }
             if ($request->hasfile('files')) {
                 foreach ($request->file('files') as $file) {
                     $name = $file->getClientOriginalName();
@@ -336,9 +338,9 @@ class SidangController extends Controller
                 }
                 SeminarSidang::create([
                     'mahasiswa_id' => $mhs_id,
-                    'tugas_akhir_id' => $request->judul,
+                    'tugas_akhir_id' => $tgs_id,
                     'tanggal_pelaksanaan' => $request->tanggal,
-                    'file_dokumen_ta' => $proposal,
+                    'file_dokumen_ta' => json_encode($proposal),
                     'file_lampiran' => json_encode($data),
                     'tahapan_ta' => 'Sidang Akhir',
                     'prodi_id' => Auth::user()->prodi_id,
@@ -346,9 +348,9 @@ class SidangController extends Controller
             } else {
                 SeminarSidang::create([
                     'mahasiswa_id' => $mhs_id,
-                    'tugas_akhir_id' => $request->judul,
+                    'tugas_akhir_id' => $tgs_id,
                     'tanggal_pelaksanaan' => $request->tanggal,
-                    'file_dokumen_ta' => $proposal,
+                    'file_dokumen_ta' => json_encode($proposal),
                     'tahapan_ta' => 'Sidang Akhir',
                     'prodi_id' => Auth::user()->prodi_id,
                 ]);
@@ -361,7 +363,7 @@ class SidangController extends Controller
     {
         $sempro = SeminarSidang::where('id', $id)->get();
         $mahasiswa = Mahasiswa::where('nim', Auth::user()->nim_nip)->first()->id;
-        $judul = TugasAkhir::where('mahasiswa_id', $mahasiswa)->where('status', 'Diterima')->get();
+        $judul = TugasAkhir::where('mahasiswa_id', $mahasiswa)->where('status_pendaftaran', 'Diterima')->get();
         return view('mahasiswa.sidang.edit', compact('sempro', 'judul'));
     }
 
@@ -375,22 +377,19 @@ class SidangController extends Controller
             ]);
         } else {
             $dft = SeminarSidang::find($id);
-            if ($request->hasfile('proposal')) {
-                $exist_proposal = $dft['file_dokumen_ta'] = true;
+            $exist_proposal = json_decode($dft['file_proposal'], true);
+            foreach ($exist_proposal as $exist_proposal) {
                 $file_folder = public_path('uploads/Proposal') . $exist_proposal;
                 if (file_exists($file_folder)) {
                     unlink($file_folder);
                 }
-                $file = $request->file('proposal');
+            }
+            foreach ($request->file('proposal') as $file) {
                 $name = $file->getClientOriginalName();
                 $file->move(public_path('uploads/Proposal'), $name);
-                $proposal = $name;
-                $dft->tugas_akhir_id = $request->judul;
-                $dft->file_dokumen_ta = $proposal;
-                $dft->tanggal_pelaksanaan = $request->tanggal;
-                $dft->status_pendaftaran = "Menunggu Verifikasi";
-                $dft->update();
-            } else if ($request->hasfile('files')) {
+                $proposal[] = $name;
+            }
+            if ($request->hasfile('files')) {
                 $exist_images = json_decode($dft['file_lampiran'], true);
                 foreach ($exist_images as $exist_image) {
                     $file_path = public_path('uploads/Assets/') . $exist_image;
@@ -403,13 +402,13 @@ class SidangController extends Controller
                     $file->move(public_path('uploads/Assets'), $name);
                     $data[] = $name;
                 }
-                $dft->tugas_akhir_id = $request->judul;
+                $dft->file_proposal = json_encode($proposal);
                 $dft->file_lampiran = json_encode($data);
                 $dft->tanggal_pelaksanaan = $request->tanggal;
                 $dft->status_pendaftaran = "Menunggu Verifikasi";
                 $dft->update();
             } else {
-                $dft->tugas_akhir_id = $request->judul;
+                $dft->file_proposal = json_encode($proposal);
                 $dft->tanggal_pelaksanaan = $request->tanggal;
                 $dft->status_pendaftaran = "Menunggu Verifikasi";
                 $dft->update();

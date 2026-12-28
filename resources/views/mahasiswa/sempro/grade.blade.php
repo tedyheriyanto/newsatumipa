@@ -48,10 +48,7 @@
                 <div class="col-md-12">
                     <x-widgets.card-primary title="Hasil">
                         <x-slot:before>
-                            <div class="float-end">
-                                <a class="btn btn-dark" href="{{ route('mahasiswa.index.sempro') }}">
-                                    << Kembali</a>
-                            </div>
+
                         </x-slot:before>
                         <div>
                             <table class="table  table-hover">
@@ -66,13 +63,13 @@
                                     <tr>
                                         <td style="text-align:center;">
                                             <div class="mx-auto">
-                                                {{$smp->total_nilai_akhir}}
+                                                {{$hasil}}
                                             </div>
                                         </td>
 
                                         <td style="text-align:center;">
                                             <div class="p-2 bg-{{ $hasil < $standar ? 'danger' : 'success' }} bg-gradient text-white rounded mx-auto" style="width: 85px;">
-                                                {{ $smp->total_nilai_akhir < $standar ? 'Tidak Lulus' : 'Lulus' }}
+                                                {{ $hasil < $standar ? 'Tidak Lulus' : 'Lulus' }}
                                             </div>
                                         </td>
                                     </tr>
@@ -180,7 +177,10 @@
                         </div>
                     </x-widgets.card-primary>
                     @endif
-
+                    <div class="float-end pt-4">
+                        <a class="btn btn-dark" href="{{ route('mahasiswa.sempro') }}">
+                            << Kembali</a>
+                    </div>
                 </div>
                 @endforeach
 

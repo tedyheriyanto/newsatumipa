@@ -98,7 +98,7 @@
                                             <select id="judul" name="judul" class="form-select" required>
                                                 <option value="">--Pilih Judul--</option>
                                                 @foreach ($judul as $jdl)
-                                                <option value="{{$jdl->id}}">{{$jdl->judul}}</option>
+                                                <option value="{{$jdl->judul}}">{{$jdl->judul}}</option>
                                                 @endforeach
                                             </select>
                                         </div>
@@ -118,7 +118,7 @@
                                                 <br>
                                                 <br>
 
-                                                <input class="form-control" name="proposal" type="file" id="proposal-input" multiple required>
+                                                <input class="form-control" name="proposal[]" type="file" id="proposal-input" multiple required>
                                                 <label id="coba" for="proposal-input" class="btn btn-upload">
                                                     <i class="fa-solid fa-arrow-up-from-bracket"></i>
                                                     &nbsp; Pilih File Proposal

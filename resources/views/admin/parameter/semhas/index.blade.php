@@ -40,7 +40,7 @@
             <script src="{{ asset('plugins/table/datatable/button-ext/dataTables.buttons.min.js') }}"></script>
             @vite(['resources/assets/js/apps/invoice-list.js'])
             <script type="module" src="{{asset('plugins/table/datatable/datatables.js')}}"></script>
-            <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.0/sweetalert.min.js"></script>
             <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
             <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
             <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
@@ -54,7 +54,7 @@
                 }
             </style>
             </x-slot>
-            <x-widgets.breadcumb :titles="$titles = ['Seminar Hasil']" />
+            <x-widgets.breadcumb :titles="$titles = ['Administrator/Semhas/Parameter']" />
             <div class="row layout-top-spacing">
 
                 @if ($message = Session::get('success'))
@@ -65,16 +65,15 @@
                 </x-widgets.alert>
                 @endif
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Parameter Penilaian">
+                    <x-widgets.card-primary title="Parameter Penilaian Semhas">
                         <x-slot:before>
                             <div class="float-end">
                                 <a type="button" href="{{route('admin.create.parameter.semhas')}}" class="btn btn-success btn-xs">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                        <circle cx="12" cy="12" r="10" />
-                                        <line x1="12" x2="12" y1="8" y2="16" />
-                                        <line x1="8" x2="16" y1="12" y2="12" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                        <line x1="12" x2="12" y1="5" y2="19" />
+                                        <line x1="5" x2="19" y1="12" y2="12" />
                                     </svg>
-                                    Tambah</a>
+                                    Tambah Parameter</a>
                             </div>
                         </x-slot:before>
 
@@ -87,14 +86,19 @@
                                 <p class="alert alert-danger">{{ Session::get('status-err') }}</p>
                                 @endif
                             </div>
+
+
+
                             <div class="table-responsive">
                                 <table class="table  table-hover  data-table">
                                     <thead class="table-light">
                                         <tr>
-                                            <th style="text-align:center;"><b>No</b></th>
-                                            <th style=" text-align:center;"><b>Indikator Penilaian</b></th>
-                                            <th style="text-align:center;"><b>Bobot</b></th>
-                                            <th style="text-align:center;"><b>Aksi</b></th>
+
+                                            <th style="text-align:center;">No</th>
+                                            <th style=" text-align:center;">Indikator Penilaian</th>
+                                            <th style="text-align:center;">Bobot</th>
+                                            <th style="text-align:center;">Aksi</th>
+
                                         </tr>
                                     </thead>
                                 </table>
@@ -111,8 +115,8 @@
                             <table class="table  table-hover">
                                 <thead>
                                     <tr>
-                                        <th style="text-align:center; width:50%"><b>Nilai Minimal</b></th>
-                                        <th style="text-align:center; width:50%"><b>Aksi</b></th>
+                                        <th style="text-align:center; width:50%">Nilai Minimal</th>
+                                        <th style="text-align:center; width:50%">Aksi</th>
                                     </tr>
                                 </thead>
 
@@ -127,7 +131,7 @@
                                                 </div>
                                             </th>
                                             <th style="text-align:center;">
-                                                <button type="submit" class="btn btn-success bg-gradient" id="tambah-standar">
+                                                <button type="submit" class="btn btn-success bg-gradient">
                                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                                         <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
                                                         <polyline points="17 21 17 13 7 13 7 21" />
@@ -151,8 +155,7 @@
                                                 </div>
                                             </th>
                                             <th style="text-align:center;">
-                                                <button type="submit" class="btn btn-info bg-gradient" id="ubah-standar">
-                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                                <button type="submit" class="btn btn-info bg-gradient"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                                         <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
                                                         <polyline points="17 21 17 13 7 13 7 21" />
                                                         <polyline points="7 3 7 8 15 8" />
@@ -235,17 +238,14 @@
 
                     $(document).on('click', '.delete', function() {
                         var id = $(this).attr('id');
-                        Swal.fire({
-                            title: 'Apakah anda yakin?',
-                            text: 'Jika data sudah terhapus, tidak bisa dikembalikan',
+                        swal({
+                            title: 'Apakah anda yakin untuk menghapus data?',
+                            text: "Jika data sudah terhapus, tidak bisa dikembalikan.",
                             icon: "warning",
-                            confirmButtonText: "Ya",
-                            cancelButtonText: "Tidak",
-                            showCancelButton: true,
-                            confirmButtonColor: "#28A745",
-                            cancelButtonColor: "#d33",
-                        }).then((result) => {
-                            if (result.isConfirmed) {
+                            buttons: true,
+                            dangerMode: true
+                        }).then((hapus) => {
+                            if (hapus) {
                                 $.ajax({
                                     url: "{{route('admin.destroy.parameter.semhas')}}",
                                     method: "get",
@@ -253,22 +253,20 @@
                                         id: id
                                     },
                                     success: function(res) {
-                                        Swal.fire({
+                                        swal({
                                             title: 'Berhasil',
                                             text: "Data berhasil dihapus",
                                             icon: "success",
-                                            showConfirmButton: false,
-                                            timer: 2500
+                                            buttons: false,
                                         })
                                         $('.data-table').DataTable().ajax.reload();
                                     },
                                     error: function(err) {
-                                        Swal.fire({
+                                        swal({
                                             title: 'Peringatan',
                                             text: "Terjadi kesalahan, silahkan coba lagi.",
                                             icon: "warning",
-                                            showConfirmButton: false,
-                                            timer: 2500
+                                            buttons: false,
                                         })
                                     }
                                 })

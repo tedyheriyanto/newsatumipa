@@ -1,7 +1,7 @@
 <x-base-layout :scrollspy="false">
 
     <x-slot:pageTitle>
-        Judul Tugas Akhir
+        Pendaftaran
         </x-slot>
 
         <!-- BEGIN GLOBAL MANDATORY STYLES -->
@@ -32,7 +32,7 @@
                     transform: translate(-50%, -50%);
                 }
             </style>
-            <x-widgets.breadcumb :titles="$titles = ['Judul Tugas Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = ['Mahasiswa/Judul']" />
             <div class="row layout-top-spacing">
                 @if ($message = Session::get('success'))
                 <x-widgets.alert>
@@ -42,10 +42,10 @@
                 </x-widgets.alert>
                 @endif
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Pendaftaran">
+                    <x-widgets.card-primary title="Judul Tugas Akhir">
                         <x-slot:before>
                             <div class="float-end">
-                                <a type="button" id="daftar-judul" class="btn btn-success" href="{{route('mahasiswa.create.tugas.akhir')}}">
+                                <a type="button" class="btn btn-success" href="{{route('mahasiswa.create.tugas.akhir')}}">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                         <circle cx="12" cy="12" r="10" />
                                         <line x1="12" x2="12" y1="8" y2="16" />

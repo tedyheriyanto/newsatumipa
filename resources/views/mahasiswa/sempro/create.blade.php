@@ -143,7 +143,7 @@
                                             <select id="judul" name="judul" class="form-select" required>
                                                 <option value="">--Pilih Judul--</option>
                                                 @foreach ($daftar as $mnt)
-                                                <option value="{{$mnt->id}}">{{$mnt->judul}}</option>
+                                                <option value="{{$mnt->judul}}">{{$mnt->judul}}</option>
                                                 @endforeach
                                             </select>
                                         </div>

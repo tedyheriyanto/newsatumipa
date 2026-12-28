@@ -48,7 +48,7 @@
                     <x-widgets.card-primary title="Detail">
                         <x-slot:before>
                             <div class="float-end">
-                                <a class="btn btn-info" href="{{ route('mahasiswa.index.semhas') }}">
+                                <a class="btn btn-info" href="{{ route('mahasiswa.semhas') }}">
                                     << Kembali</a>
                             </div>
                         </x-slot:before>

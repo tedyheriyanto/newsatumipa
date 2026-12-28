@@ -34,7 +34,7 @@
             @vite(['resources/rtl/scss/light/assets/elements/custom-pagination.scss', 'resources/rtl/scss/dark/assets/elements/custom-pagination.scss'])
             </x-slot>
 
-            <x-widgets.breadcumb :titles="$titles = ['Sidang Akhir']" />
+            <x-widgets.breadcumb :titles="$titles = [ 'Nilai']" />
             <div class="row layout-top-spacing">
                 @if ($message = Session::get('success'))
                 <x-widgets.alert>
@@ -46,12 +46,8 @@
 
                 @foreach ($sempro as $smp)
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Hasil">
+                    <x-widgets.card-primary title="Sidang Akhir">
                         <x-slot:before>
-                            <div class="float-end">
-                                <a class="btn btn-dark" href="{{ route('mahasiswa.sidang.index') }}">
-                                    << Kembali</a>
-                            </div>
 
                         </x-slot:before>
                         <div>
@@ -67,13 +63,13 @@
                                     <tr>
                                         <td style="text-align:center;">
                                             <div class="mx-auto">
-                                                {{$smp->total_nilai_akhir}}
+                                                {{$hasil}}
                                             </div>
                                         </td>
 
                                         <td style="text-align:center;">
                                             <div class="p-2 bg-{{ $hasil < $standar ? 'danger' : 'success' }} bg-gradient text-white rounded mx-auto" style="width: 85px;">
-                                                {{ $smp->total_nilai_akhir < $standar ? 'Tidak Lulus' : 'Lulus' }}
+                                                {{ $hasil < $standar ? 'Tidak Lulus' : 'Lulus' }}
                                             </div>
                                         </td>
                                     </tr>
@@ -182,7 +178,8 @@
                     </x-widgets.card-primary>
                     @endif
                     <div class="float-end pt-4">
-
+                        <a class="btn btn-dark" href="{{ route('mahasiswa.sidang.index') }}">
+                            << Kembali</a>
                     </div>
                 </div>
                 @endforeach

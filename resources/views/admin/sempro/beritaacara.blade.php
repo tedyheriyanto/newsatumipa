@@ -33,7 +33,7 @@
                 <tr>
                     <td style="width: 10px"></td>
                     <td style="text-align:center; ">
-                        <img src="data:image/png;base64,{{ base64_encode(file_get_contents(public_path('image/logo-untan.png'))) }}" height="100px">
+                        <img src="data:image/png;base64,{{ base64_encode(file_get_contents(public_path('image\logo-untan.png'))) }}" height="100px">
                     </td>
                     <td style="text-align:center; width: 555px;">
                         <span><b>KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,</b></span>
@@ -417,7 +417,7 @@
                 <tr>
                     <td style="width: 10px"></td>
                     <td style="text-align:center; ">
-                        <img src="data:image/png;base64,{{ base64_encode(file_get_contents(public_path('image/logo-untan.png'))) }}" height="100px">
+                        <img src="data:image/png;base64,{{ base64_encode(file_get_contents(public_path('/image/logo-untan.png'))) }}" height="100px">
                     </td>
                     <td style="text-align:center; width: 555px;">
                         <span><b>KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,</b></span>
@@ -551,7 +551,7 @@
             </tr>
 
         </table>
-        <table>
+        <table border="1">
             <tr>
                 <td style="width: 10px"></td>
                 <td style="width: 330px"></td>

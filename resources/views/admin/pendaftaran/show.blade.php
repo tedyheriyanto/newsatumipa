@@ -123,9 +123,7 @@
                                             <option value="{{$dsn->id}}">{{$dsn->nama_dosen}}</option>
                                             @endforeach
                                         </select>
-
                                     </div>
-
                                     <div class="form-group">
                                         <label for="recipient-name" class="col-form-label">Dosen Penguji 2</label>
                                         <select class="form-select-lg form-select" name="dosuji2" id="dosuji2" required>
@@ -296,30 +294,12 @@
             </div>
             <x-slot:footerFiles>
                 <script type="text/javascript">
+                    //Ubah status
                     $.ajaxSetup({
                         headers: {
                             'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
                         }
                     });
-
-                    const dosuji1Select = document.getElementById('dosuji1');
-                    const dosuji2Select = document.getElementById('dosuji2');
-
-                    const updateOptions = (select1, select2) => {
-                        const selectedValue = select1.value;
-                        Array.from(select2.options).forEach(option => {
-                            option.disabled = option.value === selectedValue;
-                            option.style.backgroundColor = option.disabled ? 'darkgray' : '';
-                            option.style.color = option.disabled ? 'white' : '';
-                        });
-                    };
-
-                    dosuji1Select.addEventListener('change', () => updateOptions(dosuji1Select, dosuji2Select));
-                    dosuji2Select.addEventListener('change', () => updateOptions(dosuji2Select, dosuji1Select));
-
-                    // Initial setup
-                    updateOptions(dosuji1Select, dosuji2Select);
-                    updateOptions(dosuji2Select, dosuji1Select);
 
                     ClassicEditor
                         .create(document.querySelector('#alasan'))
@@ -335,6 +315,7 @@
                         $('#alasan_id').val(id);
                         $('#alasan_modal').modal('show');
                     });
+
 
                     $('#form_alasan').on('submit', function(event) {
                         event.preventDefault();
@@ -673,27 +654,6 @@
                         headers: {
                             'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
                         }
-                    });
-
-                    document.addEventListener('DOMContentLoaded', () => {
-                        const dosuji1 = document.getElementById('dosuji1');
-                        const dosuji2 = document.getElementById('dosuji2');
-
-                        const updateOptions = (select1, select2) => {
-                            const selectedValue = select1.value;
-                            Array.from(select2.options).forEach(option => {
-                                option.disabled = option.value === selectedValue;
-                                option.style.backgroundColor = option.disabled ? 'darkgray' : '';
-                                option.style.color = option.disabled ? 'white' : '';
-                            });
-                        };
-
-                        dosuji1.addEventListener('change', () => updateOptions(dosuji1, dosuji2));
-                        dosuji2.addEventListener('change', () => updateOptions(dosuji2, dosuji1));
-
-                        // Initial setup
-                        updateOptions(dosuji1, dosuji2);
-                        updateOptions(dosuji2, dosuji1);
                     });
 
                     $(document).on('click', '.terima', function() {

@@ -1,10 +1,10 @@
 <x-guest-layout>
-    <title>Satu MIPA | Lupa Password</title>
+    <title>SIMTA | Lupa Password</title>
     <x-auth-card>
         <x-slot name="logo" justify>
             <div class="d-flex justify-content-start align-items-center gap-2 p-4">
                 <img src="{{ asset('Icons/logo.png') }}" alt="">
-                <p class="h1 mb-0 text-black fw-bolder">SATU<span class="text-info">MIPA</span> </p>
+                <p class="h1 mb-0 text-black fw-bolder">SIM<span class="text-info">TA</span> </p>
             </div>
         </x-slot>
         <x-auth-session-status class="mb-4 text-success" :status="session('status')" />

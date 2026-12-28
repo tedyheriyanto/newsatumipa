@@ -73,14 +73,16 @@
                                 </div>
                             </div>
 
-                            <div class="float-end">
-                                <button type="submit" id="submit-button" class="btn btn-warning">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
-                                        <polyline points="17 21 17 13 7 13 7 21" />
-                                        <polyline points="7 3 7 8 15 8" />
-                                    </svg>
-                                    Simpan</button>
+                            <div class="row">
+                                <div class="col-xs-12 col-sm-12 col-md-12">
+                                    <button type="submit" class="btn btn-primary">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
+                                            <polyline points="17 21 17 13 7 13 7 21" />
+                                            <polyline points="7 3 7 8 15 8" />
+                                        </svg>
+                                        Ubah</button>
+                                </div>
                             </div>
 
                         </form>
@@ -99,31 +101,6 @@
                         .catch(error => {
                             console.error(error);
                         });
-
-                    $(document).ready(function() {
-                        $("#submit-button").click(function() {
-                            var form = $(this).closest('form');
-                            var isValid = true;
-
-                            // Check if any input fields are empty
-                            form.find(':input').each(function() {
-                                if ($(this).prop('required') && $(this).val() === '') {
-                                    isValid = false;
-                                    return false; // Break out of the each loop
-                                }
-                            });
-
-                            // If the form data is valid, submit the form
-                            if (isValid) {
-                                var btn = $(this);
-                                btn.html('<span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span role="status">&ensp;Tunggu...</span>');
-                                btn.prop('disabled', true);
-                                form.submit();
-                            } else {
-                                // Show an error message to the user, e.g., "Please fill out all required fields"
-                            }
-                        });
-                    });
                 </script>
             </x-slot:footerFiles>
 </x-base-layout>

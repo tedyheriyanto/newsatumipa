@@ -117,9 +117,6 @@
                 <div class="col-md-12">
                     <x-widgets.card-primary title="Daftar">
                         <x-slot:before>
-                            <div class="float-end">
-                                <a class="btn btn-dark batal"> &lt;&lt; Kembali</a>
-                            </div>
                         </x-slot:before>
                         <div class="row" id="cancel-row">
                             <form action="{{ route('mahasiswa.sidang.store') }}" method="POST" enctype="multipart/form-data">
@@ -130,7 +127,7 @@
                                             <label for="judul" class="col-form-label">Judul Tugas Akhir</label>
                                             <select id="judul" name="judul" class="form-select" required>
                                                 @foreach ($judul as $jdl)
-                                                <option value="{{$jdl->id}}">{{$jdl->judul}}</option>
+                                                <option value="{{$jdl->judul}}">{{$jdl->judul}}</option>
                                                 @endforeach
                                             </select>
                                         </div>
@@ -150,7 +147,7 @@
                                                 <br>
                                                 <br>
 
-                                                <input class="form-control" name="proposal" type="file" id="proposal-input" multiple required>
+                                                <input class="form-control" name="proposal[]" type="file" id="proposal-input" multiple required>
                                                 <label id="coba" for="proposal-input" class="btn btn-upload">
                                                     <i class="fa-solid fa-arrow-up-from-bracket"></i>
                                                     &nbsp; Pilih File Proposal
@@ -182,14 +179,14 @@
                                 </div>
 
                                 <div class="float-end">
-
+                                    <a class="btn btn-dark batal"> &lt;&lt; Kembali</a>
                                     <button type="submit" id="submit-button" class="btn btn-success">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                                             <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
                                             <polyline points="17 21 17 13 7 13 7 21" />
                                             <polyline points="7 3 7 8 15 8" />
                                         </svg>
-                                        Simpan
+                                        Daftar
                                     </button>
                                 </div>
                             </form>
@@ -367,55 +364,18 @@
                         true
                     );
 
-                    $(document).ready(function() {
-                        $("#submit-button").click(function() {
-                            var form = $(this).closest('form');
-                            var isValid = true;
-
-                            // Check if any input fields are empty
-                            form.find(':input').each(function() {
-                                if ($(this).prop('required') && $(this).val() === '') {
-                                    isValid = false;
-                                    return false; // Break out of the each loop
-                                }
-                            });
-
-                            // If the form data is valid, submit the form
-                            if (isValid) {
-                                var btn = $(this);
-                                btn.html('<span class="spinner-border spinner-border-sm" aria-hidden="true"></span><span role="status">&ensp;Tunggu...</span>');
-                                btn.prop('disabled', true);
-                                form.submit();
-                            } else {
-                                // Show an error message to the user, e.g., "Please fill out all required fields"
+                    $(document).on('click', '.batal', function() {
+                        swal({
+                            title: 'Apakah anda yakin?',
+                            text: "Segala perubahan tidak akan disimpan",
+                            icon: "warning",
+                            buttons: true,
+                            dangerMode: true,
+                        }).then((batal) => {
+                            if (batal) {
+                                window.location.href = "{{ route('mahasiswa.semhas') }}";
                             }
                         });
-                    });
-
-                    $(document).on('click', '.batal', function() {
-                        var judulValue = $("#judul").val();
-                        var tanggalValue = $("#tanggal").val();
-                        var proposalInputValue = $("#proposal-input").val();
-                        var fileInputValue = $("#file-input").val();
-                        if (judulValue !== "" || tanggalValue !== "" || fileInputValue !== "" || proposalInputValue !== "") {
-                            Swal.fire({
-                                title: 'Apakah anda yakin?',
-                                text: "Segala perubahan tidak akan disimpan",
-                                icon: "warning",
-                                confirmButtonText: "Ya",
-                                cancelButtonText: "Tidak",
-                                showCancelButton: true,
-                                confirmButtonColor: "#28A745",
-                                cancelButtonColor: "#d33",
-                            }).then((result) => {
-                                if (result.isConfirmed) {
-                                    window.location.href = "{{ route('mahasiswa.sidang.index') }}";
-                                }
-                            });
-                        } else {
-                            window.location.href = "{{ route('mahasiswa.sidang.index') }}";
-                        }
-
                     });
                 </script>
 

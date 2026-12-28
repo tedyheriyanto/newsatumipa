@@ -216,7 +216,7 @@ class SemproController extends Controller
                        </svg>
                   Alasan</a>
                          ';
-                    } else if ($daftar->status_pendaftaran == 'Diterima' & $daftar->total_nilai_akhir != null) {
+                    } else if ($daftar->status_pendaftaran == 'Diterima' & $daftar->total_nilai_pembimbing_1 != null & $daftar->total_nilai_pembimbing_2 != null & $daftar->total_nilai_penguji_1 != null & $daftar->total_nilai_penguji_2 != null) {
                         return '<a  href="' . route('mahasiswa.show.sempro', $daftar->id) . '" class="btn btn-xs btn-info" >
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                      <circle cx="12" cy="12" r="10" />
@@ -282,6 +282,7 @@ class SemproController extends Controller
             ]);
         } else {
             $mhs_id = Mahasiswa::where('nim', Auth::user()->nim_nip)->first()->id;
+            $tgs_id = TugasAkhir::where('judul', $request->judul)->first()->id;
             $file = $request->file('proposal');
             $proposal = $file->getClientOriginalName();
             $file->move(public_path('uploads/Proposal'), $proposal);
@@ -294,7 +295,7 @@ class SemproController extends Controller
                 }
                 SeminarSidang::create([
                     'mahasiswa_id' => $mhs_id,
-                    'tugas_akhir_id' => $request->judul,
+                    'tugas_akhir_id' => $tgs_id,
                     'tanggal_pelaksanaan' => $request->tanggal,
                     'file_dokumen_ta' => $proposal,
                     'file_lampiran' => json_encode($data),
@@ -305,7 +306,7 @@ class SemproController extends Controller
             } else {
                 SeminarSidang::create([
                     'mahasiswa_id' => $mhs_id,
-                    'tugas_akhir_id' => $request->judul,
+                    'tugas_akhir_id' => $tgs_id,
                     'tanggal_pelaksanaan' => $request->tanggal,
                     'file_dokumen_ta' => $proposal,
                     'tahapan_ta' => 'Seminar Proposal',
@@ -351,22 +352,18 @@ class SemproController extends Controller
             ]);
         } else {
             $dft = SeminarSidang::find($id);
-            if ($request->hasfile('proposal')) {
-                $exist_proposal = $dft['file_dokumen_ta'] = true;
-                $file_folder = public_path('uploads/Proposal') . $exist_proposal;
-                if (file_exists($file_folder)) {
-                    unlink($file_folder);
-                }
-                $file = $request->file('proposal');
-                $name = $file->getClientOriginalName();
-                $file->move(public_path('uploads/Proposal'), $name);
-                $proposal = $name;
-                $dft->tugas_akhir_id = $request->judul;
-                $dft->file_dokumen_ta = $proposal;
-                $dft->tanggal_pelaksanaan = $request->tanggal;
-                $dft->status_pendaftaran = "Menunggu Verifikasi";
-                $dft->update();
-            } else if ($request->hasfile('files')) {
+            $tgs_id = TugasAkhir::where('id', $request->judul)->first()->id;
+            $exist_proposal = $dft['file_dokumen_ta'] = true;
+            $file_folder = public_path('uploads/Proposal') . $exist_proposal;
+            if (file_exists($file_folder)) {
+                unlink($file_folder);
+            }
+            $file = $request->file('proposal');
+            $name = $file->getClientOriginalName();
+            $file->move(public_path('uploads/Proposal'), $name);
+            $proposal = $name;
+
+            if ($request->hasfile('files')) {
                 $exist_images = json_decode($dft['file_lampiran'], true);
                 foreach ($exist_images as $exist_image) {
                     $file_path = public_path('uploads/Assets/') . $exist_image;
@@ -379,13 +376,15 @@ class SemproController extends Controller
                     $file->move(public_path('uploads/Assets'), $name);
                     $data[] = $name;
                 }
-                $dft->tugas_akhir_id = $request->judul;
+                $dft->tugas_akhir_id = $tgs_id;
+                $dft->file_dokumen_ta = $proposal;
                 $dft->file_lampiran = json_encode($data);
                 $dft->tanggal_pelaksanaan = $request->tanggal;
                 $dft->status_pendaftaran = "Menunggu Verifikasi";
                 $dft->update();
             } else {
-                $dft->tugas_akhir_id = $request->judul;
+                $dft->tugas_akhir_id = $tgs_id;
+                $dft->file_dokumen_ta = $proposal;
                 $dft->tanggal_pelaksanaan = $request->tanggal;
                 $dft->status_pendaftaran = "Menunggu Verifikasi";
                 $dft->update();

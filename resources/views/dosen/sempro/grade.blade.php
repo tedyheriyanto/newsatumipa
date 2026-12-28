@@ -68,7 +68,7 @@
 
                                             </td>
                                             <td>
-                                                <input class="form-control  text-center  bg-transparent text-dark border-0" name="hasil[]" id="hasil{{$loop->index}}" required readonly>
+                                                <input class="form-control text-center" name="hasil[]" id="hasil{{$loop->index}}" required readonly>
                                             </td>
                                         </tr>
                                         @endforeach

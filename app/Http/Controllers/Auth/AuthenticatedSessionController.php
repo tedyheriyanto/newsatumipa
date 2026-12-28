@@ -26,7 +26,7 @@ class AuthenticatedSessionController extends Controller
     public function create(): View
     {
         // return view('auth.login');
-        return view('auth.signin', ['title' => 'Satu MIPA | Login', 'breadcrumb' => 'Satu/Login']);
+        return view('auth.signin', ['title' => 'SIMTA | Login', 'breadcrumb' => 'Satu/Login']);
     }
 
     /**

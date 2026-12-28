@@ -176,6 +176,8 @@ class PengumumanController extends Controller
     public function dosenShow()
     {
         $pengumuman = Pengumuman::where('prodi_id', Auth::user()->prodi_id)->get();
-        return view('dosen.pengumuman', compact('pengumuman'));
+        $filePath = 'uploads/Assets/5_6177162152839742595.docx';
+        $fileUrl = Storage::url($filePath);
+        return view('mahasiswa.pengumuman', compact('pengumuman', 'fileUrl'));
     }
 }

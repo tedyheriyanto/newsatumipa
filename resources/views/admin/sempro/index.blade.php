@@ -73,10 +73,10 @@
                     border-radius: 25px;
                 }
             </style>
-            <x-widgets.breadcumb :titles="$titles = ['Seminar Proposal']" />
+
             <div class="row layout-top-spacing">
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Pendaftaran">
+                    <x-widgets.card-primary title="Pendaftaran Sempro">
                         <x-slot:before>
                         </x-slot:before>
 
@@ -131,16 +131,12 @@
                             },
                             ajax: "{{ route('admin.index.sempro') }}",
                             order: false,
-                            preDrawCallback: function(settings) {
-                                var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
-                                var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
-                                searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                            drawCallback: function(settings) {
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },
                             language: {
-                                "zeroRecords": "Belum terdapat pendaftaran seminar proposal",
+                                "zeroRecords": "Belum terdapat pendaftaran seminar proposal yang perlu ditindaklanjuti",
                                 "lengthMenu": "Tampilkan _MENU_ data",
                                 "search": "Cari",
                                 "info": "Menampilkan _START_-_END_ dari _TOTAL_ data",
@@ -290,10 +286,9 @@
                 }
             </style>
 
-            <x-widgets.breadcumb :titles="$titles = ['Seminar Proposal']" />
             <div class="row layout-top-spacing">
                 <div class="col-md-12">
-                    <x-widgets.card-primary title="Index Penerimaan">
+                    <x-widgets.card-primary title="Index Sempro">
                         <x-slot:before>
                             <div class="float-end">
                                 <button type="button" id="bulk_delete" name="bulk_delete" class="btn btn-danger btn-xs">
@@ -375,7 +370,7 @@
                                 var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
                                 var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
                                 searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                                length.toggle(this.api().page.info().recordsTotal > 0);
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },

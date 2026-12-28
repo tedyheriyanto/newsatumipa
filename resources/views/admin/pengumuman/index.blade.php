@@ -96,10 +96,9 @@
                         <x-slot:before>
                             <div class="float-end">
                                 <a type="button" href="{{route('admin.pengumuman.create')}}" class="btn btn-success btn-xs"><!-- https://feathericons.dev/?search=plus-square&iconset=feather -->
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                                        <circle cx="12" cy="12" r="10" />
-                                        <line x1="12" x2="12" y1="8" y2="16" />
-                                        <line x1="8" x2="16" y1="12" y2="12" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                                        <line x1="12" x2="12" y1="5" y2="19" />
+                                        <line x1="5" x2="19" y1="12" y2="12" />
                                     </svg>
                                     Tambah</a>
                                 <button type="button" id="bulk_delete" name="bulk_delete" class="btn btn-danger btn-xs"><!-- https://feathericons.dev/?search=alert-triangle&iconset=feather -->
@@ -134,6 +133,11 @@
                                 </table>
                             </div>
                         </div>
+
+
+
+
+
                     </x-widgets.card-primary>
                 </div>
             </div>
@@ -156,11 +160,7 @@
                             },
                             ajax: "{{ route('admin.pengumuman') }}",
                             order: false,
-                            preDrawCallback: function(settings) {
-                                var searching = $(this).closest('.dataTables_wrapper').find('.dataTables_filter');
-                                var length = $(this).closest('.dataTables_wrapper').find('.dataTables_length');
-                                searching.toggle(this.api().page.info().recordsTotal > 10);
-                                length.toggle(this.api().page.info().recordsTotal > 10);
+                            drawCallback: function(settings) {
                                 var pagination = $(this).closest('.dataTables_wrapper').find('.dataTables_paginate');
                                 pagination.toggle(this.api().page.info().pages > 1);
                             },

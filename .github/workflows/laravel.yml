@@ -7,30 +7,54 @@ on:
     branches: [ "develop" ]
 
 jobs:
-  build:
+  laravel-tests:
+
     runs-on: ubuntu-latest
+
+    services:
+      mysql:
+        image: mysql:8.1
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_DATABASE: laravel
+          
+        ports:
+          - 33306:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-timeout=5s --health-retries=3
+    
     steps:
-    - name: Checkout
-      uses: actions/checkout@v4
-    - name: Setup Node.js
-      uses: actions/setup-node@v2-beta
+    - uses: shivammathur/setup-php@15c43e89cdef867065b0213be354c2841860869e
       with:
-        node-version: '20'
-        check-latest: true
-    - name: Install NPM dependencies
-      run: npm install
-    - name: Compile assets for production
-      run: npm run build
-      
-  test:
+        php-version: '8.2'
+    - uses: actions/checkout@v3
+    - name: Copy .env
+      run: php -r "file_exists('.env') || copy('.env.example', '.env');"
+    - name: Update Composer
+      run: composer update
+    - name: Install Dependencies
+      run: composer install -q --no-ansi --no-interaction --no-scripts --no-progress --prefer-dist
+    - name: Generate key
+      run: php artisan key:generate
+    - name: Directory Permissions
+      run: chmod -R 777 storage bootstrap/cache
+    
+    - name: Load Composer
+      run: composer dump-autoload
+  
+    - name: Execute tests (Unit and Feature tests) via PHPUnit
+      env:
+        DB_CONNECTION: mysql
+        DB_HOST: localhost
+        DB_DATABASE: laravel
+      run: vendor/bin/phpunit
+
+  dusk-php:
     runs-on: ubuntu-latest
-    needs: build
     env:
       APP_URL: "http://127.0.0.1:8000"
       DB_USERNAME: root
       DB_PASSWORD: root
       MAIL_MAILER: log
-
     steps:
       - uses: actions/checkout@v4
       - name: Prepare The Environment
@@ -41,8 +65,8 @@ jobs:
           mysql --user="root" --password="root"  -e "CREATE DATABASE \`laravel_dusk\` character set UTF8mb4 collate utf8mb4_bin;"
       - name: Update Composer
         run: composer update
-      - name: Install Composer dependencies
-        run: composer install --no-progress --no-suggest --prefer-dist --optimize-autoloader
+      - name: Install Composer Dependencies
+        run: composer install --no-progress --prefer-dist --optimize-autoloader
       - name: Generate Application Key
         run: php artisan key:generate
       - name: Install NPM
@@ -53,16 +77,13 @@ jobs:
         run: php artisan dusk:chrome-driver --detect
       - name: Start Chrome Driver
         run: ./vendor/laravel/dusk/bin/chromedriver-linux &
-      - name: Migrasi Database
-        run: php artisan migrate
-      - name: Seeding Database
-        run: php artisan db:seed
       - name: Run Laravel Server
-        run: php artisan serve &
+        run: php artisan serve --no-reload &
       - name: Run NPM
         run: npm run build
       - name: Run Dusk Tests
-        run: php artisan dusk 
+        run: php artisan dusk
+
       - name: Upload Screenshots
         if: failure()
         uses: actions/upload-artifact@v2
@@ -74,24 +95,61 @@ jobs:
         uses: actions/upload-artifact@v2
         with:
           name: console
-          path: tests/Browser/console  
-          
+          path: tests/Browser/console
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout
+
+      uses: actions/checkout@v3
+
+    - name: Setup Node.js
+
+      uses: actions/setup-node@v2-beta
+
+      with:
+
+        node-version: '18'
+
+        check-latest: true
+
+    - name: Install NPM dependencies
+
+      run: npm install
+
+    - name: Compile assets for production
+
+      run: npm run build
 
   deploy:
+
     runs-on: ubuntu-latest
-    needs: [build, test]
+
     steps:
+
     - name: Checkout
+
       uses: actions/checkout@v3
+
     - name: Deployment
+
       uses: appleboy/ssh-action@v1.0.0
+
       with:
+
         host: ${{secrets.SSH_HOST}}
+       
         password: ${{ secrets.PASSWORD }}
         username: ${{secrets.SSH_USERNAME}}
         port: ${{secrets.SSH_PORT}}
+
         script: |
+
           cd /var/www/newsatumipa
+
           git checkout develop
+
           git pull origin develop
          

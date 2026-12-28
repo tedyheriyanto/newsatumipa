@@ -46,25 +46,6 @@
                     </div>
                 </a>
             </li>
-            <li class="menu {{ Request::routeIs('dosen.pengumuman') ? 'active' : '' }}">
-                <a href="{{route(('dosen.pengumuman'))}}" aria-expanded="false" class="dropdown-toggle">
-                    <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="-0.5 -0.5 14 14">
-                            <g id="annoncement-megaphone">
-                                <path id="Vector" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m6.668665714285714 3.479199285714286 3.5821128571428575 6.204315" stroke-width="1"></path>
-                                <path id="Vector_2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m10.063207142857143 9.357585714285715 -8.830231428571429 2.0503785714285714 -0.565565 -0.9796428571428571 6.190822857142858 -6.621995714285714" stroke-width="1"></path>
-                                <path id="Vector_3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m3.1538742857142856 10.961414285714287 0.4862278571428572 0.8421214285714287c0.17639142857142856 0.30234285714285714 0.46565071428571425 0.5222285714285715 0.8041521428571429 0.6112785714285714 0.3384921428571429 0.08895714285714286 0.6984992857142857 0.039928571428571424 1.0008142857142859 -0.1365 0.3023242857142857 -0.17633571428571432 0.5221914285714285 -0.46558571428571427 0.6112321428571429 -0.8041428571428572 0.08904071428571429 -0.3384642857142857 0.039975 -0.6984714285714286 -0.13641642857142858 -1.0008142857142859l-0.07787000000000001 -0.13482857142857144" stroke-width="1"></path>
-                                <path id="Vector 591" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M6.9122578571428575 1.705767142857143V0.5418177142857143" stroke-width="1"></path>
-                                <path id="Vector 602" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m11.37175 6.165389285714285 1.1639642857142858 0" stroke-width="1"></path>
-                                <path id="Vector 603" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m1.289535 6.165389285714285 1.1639457142857144 0" stroke-width="1"></path>
-                                <path id="Vector 605" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m2.9353442857142857 2.1889214285714287 0.8230392857142858 0.8230392857142858" stroke-width="1"></path>
-                                <path id="Vector 600" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m10.065714285714286 3.011849285714286 0.8229928571428572 -0.8230392857142858" stroke-width="1"></path>
-                            </g>
-                        </svg>
-                        <span>Pengumuman</span>
-                    </div>
-                </a>
-            </li>
 
             <li class="menu menu-heading">
                 <div class="heading"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-minus">

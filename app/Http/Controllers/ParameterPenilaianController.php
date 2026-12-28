@@ -28,7 +28,7 @@ class ParameterPenilaianController extends Controller
                     <path d="M12 20h9" />
                     <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
                   </svg>Ubah</a>
-                    <a id="' . $daftar->id . '" class="btn btn-xs btn-danger bg-gradient delete">
+                    <a href="#" id="' . $daftar->id . '" class="btn btn-xs btn-danger bg-gradient delete">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                       <polyline points="3 6 5 6 21 6" />
                       <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
@@ -62,8 +62,7 @@ class ParameterPenilaianController extends Controller
             'tahapan_ta' => 'Seminar Proposal'
 
         ]);
-        return redirect()
-            ->route('admin.index.parameter.sempro')
+        return back()
             ->with('success', 'Parameter penilaian telah ditambahkan.');
     }
 
@@ -145,7 +144,7 @@ class ParameterPenilaianController extends Controller
                     <path d="M12 20h9" />
                     <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
                   </svg>Ubah</a>
-                    <a id="' . $daftar->id . '" class="btn btn-xs bg-gradient btn-danger delete">
+                    <a href="#" id="' . $daftar->id . '" class="btn btn-xs bg-gradient btn-danger delete">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                       <polyline points="3 6 5 6 21 6" />
                       <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
@@ -179,8 +178,7 @@ class ParameterPenilaianController extends Controller
             'tahapan_ta' => 'Seminar Hasil'
 
         ]);
-        return redirect()
-            ->route('admin.index.parameter.semhas')
+        return back()
             ->with('success', 'Parameter penilaian telah ditambahkan.');
     }
 
@@ -259,7 +257,7 @@ class ParameterPenilaianController extends Controller
                     <path d="M12 20h9" />
                     <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
                   </svg>Ubah</a>
-                    <a id="' . $daftar->id . '" class="btn btn-xs bg-gradient btn-danger delete">
+                    <a href="#" id="' . $daftar->id . '" class="btn btn-xs bg-gradient btn-danger delete">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
                       <polyline points="3 6 5 6 21 6" />
                       <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
@@ -293,8 +291,8 @@ class ParameterPenilaianController extends Controller
             'tahapan_ta' => 'Sidang Akhir'
 
         ]);
-        return redirect()
-            ->route('admin.index.parameter.sidang');
+        return back()
+            ->with('success', 'Parameter penilaian telah ditambahkan.');
     }
 
     public function editSidang($id)
