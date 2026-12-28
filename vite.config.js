@@ -15,6 +15,7 @@ export default defineConfig({
 
                 "resources/js/app.js",
                 "resources/css/app.css",
+                "resources/images/favicon.ico",
 
                 /**
                  * =======================
