@@ -281,7 +281,7 @@
                             <circle cx="12" cy="12" r="6" />
                             <circle cx="12" cy="12" r="2" />
                         </svg>
-                        <span>Minats</span>
+                        <span>Minat</span>
                     </div>
                 </a>
             </li>
