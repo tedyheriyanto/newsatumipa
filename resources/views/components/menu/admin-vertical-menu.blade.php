@@ -14,24 +14,16 @@
 
         <div class="navbar-nav theme-brand flex-row  text-center">
             <div class="nav-logo">
-                <div class="nav-item theme-logo">
-                    <a href="{{route('dashboard')}}">
-                        <img src="{{Vite::asset('resources/images/logo.svg')}}" class="navbar-logo logo-dark" alt="logo">
-                        <img src="{{Vite::asset('resources/images/logo2.svg')}}" class="navbar-logo logo-light" alt="logo">
-                    </a>
-                </div>
-                <div class="nav-item theme-text">
-                    <a href="{{route('dashboard')}}" class="nav-link"> SATUMIPA </a>
-                </div>
-            </div>
-            <div class="nav-item sidebar-toggle">
-                <div class="btn-toggle sidebarCollapse">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-left">
-                        <polyline points="11 17 6 12 11 7"></polyline>
-                        <polyline points="18 17 13 12 18 7"></polyline>
-                    </svg>
+                
+                <div class="nav-item theme-text ">
+                    <a href="{{route('dashboard')}}" class="nav-link"> <div class="d-flex justify-content-start align-items-center gap-2 ">
+                    <img src="{{ asset('Icons/logo.png') }}" alt="">
+                    <p class="h2 mb-0 text-black fw-bolder">SIM<span class="text-info">TA</span> </p>
+                </div> </a>
+                    
                 </div>
             </div>
+          
         </div>
         <div class="shadow-bottom"></div>
         <ul class="list-unstyled menu-categories" id="accordionExample">
@@ -67,39 +59,6 @@
                 </a>
             </li>
 
-            <li class="menu menu-heading">
-                <div class="heading">
-
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-minus">
-                        <line x1="5" y1="12" x2="19" y2="12"></line>
-                    </svg><span>Ruangan</span>
-                </div>
-            </li>
-            <li class="menu {{ Request::routeIs('admin.jadwal') ? 'active' : '' }}">
-                <a href="{{route(('admin.jadwal'))}}" aria-expanded="false" class="dropdown-toggle">
-                    <div class="">
-                        <!-- https://feathericons.dev/?search=check-square&iconset=feather -->
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-calendar">
-                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                            <line x1="16" y1="2" x2="16" y2="6"></line>
-                            <line x1="8" y1="2" x2="8" y2="6"></line>
-                            <line x1="3" y1="10" x2="21" y2="10"></line>
-                        </svg>
-                        <span>Jadwal</span>
-                    </div>
-                </a>
-            </li>
-            <li class="menu {{ Request::routeIs('admin.membuat-jadwal') ? 'active' : '' }}">
-                <a href="{{route(('admin.membuat-jadwal'))}}" aria-expanded="false" class="dropdown-toggle">
-                    <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
-                            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
-                        </svg>
-                        <span>Kelola Jadwal</span>
-                    </div>
-                </a>
-            </li>
 
             <!-- Tugas Akhir -->
             <li class="menu menu-heading">
@@ -313,17 +272,7 @@
                     </li>
                 </ul>
             </li>
-            <li class="menu {{ Request::routeIs('admin.datapengguna') ? 'active' : '' }}">
-                <a href="" aria-expanded="false" class="dropdown-toggle">
-                    <div class="">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" class="main-grid-item-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                            <circle cx="12" cy="7" r="4" />
-                        </svg>
-                        <span>User</span>
-                    </div>
-                </a>
-            </li>
+
             <li class="menu {{ Request::routeIs('minat.*') ? 'active' : '' }}">
                 <a href="{{route(('minat.index'))}}" aria-expanded="false" class="dropdown-toggle">
                     <div class="">
