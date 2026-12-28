@@ -6,9 +6,6 @@ import { hash } from "./resources/js/fn.js";
 export default defineConfig({
     plugins: [
         laravel({
-            build: {
-                cssMinify: false,
-            },
             input: [
                 /**
                  * ================================
@@ -618,6 +615,16 @@ export default defineConfig({
             refresh: true,
         }),
     ],
+    build: {
+        cssMinify: false,
+    },
+    css: {
+        preprocessorOptions: {
+            scss: {
+                silenceDeprecations: ["import"],
+            },
+        },
+    },
     // build: {
     //     rollupOptions: {
     //       output: {
