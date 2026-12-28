@@ -19,7 +19,7 @@
             <li class="nav-item dropdown language-dropdown">
                 <a href="javascript:void(0);" class="nav-link dropdown-toggle" id="language-dropdown"
                     data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                    <img src="{{ Vite::asset('resources/images/1x1/id.svg') }}" class="flag-width" alt="flag">
+                    <img src="{{ asset('resources/images/1x1/id.svg') }}" class="flag-width" alt="flag">
                 </a>
             </li>
 
